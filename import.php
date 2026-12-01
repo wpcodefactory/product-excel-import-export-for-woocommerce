@@ -426,8 +426,6 @@ function woopei_process() {
 
 			print "<div class='importMessageSussess'><h2>" . esc_html( $i ) . ' / ' . esc_html( $finalUpload ) . ' ' . esc_html__( '- JOB DONE!', 'woo-product-excel-importer' ) . " <a href='" . esc_url( admin_url( 'edit.php?post_type=product' ) ) . "' target='_blank'><i class='fa fa-eye'></i> " . esc_html__( 'GO VIEW YOUR PRODUCTS!', 'woo-product-excel-importer' ) . '</a></h2></div>';
 
-			update_option( 'woopei_show_rating', 1 );
-
 			if ( false === ( get_transient( 'woopei_notified' ) ) ) {
 				set_transient( 'woopei_notification', true );
 			}

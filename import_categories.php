@@ -72,21 +72,14 @@ class Woopei_Import_Categories {
 				$taxonomy_objects = get_taxonomies( $args );
 				$tax_exclude      = array( 'nav_menu', 'link_category', 'post_format', 'term_language', 'term_translations', 'product_shipping_class', 'post_translations', 'product_type' );
 
-				$tax_use = array( 'product_cat' );
 				print "<select required name='vocabularySelect' id='vocabularySelect'>";
 				print "<option value='' >Select Taxonomy..</option>";
 				foreach ( $taxonomy_objects as $voc ) {
 					if ( ! in_array( $voc, $tax_exclude ) ) {
-						if ( $voc === 'product_cat' ) {
-							?>
-								<option selected value='<?php print esc_attr( $voc ); ?>'><?php print esc_attr( $voc ); ?></option>
-																	<?php
-						} else {
-							?>
-								<option class='proVersion' disabled value=''><?php print esc_attr( $voc ) . esc_html__( ' - in Pro', 'woo-product-excel-importer' ); ?></option>
-																						<?php
-
-						}
+						$selected = ( 'product_cat' === $voc ) ? ' selected' : '';
+						?>
+								<option value='<?php print esc_attr( $voc ); ?>'<?php print esc_attr( $selected ); ?>><?php print esc_html( $voc ); ?></option>
+						<?php
 					}
 				}
 				?>
@@ -159,8 +152,14 @@ class Woopei_Import_Categories {
 					$allDataInSheet = $objPHPExcel->getActiveSheet()->toArray( null, true, true, true );
 					$data           = count( $allDataInSheet );  // Here get total count of row in that Excel sheet.
 
+					$taxonomy_objects = get_taxonomies( array( 'object_type' => array( 'product' ) ) );
+					$tax_exclude      = array( 'nav_menu', 'link_category', 'post_format', 'term_language', 'term_translations', 'product_shipping_class', 'post_translations', 'product_type' );
+					$taxonomy         = isset( $_POST['vocabularySelect'] ) ? sanitize_key( wp_unslash( $_POST['vocabularySelect'] ) ) : 'product_cat';
+					if ( ! taxonomy_exists( $taxonomy ) || in_array( $taxonomy, $tax_exclude, true ) || ! in_array( $taxonomy, $taxonomy_objects, true ) ) {
+						$taxonomy = 'product_cat';
+					}
+
 					for ( $i = 2;$i <= $data;$i++ ) {
-						$taxonomy   = 'product_cat';
 						$termParent = sanitize_text_field( (string) $allDataInSheet[ $i ]['D'] );
 
 						$term        = sanitize_text_field( $allDataInSheet[ $i ]['A'] );

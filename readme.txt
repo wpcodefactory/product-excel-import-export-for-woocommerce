@@ -4,7 +4,7 @@ Tags:  product import, excel import, product export, import products, bulk impor
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 8.1
-Stable tag: 12.1.8
+Stable tag: 12.1.9
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -188,6 +188,14 @@ Both services are provided by WPFactory LLC. Terms and conditions: https://wpfac
 4. WordPress Product Excel Import & Export Functionality
 
 == Changelog ==
+
+= 12.1.9 - 01/12/2026 =
+* Fix - Category importer now imports into any product taxonomy selected in the dropdown (removed the Pro-only taxonomy restriction and now honors the selected taxonomy).
+* Fix - Removed the raw `<style>` allowance from the extensions popup HTML sanitization.
+* Fix - Updated the WPFactory Cross-Selling library to v1.2.3.
+* Dev - Excluded unused PhpSpreadsheet components (chart renderers, sample helpers, legacy XLS/OLE reader/writer) and vendor dev files from the plugin package.
+* Dev - Renamed the internal "premium" CSS class to "woopei-locked" for locked Pro-feature placeholders.
+* Dev - Removed unused code and assets.
 
 = 12.1.8 - 25/11/2026 =
 * Dev - Code cleanup and improvements.

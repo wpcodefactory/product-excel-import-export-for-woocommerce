@@ -3,7 +3,7 @@
  * Plugin Name: Product Excel Import & Export for WooCommerce
  * Plugin URI: https://extend-wp.com/product-import-export-for-woocommerce-with-excel/
  * Description: WordPress Plugin to Import/Update/Export Simple products for WooCommerce in Bulk with Excel.
- * Version: 12.1.8
+ * Version: 12.1.9
  * Author: WPFactory
  * Author URI: https://wpfactory.com
  * Text Domain: woo-product-excel-importer
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-defined( 'WPFACTORY_WC_PEIE_VERSION' ) || define( 'WPFACTORY_WC_PEIE_VERSION', '12.1.8' );
+defined( 'WPFACTORY_WC_PEIE_VERSION' ) || define( 'WPFACTORY_WC_PEIE_VERSION', '12.1.9' );
 
 defined( 'WPFACTORY_WC_PEIE_FILE' ) || define( 'WPFACTORY_WC_PEIE_FILE', __FILE__ );
 
@@ -77,14 +77,9 @@ function woopei_js() {
 
 	$hide_rating = esc_js( get_option( 'woopei_hide_rating' ) );
 	$woopei      = array(
-		'RestRoot'         => esc_url_raw( rest_url() ),
 		'hide_rating'      => $hide_rating,
-		'plugin_url'       => plugins_url( '', __FILE__ ),
-		'siteUrl'          => site_url(),
 		'ajax_url'         => admin_url( 'admin-ajax.php' ),
-		'nonce'            => wp_create_nonce( 'wp_rest' ),
 		'extensions_nonce' => wp_create_nonce( 'woopei_extensions' ),
-		'signup_nonce'     => wp_create_nonce( 'woopei_signup' ),
 		'exportfile'       => plugins_url( '/js/tableexport.js', __FILE__ ),
 	);
 	wp_localize_script( 'woopei_js', 'woopei', $woopei );
@@ -195,9 +190,9 @@ function woopei_init() {
 				echo "<a class='nav-tab". esc_attr( $class ) . "' href='?page=woo-product-importer&tab=". esc_attr( $tab ) . "'>". esc_attr( $name ) . "</a>";
 			}
 			?>
-			<a class='nav-tab premium' href='#'><?php esc_html_e( 'Delete Products', 'woo-product-excel-importer' ); ?></a>
-			<a class='nav-tab premium' href='#'><?php esc_html_e( 'Delete Categories', 'woo-product-excel-importer' ); ?></a>
-			<a class='nav-tab premium pro' href='#'><?php esc_html_e( 'PRO version', 'woo-product-excel-importer' ); ?></a>
+			<a class='nav-tab woopei-locked' href='#'><?php esc_html_e( 'Delete Products', 'woo-product-excel-importer' ); ?></a>
+			<a class='nav-tab woopei-locked' href='#'><?php esc_html_e( 'Delete Categories', 'woo-product-excel-importer' ); ?></a>
+			<a class='nav-tab woopei-locked pro' href='#'><?php esc_html_e( 'PRO version', 'woo-product-excel-importer' ); ?></a>
 			<a class='nav-tab instructions' href='<?php echo esc_url( plugins_url( '/documentation/documentation.docx', __FILE__ ) ); ?>'><?php esc_html_e( 'Instructions', 'woo-product-excel-importer' ); ?></a>
 			<a target='_blank' class=' nav-tab wp_extensions '  style='text-align:center;margin:0 auto' href='https://extend-wp.com'>
 				<span class="dashicons dashicons-admin-plugins"></span> <?php esc_html_e( 'more extensions', 'woo-product-excel-importer' ); ?>
@@ -382,11 +377,6 @@ function woopei_extensions() {
 					'class' => array(),
 					'id'    => array(),
 				),
-				'img'        => array(
-					'style' => array(),
-					'class' => array(),
-					'id'    => array(),
-				),
 				'p'          => array(
 					'style' => array(),
 					'class' => array(),
@@ -417,7 +407,6 @@ function woopei_extensions() {
 					'class' => array(),
 					'id'    => array(),
 				),
-				'style'      => array(),
 				'img'        => array(
 					'alt'   => array(),
 					'src'   => array(),

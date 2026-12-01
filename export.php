@@ -10,7 +10,6 @@ defined( 'ABSPATH' ) || exit;
 
 class Woopei_Export_Products {
 
-	public $numberOfRows        = 1;
 	public $keyword             = '';
 	public $posts_per_page      = '';
 	public $offset              = '';
@@ -47,7 +46,7 @@ class Woopei_Export_Products {
 				<form name='exp_ProductsForm' id='exp_ProductsForm' method='post' action= "<?php echo esc_url( admin_url( 'admin.php?page=woo-product-importer&tab=exportProducts' ) ); ?>" >
 					<table class='wp-list-table widefat fixed table table-bordered'>
 						<tr>
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<?php esc_html_e( 'Choose Taxonomy - PRO VERSION', 'woo-product-excel-importer' ); ?>
 							</td>
 							<td></td>
@@ -63,23 +62,23 @@ class Woopei_Export_Products {
 							<td></td><td></td>
 						</tr>
 						<tr>
-							<td class='premium'><?php esc_html_e( 'SKU', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?></td>
-							<td class='premium'>
+							<td class='woopei-locked'><?php esc_html_e( 'SKU', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?></td>
+							<td class='woopei-locked'>
 								<input type='text' name='sku' id='sku' disabled placeholder='<?php esc_html_e( 'by SKU - PRO', 'woo-product-excel-importer' ); ?>'/>
 							</td>
 							<td></td><td></td>
 						</tr>
 						<tr>
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<?php esc_html_e( 'Regular Price', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?>
 							</td>
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<input type='number' name='regular_price' disabled id='regular_price' placeholder='<?php esc_html_e( 'Regular Price - PRO', 'woo-product-excel-importer' ); ?>'/>
 							</td>
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<?php esc_html_e( 'Regular Price Selector', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?>
 							</td>
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<select name='price_selector' disabled id='price_selector'>
 									<option value=">">></option>
 									<option value=">=">>=</option>
@@ -91,17 +90,17 @@ class Woopei_Export_Products {
 							</td>
 						</tr>
 						<tr>
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<?php esc_html_e( 'Sale Price', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?>
 							</td>
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<input type='number' name='sale_price' id='sale_price' disabled placeholder='<?php esc_html_e( 'Sale Price - PRO ', 'woo-product-excel-importer' ); ?>'/>
 							</td>
 
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<?php esc_html_e( 'Sale Price Selector', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?>
 							</td>
-							<td class='premium'>
+							<td class='woopei-locked'>
 								<select name='sale_price_selector' disabled  id='sale_price_selector' >
 									<option value=">">></option>
 									<option value=">=">>=</option>
@@ -133,7 +132,7 @@ class Woopei_Export_Products {
 					<table class='wp-list-table widefat fixed table table-bordered'>
 						<legend>
 							<h2>
-								<?php esc_html_e( 'TAXONOMIES TO SHOW', 'woo-product-excel-importer' ); ?> - <span class='premium'><?php esc_html_e( 'More in PRO Version', 'woo-product-excel-importer' ); ?></span>
+								<?php esc_html_e( 'TAXONOMIES TO SHOW', 'woo-product-excel-importer' ); ?> - <span class='woopei-locked'><?php esc_html_e( 'More in PRO Version', 'woo-product-excel-importer' ); ?></span>
 							</h2>
 						</legend>
 
@@ -157,7 +156,7 @@ class Woopei_Export_Products {
 					<table class='wp-list-table widefat fixed table table-bordered'>
 						<legend>
 							<h2>
-								<?php esc_html_e( 'FIELDS TO SHOW', 'woo-product-excel-importer' ); ?> - <span class='premium'><?php esc_html_e( 'More in PRO Version', 'woo-product-excel-importer' ); ?></span>
+								<?php esc_html_e( 'FIELDS TO SHOW', 'woo-product-excel-importer' ); ?> - <span class='woopei-locked'><?php esc_html_e( 'More in PRO Version', 'woo-product-excel-importer' ); ?></span>
 							</h2>
 						</legend>
 						<?php
@@ -230,8 +229,6 @@ class Woopei_Export_Products {
 			);
 
 			if ( $query->have_posts() ) {
-
-				$i = 0;
 				?>
 				<p class='message error'>
 					<?php esc_html_e( 'Wait... Download is loading...', 'woo-product-excel-importer' ); ?>
@@ -247,11 +244,7 @@ class Woopei_Export_Products {
 				print " <b class='startPosts'>" . esc_html( $start ) . '</b>';
 			}
 
-			$arrayIDs = array();
-
 			$column_name = array( esc_html__( 'id', 'woo-product-excel-importer' ), esc_html__( 'TITLE', 'woo-product-excel-importer' ), esc_html__( 'DESCRIPTION', 'woo-product-excel-importer' ), esc_html__( 'EXCERPT', 'woo-product-excel-importer' ), ' ' . esc_html__( 'SKU', 'woo-product-excel-importer' ), ' ' . esc_html__( 'REGULAR PRICE', 'woo-product-excel-importer' ), ' ' . esc_html__( 'SALE PRICE', 'woo-product-excel-importer' ), ' ' . esc_html__( 'WEIGHT', 'woo-product-excel-importer' ), ' ' . esc_html__( 'STOCK', 'woo-product-excel-importer' ), ' ' . esc_html__( 'STOCK STATUS', 'woo-product-excel-importer' ), ' ' . esc_html__( 'WIDTH', 'woo-product-excel-importer' ), ' ' . esc_html__( 'LENGTH', 'woo-product-excel-importer' ), ' ' . esc_html__( 'HEIGHT', 'woo-product-excel-importer' ), ' ' . esc_html__( 'VIRTUAL', 'woo-product-excel-importer' ) );
-
-			$post_meta = array( '_sku', '_regular_price', '_sale_price', '_weight', '_stock', '_stock_status', '_width', '_length', '_height', '_virtual' );
 
 			?>
 			<div id="myProgress">
@@ -335,7 +328,6 @@ function woopei_exportProducts() {
 			while ( $query->have_posts() ) {
 				$query->the_post();
 				global $product;
-				global $woocommerce;
 
 				if ( $product->is_type( 'simple' ) ) {
 					?>

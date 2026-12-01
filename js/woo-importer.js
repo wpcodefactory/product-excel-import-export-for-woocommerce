@@ -38,7 +38,7 @@
 	});
 
 	$('.importer-wrap .nav-tab-wrapper a').click(function(e){
-		if($(this).hasClass("premium") ){
+		if($(this).hasClass("woopei-locked") ){
 			$('.importer-wrap').removeClass('loading');
 		}
 	});
@@ -55,6 +55,7 @@
 			});
 			wpeiData.append('_wpnonce',$("#_wpnonce").val());
 			wpeiData.append('importCategories',$("#importCategories").val() );
+			wpeiData.append('vocabularySelect',$("#vocabularySelect").val() );
 
 			$.ajax({
 						url: $(this).attr('action'),
@@ -342,7 +343,7 @@
 				}
 			}
 
-		$(".importer-wrap .premium").click(function(e){
+		$(".importer-wrap .woopei-locked").click(function(e){
 			e.preventDefault();
 			$("#woopeiPopup").slideDown();
 		});

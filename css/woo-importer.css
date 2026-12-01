@@ -82,24 +82,24 @@
 		font-size:1.2em;
 }
 
-.importer-wrap .premium{
+.importer-wrap .woopei-locked{
 	cursor:pointer;
 }
-.importer-wrap td.premium{
+.importer-wrap td.woopei-locked{
 	color:#ccc;
 }
-.importer-wrap span.premium{
+.importer-wrap span.woopei-locked{
 
 	color:#0085ba;
 }
-.importer-wrap span.premium:hover{
+.importer-wrap span.woopei-locked:hover{
 	text-decoration:underline;
 }
 
 .importer-wrap  .nav-tab-wrapper a.instructions{
 	color:#0085ba;
 }
-.importer-wrap  .nav-tab-wrapper a.premium{
+.importer-wrap  .nav-tab-wrapper a.woopei-locked{
 	color:#F08080;
 }
 
