@@ -452,7 +452,7 @@
 				var ajax_options = {
 					action: 'woopei_push_not',
 					data: 'title=1',
-					nonce: 'woopei_push_not',
+					nonce: woopei.push_not_nonce,
 					url: woopei.ajax_url,
 				};
 
@@ -465,7 +465,7 @@
 				var ajax_options = {
 					action: 'woopei_push_not',
 					data: 'title=1',
-					nonce: 'woopei_push_not',
+					nonce: woopei.push_not_nonce,
 					url: woopei.ajax_url,
 				};
 
@@ -478,7 +478,7 @@
 				var ajax_options = {
 					action: 'woopei_hide_rating',
 					data: 'title=1',
-					nonce: 'woopei_hide_rating',
+					nonce: woopei.rating_nonce,
 					url: woopei.ajax_url,
 				};
 

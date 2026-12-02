@@ -192,6 +192,7 @@ Both services are provided by WPFactory LLC. Terms and conditions: https://wpfac
 = 12.1.9 - 01/12/2026 =
 * Fix - Category importer now imports into any product taxonomy selected in the dropdown (removed the Pro-only taxonomy restriction and now honors the selected taxonomy).
 * Fix - Removed the raw `<style>` allowance from the extensions popup HTML sanitization.
+* Fix - Added nonce and capability checks to the notification-dismiss and rating-dismiss AJAX handlers (and removed their unauthenticated `nopriv` registrations).
 * Fix - Updated the WPFactory Cross-Selling library to v1.2.3.
 * Dev - Excluded unused PhpSpreadsheet components (chart renderers, sample helpers, legacy XLS/OLE reader/writer) and vendor dev files from the plugin package.
 * Dev - Renamed the internal "premium" CSS class to "woopei-locked" for locked Pro-feature placeholders.

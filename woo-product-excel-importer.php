@@ -16,7 +16,7 @@
  * License: GPLv2 or later
  * License URI: http://www.gnu.org/licenses/gpl-2.0.html
  * Created On: 10-05-2016
- * Updated On: 25-11-2026
+ * Updated On: 01-12-2026
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -80,6 +80,8 @@ function woopei_js() {
 		'hide_rating'      => $hide_rating,
 		'ajax_url'         => admin_url( 'admin-ajax.php' ),
 		'extensions_nonce' => wp_create_nonce( 'woopei_extensions' ),
+		'rating_nonce'     => wp_create_nonce( 'woopei_hide_rating' ),
+		'push_not_nonce'   => wp_create_nonce( 'woopei_push_not' ),
 		'exportfile'       => plugins_url( '/js/tableexport.js', __FILE__ ),
 	);
 	wp_localize_script( 'woopei_js', 'woopei', $woopei );
@@ -91,9 +93,7 @@ require plugin_dir_path( __FILE__ ) . '/import_categories.php';
 require plugin_dir_path( __FILE__ ) . '/export.php';
 
 add_action( 'wp_ajax_woopei_process', 'woopei_process' );
-add_action( 'wp_ajax_nopriv_woopei_process', 'woopei_process' );
 add_action( 'wp_ajax_woopei_exportProducts', 'woopei_exportProducts' );
-add_action( 'wp_ajax_nopriv_woopei_exportProducts', 'woopei_exportProducts' );
 
 add_action( 'admin_footer', 'woopeiPopup' );
 
@@ -283,7 +283,6 @@ function woopei_Rating() {
 }
 
 // check more if you like!
-add_action( 'wp_ajax_nopriv_woopei_extensions', 'woopei_extensions' );
 add_action( 'wp_ajax_woopei_extensions', 'woopei_extensions' );
 
 function woopei_extensions() {
@@ -495,13 +494,20 @@ function woopei_notification() {
 
 	}
 }
-add_action( 'wp_ajax_nopriv_woopei_push_not', 'woopei_push_not' );
 add_action( 'wp_ajax_woopei_push_not', 'woopei_push_not' );
 
 function woopei_push_not() {
 
+	check_ajax_referer( 'woopei_push_not', 'nonce' );
+
+	if ( ! current_user_can( 'wpeieWoo' ) ) {
+		wp_send_json_error( array( 'message' => 'Permission denied.' ), 403 );
+	}
+
 	delete_transient( 'woopei_notification' );
 	set_transient( 'woopei_notified', true );
+
+	wp_die();
 }
 
 add_action( 'wp_ajax_woopei_signup', 'woopei_signup' );
@@ -544,10 +550,17 @@ function woopei_signup() {
 	wp_send_json( wp_remote_retrieve_body( $response ) );
 }
 
-add_action( 'wp_ajax_nopriv_woopei_hide_rating', 'woopei_hide_rating' );
 add_action( 'wp_ajax_woopei_hide_rating', 'woopei_hide_rating' );
 
 function woopei_hide_rating() {
 
+	check_ajax_referer( 'woopei_hide_rating', 'nonce' );
+
+	if ( ! current_user_can( 'wpeieWoo' ) ) {
+		wp_send_json_error( array( 'message' => 'Permission denied.' ), 403 );
+	}
+
 	update_option( 'woopei_hide_rating', 1 );
+
+	wp_die();
 }
