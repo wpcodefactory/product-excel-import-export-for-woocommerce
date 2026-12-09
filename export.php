@@ -3,7 +3,7 @@
  * Product Excel Import & Export for WooCommerce - Woopei_Export_Products Class
  *
  * @author  WPFactory
- * @version 12.1.7
+ * @version 12.2.0
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -17,7 +17,7 @@ class Woopei_Export_Products {
 	public function exportProductsDisplay() {
 		?>
 		<h2>
-			<?php esc_html_e( 'EXPORT SIMPLE PRODUCTS', 'woo-product-excel-importer' ); ?>
+			<?php esc_html_e( 'EXPORT PRODUCTS', 'woo-product-excel-importer' ); ?>
 		</h2>
 		<p>
 			<i><?php esc_html_e( 'Important Note: always save the generated export file in xlsx format to a new excel for import use.', 'woo-product-excel-importer' ); ?></i>
@@ -64,7 +64,7 @@ class Woopei_Export_Products {
 						<tr>
 							<td class='woopei-locked'><?php esc_html_e( 'SKU', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?></td>
 							<td class='woopei-locked'>
-								<input type='text' name='sku' id='sku' disabled placeholder='<?php esc_html_e( 'by SKU - PRO', 'woo-product-excel-importer' ); ?>'/>
+								<input type='text' id='sku' disabled placeholder='<?php esc_html_e( 'by SKU - PRO', 'woo-product-excel-importer' ); ?>'/>
 							</td>
 							<td></td><td></td>
 						</tr>
@@ -73,13 +73,13 @@ class Woopei_Export_Products {
 								<?php esc_html_e( 'Regular Price', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?>
 							</td>
 							<td class='woopei-locked'>
-								<input type='number' name='regular_price' disabled id='regular_price' placeholder='<?php esc_html_e( 'Regular Price - PRO', 'woo-product-excel-importer' ); ?>'/>
+								<input type='number' disabled id='regular_price' placeholder='<?php esc_html_e( 'Regular Price - PRO', 'woo-product-excel-importer' ); ?>'/>
 							</td>
 							<td class='woopei-locked'>
 								<?php esc_html_e( 'Regular Price Selector', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?>
 							</td>
 							<td class='woopei-locked'>
-								<select name='price_selector' disabled id='price_selector'>
+								<select disabled id='price_selector'>
 									<option value=">">></option>
 									<option value=">=">>=</option>
 									<option value="<="><=</option>
@@ -94,14 +94,14 @@ class Woopei_Export_Products {
 								<?php esc_html_e( 'Sale Price', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?>
 							</td>
 							<td class='woopei-locked'>
-								<input type='number' name='sale_price' id='sale_price' disabled placeholder='<?php esc_html_e( 'Sale Price - PRO ', 'woo-product-excel-importer' ); ?>'/>
+								<input type='number' id='sale_price' disabled placeholder='<?php esc_html_e( 'Sale Price - PRO ', 'woo-product-excel-importer' ); ?>'/>
 							</td>
 
 							<td class='woopei-locked'>
 								<?php esc_html_e( 'Sale Price Selector', 'woo-product-excel-importer' ); ?> - <?php esc_html_e( 'PRO Version', 'woo-product-excel-importer' ); ?>
 							</td>
 							<td class='woopei-locked'>
-								<select name='sale_price_selector' disabled  id='sale_price_selector' >
+								<select disabled  id='sale_price_selector' >
 									<option value=">">></option>
 									<option value=">=">>=</option>
 									<option value="<="><=</option>
@@ -327,14 +327,11 @@ function woopei_exportProducts() {
 
 			while ( $query->have_posts() ) {
 				$query->the_post();
-				global $product;
-
-				if ( $product->is_type( 'simple' ) ) {
-					?>
+				?>
 									<tr>
 						<td><?php print esc_attr( get_the_ID() ); ?></td>
 						<?php if ( isset( $_REQUEST['toShowtitle'] ) ) { ?>
-							<td><?php esc_attr( the_title() ); ?></td>
+							<td><?php print esc_html( get_the_title() ); ?></td>
 						<?php } ?>
 						<?php if ( isset( $_REQUEST['toShowdescription'] ) ) { ?>
 							<td>
@@ -381,7 +378,6 @@ function woopei_exportProducts() {
 						}
 
 						print '</tr>';
-				}
 			}//end while
 			die;
 

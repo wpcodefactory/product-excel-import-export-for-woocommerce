@@ -20,7 +20,7 @@ Export your WooCommerce products in excel file to later do Inventory Stock Updat
 
 * **Product Import Simple** Products  with Excel
 * **Product Update Simple** Products  with Excel easily , stock inventory and prices updates.
-* **Product Export for Woocommerce of your Simple Products** in Excel - by the hit of a button!
+* **Product Export for Woocommerce of your Products** in Excel - by the hit of a button!
 * **Filter Product Exports** by keyword
 * **Import Product Categories tree** with excel - Independently from products to create your product categories hierarchy for your eShop.
 * **Data mapping** - Drag and drop Excel Columns to Product Fields easily. No More Hassle with CSV's!
@@ -29,7 +29,7 @@ Export your WooCommerce products in excel file to later do Inventory Stock Updat
 == OTHER FEATURES ==
 * Custom `wpeieWoo` capability to allow other roles to use the plugin
 
-== You need to Import / Export Variable Products? ==
+== You need to Import Variable Products or Export Variations? ==
 
 The [PRO Version](https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/ "Woo Product Importer Exporter Premium") of this wp plugin allows you to do Product Import Export for WooCommerce, **Simple or Variable with Multiple Attributes**,  **import Images & Galleries for custom fields - [ACF pro](https://www.advancedcustomfields.com/pro/ "ACF pro")**, **update products by ID, SKU** or TITLE. Moreover, **WPML compatibility** and multilingual support for product import , **Import [WooCommerce Subscription Products](https://woocommerce.com/products/woocommerce-subscriptions/ "WooCommerce Subscription Products")** , **Schedule Product Import with CRON** Job and create **Import Template** to Save Time, import **Product Categories with their Images**, all using Excel!
 
@@ -49,7 +49,7 @@ Lastly, added "wpeieWoo" user capability for admin, you are free to set this cap
 * PRODUCT IMPORT - SIMPLE & VARIABLE - You can upload simple products with attributes or variables, along with their attributes and their images!
 * Import [WooCommerce Subscription Products](https://woocommerce.com/products/woocommerce-subscriptions/ "WooCommerce Subscription Products")
 * Support for WPML WooCommerce Product Translations Import with Excel
-* Import / Export Affiliate/External products
+* Import Affiliate/External products and export their product URL and button text
 * Import Product Featured image
 * Import Product Image Gallery
 * Schedule Product Import / Update with CRON JOB
@@ -67,7 +67,7 @@ Lastly, added "wpeieWoo" user capability for admin, you are free to set this cap
 * Compatible with [Perfect Brands for WooCommerce](https://wordpress.org/plugins/perfect-woocommerce-brands/ "Perfect Brands for WooCommerce")
 * Compatible with [Variation Swatches for WooCommerce](https://wordpress.org/plugins/woo-variation-swatches/ "Variation Swatches for WooCommerce")
 * IMPORTS CUSTOM TAXONOMIES - along with product creation you can import terms for any custom taxonomy which is pre assigned to post type product.
-* EXPORT SIMPLE & VARIABLE PRODUCTS. The excel is providing the product or Variation ID, you can choose what products to show based on criteria and also choose which columns - product fields to export
+* EXPORT SIMPLE & VARIABLE PRODUCTS WITH THEIR VARIATIONS - The excel provides the product or Variation ID, and you can choose what products to show and which columns - product fields to export
 * DELETE PRODUCTS WITH EXCEL - Just like you can import multiple products, you can delete them as well. Deleting is based on ID or product Title.
 * IMPORT PRODUCT CATEGORIES with Images: you are able to import multiple product categories individually from product creation along with uploading Product Category Image. This allows you to complete your work a lot quicker, without missing out on important stuff such as e-shop categories.
 * DELETE CATEGORY TERMS THROUGH EXCEL FILE
@@ -188,6 +188,9 @@ Both services are provided by WPFactory LLC. Terms and conditions: https://wpfac
 4. WordPress Product Excel Import & Export Functionality
 
 == Changelog ==
+
+= 12.2.0 - 09/12/2026 =
+* Fix - Export now includes all product types (removed the simple-product-only restriction, which was a locked Pro feature).
 
 = 12.1.9 - 01/12/2026 =
 * Fix - Category importer now imports into any product taxonomy selected in the dropdown (removed the Pro-only taxonomy restriction and now honors the selected taxonomy).
