@@ -442,7 +442,7 @@ function woopei_extensions() {
 
 require plugin_dir_path( __FILE__ ) . '/lib/codecabin/plugin-deactivation-survey/deactivate-feedback-form.php';
 add_filter(
-	'codecabin_deactivate_feedback_form_plugins',
+	'wpfactory_vendor_codecabin_deactivate_feedback_form_plugins',
 	function ( $plugins ) {
 
 		$plugins[] = (object) array(

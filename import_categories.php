@@ -8,11 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-if ( ! class_exists( 'PhpOffice\PhpSpreadsheet\IOFactory' ) ) {
-	require plugin_dir_path( __FILE__ ) . '/Classes/autoload.php';
-}
-
-use PhpOffice\PhpSpreadsheet\IOFactory;
+use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IOFactory;
 
 class Woopei_Import_Categories {
 

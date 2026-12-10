@@ -1,6 +1,6 @@
 <?php
 
-namespace codecabin;
+namespace WPFactory\Vendor\Codecabin;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -12,9 +12,9 @@ global $pagenow;
 if($pagenow != "plugins.php")
 	return;
 
-if(defined('CODECABIN_DEACTIVATE_FEEDBACK_FORM_INCLUDED'))
+if(defined('WPFACTORY_VENDOR_CODECABIN_DEACTIVATE_FEEDBACK_FORM_INCLUDED'))
 	return;
-define('CODECABIN_DEACTIVATE_FEEDBACK_FORM_INCLUDED', true);
+define('WPFACTORY_VENDOR_CODECABIN_DEACTIVATE_FEEDBACK_FORM_INCLUDED', true);
 
 add_action('admin_enqueue_scripts', function() {
 
@@ -30,11 +30,11 @@ add_action('admin_enqueue_scripts', function() {
 	wp_enqueue_style('remodal', plugin_dir_url(__FILE__) . 'remodal.css', array(), $version);
 	wp_enqueue_style('remodal-default-theme', plugin_dir_url(__FILE__) . 'remodal-default-theme.css', array(), $version);
 
-	wp_enqueue_script('codecabin-deactivate-feedback-form', plugin_dir_url(__FILE__) . 'deactivate-feedback-form.js', array('jquery'), $version, true);
-	wp_enqueue_style('codecabin-deactivate-feedback-form', plugin_dir_url(__FILE__) . 'deactivate-feedback-form.css', array(), $version);
+	wp_enqueue_script('wpfactory-vendor-codecabin-deactivate-feedback-form', plugin_dir_url(__FILE__) . 'deactivate-feedback-form.js', array('jquery'), $version, true);
+	wp_enqueue_style('wpfactory-vendor-codecabin-deactivate-feedback-form', plugin_dir_url(__FILE__) . 'deactivate-feedback-form.css', array(), $version);
 	
 	// Localized strings
-	wp_localize_script('codecabin-deactivate-feedback-form', 'codecabin_deactivate_feedback_form_strings', array(
+	wp_localize_script('wpfactory-vendor-codecabin-deactivate-feedback-form', 'wpfactory_vendor_codecabin_deactivate_feedback_form_strings', array(
 		'ajax_url'					=> admin_url( 'admin-ajax.php' ),
 		'nonce'						=> wp_create_nonce( 'woopei_deactivate_feedback' ),
 		'quick_feedback'			=> __('We are sorry to see you go...', 'woo-product-excel-importer'),
@@ -53,7 +53,7 @@ add_action('admin_enqueue_scripts', function() {
 	));
 	
 	// Plugins
-	$plugins = apply_filters('codecabin_deactivate_feedback_form_plugins', array());
+	$plugins = apply_filters('wpfactory_vendor_codecabin_deactivate_feedback_form_plugins', array());
 	
 	// Reasons
 	$defaultReasons = array(
@@ -67,11 +67,11 @@ add_action('admin_enqueue_scripts', function() {
 	
 	foreach($plugins as $plugin)
 	{
-		$plugin->reasons = apply_filters('codecabin_deactivate_feedback_form_reasons', $defaultReasons, $plugin);
+		$plugin->reasons = apply_filters('wpfactory_vendor_codecabin_deactivate_feedback_form_reasons', $defaultReasons, $plugin);
 	}
 	
 	// Send plugin data
-	wp_localize_script('codecabin-deactivate-feedback-form', 'codecabin_deactivate_feedback_form_plugins', $plugins);
+	wp_localize_script('wpfactory-vendor-codecabin-deactivate-feedback-form', 'wpfactory_vendor_codecabin_deactivate_feedback_form_plugins', $plugins);
 });
 
 /**
@@ -80,7 +80,7 @@ add_action('admin_enqueue_scripts', function() {
  *  'version'	=> 'plugin-version'
  * @return array The plugins in the format described above
  */
-add_filter('codecabin_deactivate_feedback_form_plugins', function($plugins) {
+add_filter('wpfactory_vendor_codecabin_deactivate_feedback_form_plugins', function($plugins) {
 	return $plugins;
 });
 

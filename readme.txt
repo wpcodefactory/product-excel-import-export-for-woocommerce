@@ -191,6 +191,8 @@ Both services are provided by WPFactory LLC. Terms and conditions: https://wpfac
 
 = 12.2.0 - 09/12/2026 =
 * Fix - Export now includes all product types (removed the simple-product-only restriction, which was a locked Pro feature).
+* Dev - Consolidated all Composer dependencies (PhpSpreadsheet and its dependencies) into the root vendor/ folder, managed by a single composer.json.
+* Dev - Namespaced every bundled third-party library under the WPFactory\Vendor\ prefix to prevent conflicts with other plugins loading the same libraries, and prefixed the deactivation-survey library identifiers.
 
 = 12.1.9 - 01/12/2026 =
 * Fix - Category importer now imports into any product taxonomy selected in the dropdown (removed the Pro-only taxonomy restriction and now honors the selected taxonomy).

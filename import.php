@@ -9,11 +9,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-if ( ! class_exists( 'PhpOffice\PhpSpreadsheet\IOFactory' ) ) {
-	include plugin_dir_path( __FILE__ ) . '/Classes/autoload.php';
-}
-
-use PhpOffice\PhpSpreadsheet\IOFactory;
+use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IOFactory;
 
 /**
  * woopei_importProducts.

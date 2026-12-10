@@ -1,20 +1,20 @@
-.codecabin-deactivate-dialog
+.wpfactory-vendor-codecabin-deactivate-dialog
 {
 	text-align: left;
 	width: auto;
 }
 
-.codecabin-deactivate-dialog-buttons
+.wpfactory-vendor-codecabin-deactivate-dialog-buttons
 {
 	text-align: right;
 }
 
-.codecabin-deactivate-dialog
+.wpfactory-vendor-codecabin-deactivate-dialog
 {
 	width: auto !important;
 }
 
-.codecabin-deactivate-dialog h2
+.wpfactory-vendor-codecabin-deactivate-dialog h2
 {
 	color: gray;
 	font-variant: small-caps;
@@ -24,7 +24,7 @@
 	
 }
 
-.codecabin-deactivate-dialog input[name="comments"]
+.wpfactory-vendor-codecabin-deactivate-dialog input[name="comments"]
 {
 	width: 380px;
 }
