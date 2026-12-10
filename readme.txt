@@ -195,6 +195,7 @@ Both services are provided by WPFactory LLC. Terms and conditions: https://wpfac
 * Dev - Namespaced every bundled third-party library under the WPFactory\PEIE\Vendor\ prefix to prevent conflicts with other plugins loading the same libraries, and prefixed the deactivation-survey library identifiers.
 * Dev - Prefixed the plugin's script and style handles (`wpfactory-peie-*`) to avoid collisions with other plugins.
 * Dev - Prefixed the deactivation-survey filter hooks (`wpfactory_peie_vendor_codecabin_*`) to avoid collisions with other plugins.
+* Tested up to: 7.2.
 
 = 12.1.9 - 01/12/2026 =
 * Fix - Category importer now imports into any product taxonomy selected in the dropdown (removed the Pro-only taxonomy restriction and now honors the selected taxonomy).
