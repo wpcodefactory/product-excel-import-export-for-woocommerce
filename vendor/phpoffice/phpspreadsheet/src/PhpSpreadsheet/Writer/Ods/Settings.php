@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods;
 
-use WPFactory\Vendor\Composer\Pcre\Preg;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellAddress;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\Composer\Pcre\Preg;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellAddress;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
 class Settings extends WriterPart
 {

@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 
 class Depreciation
 {

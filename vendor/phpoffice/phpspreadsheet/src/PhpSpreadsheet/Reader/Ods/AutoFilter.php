@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Ods;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Ods;
 
 use DOMElement;
 use DOMNode;

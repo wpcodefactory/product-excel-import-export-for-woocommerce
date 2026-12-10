@@ -1,12 +1,12 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
 
 class StyleMerger
 {

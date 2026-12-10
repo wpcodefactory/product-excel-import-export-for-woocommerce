@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
 
 class NumberFormat extends Supervisor
 {

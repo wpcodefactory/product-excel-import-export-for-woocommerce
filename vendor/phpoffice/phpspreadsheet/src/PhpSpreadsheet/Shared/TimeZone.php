@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared;
 
 use DateTimeZone;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
 
 class TimeZone
 {

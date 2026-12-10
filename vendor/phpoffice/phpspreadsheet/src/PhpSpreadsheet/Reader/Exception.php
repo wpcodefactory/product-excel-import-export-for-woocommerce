@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
 
 class Exception extends PhpSpreadsheetException
 {

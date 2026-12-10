@@ -1,12 +1,12 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Color\BIFF8;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Color;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Color\BIFF8;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Color;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 
 class Formatter extends BaseFormatter
 {

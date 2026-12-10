@@ -1,18 +1,18 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\IRenderer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Collection\Memory;
-use WPFactory\Vendor\Psr\SimpleCache\CacheInterface;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\IRenderer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Collection\Memory;
+use WPFactory\PEIE\Vendor\Psr\SimpleCache\CacheInterface;
 use ReflectionClass;
 
 class Settings
 {
     /**
      * Class name of the chart renderer used for rendering charts
-     * eg: WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\JpGraph.
+     * eg: WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\JpGraph.
      *
      * @var null|class-string<IRenderer>
      */
@@ -53,7 +53,7 @@ class Settings
      * Identify to PhpSpreadsheet the external library to use for rendering charts.
      *
      * @param class-string<IRenderer> $rendererClassName Class name of the chart renderer
-     *    eg: WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\JpGraph
+     *    eg: WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\JpGraph
      */
     public static function setChartRenderer(string $rendererClassName): void
     {
@@ -73,7 +73,7 @@ class Settings
      * Return the Chart Rendering Library that PhpSpreadsheet is currently configured to use.
      *
      * @return null|class-string<IRenderer> Class name of the chart renderer
-     *    eg: WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\JpGraph
+     *    eg: WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\JpGraph
      */
     public static function getChartRenderer(): ?string
     {

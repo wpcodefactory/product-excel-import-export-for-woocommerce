@@ -8,7 +8,7 @@
  * @license    https://opensource.org/licenses/MIT    MIT
  */
 
-namespace WPFactory\Vendor\Matrix;
+namespace WPFactory\PEIE\Vendor\Matrix;
 
 /**
  * Matrix Builder class.

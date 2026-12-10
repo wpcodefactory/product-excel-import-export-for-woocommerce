@@ -2,11 +2,11 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Test;
+namespace WPFactory\PEIE\Vendor\ZipStream\Test;
 
 use PHPUnit\Framework\TestCase;
 use RuntimeException;
-use WPFactory\Vendor\ZipStream\PackField;
+use WPFactory\PEIE\Vendor\ZipStream\PackField;
 
 class PackFieldTest extends TestCase
 {

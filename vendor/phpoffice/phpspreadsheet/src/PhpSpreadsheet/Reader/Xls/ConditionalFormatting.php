@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Style\FillPattern;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Style\FillPattern;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
 
 class ConditionalFormatting extends Xls
 {

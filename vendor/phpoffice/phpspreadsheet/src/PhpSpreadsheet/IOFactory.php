@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\IReader;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\IWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\IReader;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\IWriter;
 
 /**
  * Factory to create readers and writers easily.

@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Engine\ArrayArgumentHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Engine\ArrayArgumentProcessor;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Engine\ArrayArgumentHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Engine\ArrayArgumentProcessor;
 
 trait ArrayEnabled
 {

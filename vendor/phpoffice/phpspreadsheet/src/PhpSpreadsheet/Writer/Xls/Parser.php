@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
 
-use WPFactory\Vendor\Composer\Pcre\Preg;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet as PhpspreadsheetWorksheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
+use WPFactory\PEIE\Vendor\Composer\Pcre\Preg;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet as PhpspreadsheetWorksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 
 // Original file header of PEAR::Spreadsheet_Excel_Writer_Parser (used as the base for this class):
 // -----------------------------------------------------------------------------------------
@@ -848,7 +848,7 @@ class Parser
     /**
      * Look up the index that corresponds to an external sheet name. The hash of
      * sheet names is updated by the addworksheet() method of the
-     * \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Workbook class.
+     * \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Workbook class.
      *
      * @param string $sheet_name Sheet name
      *
@@ -866,7 +866,7 @@ class Parser
     /**
      * This method is used to update the array of sheet names. It is
      * called by the addWorksheet() method of the
-     * \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Workbook class.
+     * \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Workbook class.
      *
      * @param string $name The name of the worksheet being added
      * @param int $index The index of the worksheet being added

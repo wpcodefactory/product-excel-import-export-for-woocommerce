@@ -1,12 +1,12 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Comment;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Comment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
 
 class Comments extends WriterPart
 {
@@ -23,7 +23,7 @@ class Comments extends WriterPart
      *
      * @return string XML Output
      */
-    public function writeComments(\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet): string
+    public function writeComments(\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet): string
     {
         // Create XML writer
         $objWriter = null;
@@ -99,7 +99,7 @@ class Comments extends WriterPart
      *
      * @return string XML Output
      */
-    public function writeVMLComments(\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet): string
+    public function writeVMLComments(\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet): string
     {
         // Create XML writer
         $objWriter = null;

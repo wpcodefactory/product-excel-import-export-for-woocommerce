@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard;
 
 class Currency extends CurrencyBase
 {

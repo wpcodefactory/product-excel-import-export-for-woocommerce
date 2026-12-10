@@ -2,18 +2,18 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream;
+namespace WPFactory\PEIE\Vendor\ZipStream;
 
 use Closure;
 use DateTimeInterface;
 use DeflateContext;
 use RuntimeException;
-use WPFactory\Vendor\ZipStream\Exception\FileSizeIncorrectException;
-use WPFactory\Vendor\ZipStream\Exception\OverflowException;
-use WPFactory\Vendor\ZipStream\Exception\ResourceActionException;
-use WPFactory\Vendor\ZipStream\Exception\SimulationFileUnknownException;
-use WPFactory\Vendor\ZipStream\Exception\StreamNotReadableException;
-use WPFactory\Vendor\ZipStream\Exception\StreamNotSeekableException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\FileSizeIncorrectException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\OverflowException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\ResourceActionException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\SimulationFileUnknownException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\StreamNotReadableException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\StreamNotSeekableException;
 
 /**
  * @internal

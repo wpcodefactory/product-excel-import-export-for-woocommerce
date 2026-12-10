@@ -1,16 +1,16 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher as SharedEscher;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer\SpContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE\Blip;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher as SharedEscher;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer\SpContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE\Blip;
 
 class Escher
 {

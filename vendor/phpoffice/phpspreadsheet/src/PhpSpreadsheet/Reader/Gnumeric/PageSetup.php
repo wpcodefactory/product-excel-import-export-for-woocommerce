@@ -1,11 +1,11 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageMargins;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageSetup as WorksheetPageSetup;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageMargins;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageSetup as WorksheetPageSetup;
 use SimpleXMLElement;
 
 class PageSetup

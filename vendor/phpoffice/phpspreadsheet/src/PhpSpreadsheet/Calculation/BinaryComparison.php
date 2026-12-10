@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 
 class BinaryComparison
 {

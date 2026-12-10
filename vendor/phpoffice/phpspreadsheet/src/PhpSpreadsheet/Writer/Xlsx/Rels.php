@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\BaseDrawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\BaseDrawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 
 class Rels extends WriterPart
 {
@@ -179,7 +179,7 @@ class Rels extends WriterPart
      *
      * @return string XML Output
      */
-    public function writeWorksheetRelationships(\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet, int $worksheetId = 1, bool $includeCharts = false, int $tableRef = 1, array &$zipContent = []): string
+    public function writeWorksheetRelationships(\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet, int $worksheetId = 1, bool $includeCharts = false, int $tableRef = 1, array &$zipContent = []): string
     {
         // Create XML writer
         $objWriter = null;
@@ -214,7 +214,7 @@ class Rels extends WriterPart
 
             // Use original $relPath to get original $rId.
             // Take first. In future can be overwritten.
-            // (! synchronize with \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Worksheet::writeDrawings)
+            // (! synchronize with \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Worksheet::writeDrawings)
             reset($drawingOriginalIds);
             $relPath = key($drawingOriginalIds);
             if (isset($relPath, $drawingOriginalIds[$relPath])) {
@@ -312,7 +312,7 @@ class Rels extends WriterPart
         return $objWriter->getData();
     }
 
-    private function writeUnparsedRelationship(\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet, XMLWriter $objWriter, string $relationship, string $type): void
+    private function writeUnparsedRelationship(\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet, XMLWriter $objWriter, string $relationship, string $type): void
     {
         $unparsedLoadedData = $worksheet->getParentOrThrow()->getUnparsedLoadedData();
         if (!isset($unparsedLoadedData['sheets'][$worksheet->getCodeName()][$relationship])) {
@@ -339,7 +339,7 @@ class Rels extends WriterPart
      *
      * @return string XML Output
      */
-    public function writeDrawingRelationships(\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet, int &$chartRef, bool $includeCharts = false): string
+    public function writeDrawingRelationships(\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet, int &$chartRef, bool $includeCharts = false): string
     {
         // Create XML writer
         $objWriter = null;
@@ -362,7 +362,7 @@ class Rels extends WriterPart
         while ($iterator->valid()) {
             $drawing = $iterator->current();
             if (
-                $drawing instanceof \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing
+                $drawing instanceof \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing
                 || $drawing instanceof MemoryDrawing
             ) {
                 // Write relationship for image drawing
@@ -405,7 +405,7 @@ class Rels extends WriterPart
      *
      * @return string XML Output
      */
-    public function writeHeaderFooterDrawingRelationships(\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet): string
+    public function writeHeaderFooterDrawingRelationships(\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet): string
     {
         // Create XML writer
         $objWriter = null;
@@ -438,7 +438,7 @@ class Rels extends WriterPart
         return $objWriter->getData();
     }
 
-    public function writeVMLDrawingRelationships(\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet): string
+    public function writeVMLDrawingRelationships(\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $worksheet): string
     {
         // Create XML writer
         $objWriter = null;

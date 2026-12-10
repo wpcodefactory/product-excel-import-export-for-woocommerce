@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend;
 
-use WPFactory\Vendor\Matrix\Matrix;
+use WPFactory\PEIE\Vendor\Matrix\Matrix;
 
 // Phpstan and Scrutinizer seem to have legitimate complaints.
 // $this->slope is specified where an array is expected in several places.

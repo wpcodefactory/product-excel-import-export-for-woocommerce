@@ -1,19 +1,19 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Protection;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Protection;
 
 class Style extends WriterPart
 {
@@ -412,7 +412,7 @@ class Style extends WriterPart
     /**
      * Write Cell Style Xf.
      */
-    private function writeCellStyleXf(XMLWriter $objWriter, \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style $style, Spreadsheet $spreadsheet, string $defaultAlignHash): void
+    private function writeCellStyleXf(XMLWriter $objWriter, \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style $style, Spreadsheet $spreadsheet, string $defaultAlignHash): void
     {
         // xf
         $objWriter->startElement('xf');
@@ -495,7 +495,7 @@ class Style extends WriterPart
     /**
      * Write Cell Style Dxf.
      */
-    private function writeCellStyleDxf(XMLWriter $objWriter, \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style $style): void
+    private function writeCellStyleDxf(XMLWriter $objWriter, \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style $style): void
     {
         // dxf
         $objWriter->startElement('dxf');
@@ -562,7 +562,7 @@ class Style extends WriterPart
     /**
      * Get an array of all styles.
      *
-     * @return \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style[] All styles in PhpSpreadsheet
+     * @return \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style[] All styles in PhpSpreadsheet
      */
     public function allStyles(Spreadsheet $spreadsheet): array
     {

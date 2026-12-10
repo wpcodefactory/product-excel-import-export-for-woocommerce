@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Helper;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Helper;
 
 use Stringable;
 

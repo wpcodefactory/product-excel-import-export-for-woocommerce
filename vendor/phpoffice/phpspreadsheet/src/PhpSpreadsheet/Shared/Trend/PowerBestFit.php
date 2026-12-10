@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend;
 
 class PowerBestFit extends BestFit
 {

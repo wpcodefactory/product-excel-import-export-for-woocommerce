@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception;
 
 class AddressHelper
 {

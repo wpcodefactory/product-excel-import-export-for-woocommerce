@@ -1,11 +1,11 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\Wizard;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\Wizard;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\Wizard;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\Wizard;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
 
 abstract class WizardAbstract
 {

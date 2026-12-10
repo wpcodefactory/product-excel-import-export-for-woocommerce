@@ -8,11 +8,11 @@
  * @license    https://opensource.org/licenses/MIT    MIT
  */
 
-namespace WPFactory\Vendor\Matrix;
+namespace WPFactory\PEIE\Vendor\Matrix;
 
 use Generator;
-use WPFactory\Vendor\Matrix\Decomposition\LU;
-use WPFactory\Vendor\Matrix\Decomposition\QR;
+use WPFactory\PEIE\Vendor\Matrix\Decomposition\LU;
+use WPFactory\PEIE\Vendor\Matrix\Decomposition\QR;
 
 /**
  * Matrix object.

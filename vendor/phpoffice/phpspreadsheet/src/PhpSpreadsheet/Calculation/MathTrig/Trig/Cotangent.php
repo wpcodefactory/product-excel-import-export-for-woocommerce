@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Trig;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Helpers;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\MathTrig\Helpers;
 
 class Cotangent
 {

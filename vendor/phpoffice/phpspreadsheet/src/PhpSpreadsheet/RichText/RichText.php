@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IComparable;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\IComparable;
 use Stringable;
 
 class RichText implements IComparable, Stringable

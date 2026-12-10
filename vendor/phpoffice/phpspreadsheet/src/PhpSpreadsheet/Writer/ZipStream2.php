@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer;
 
-use WPFactory\Vendor\ZipStream\Option\Archive;
-use WPFactory\Vendor\ZipStream\ZipStream;
+use WPFactory\PEIE\Vendor\ZipStream\Option\Archive;
+use WPFactory\PEIE\Vendor\ZipStream\ZipStream;
 
 /**
  * Either ZipStream2 or ZipStream3, but not both, may be used.

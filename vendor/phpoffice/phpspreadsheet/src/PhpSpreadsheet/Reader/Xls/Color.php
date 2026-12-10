@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
 
 class Color
 {

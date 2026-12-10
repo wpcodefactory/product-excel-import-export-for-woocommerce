@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
 abstract class DefinedName
 {

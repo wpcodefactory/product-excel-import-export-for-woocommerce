@@ -1,11 +1,11 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Logical;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Logical;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 
 class Operations
 {

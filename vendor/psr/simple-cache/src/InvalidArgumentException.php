@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\Psr\SimpleCache;
+namespace WPFactory\PEIE\Vendor\Psr\SimpleCache;
 
 /**
  * Exception interface for invalid cache arguments.

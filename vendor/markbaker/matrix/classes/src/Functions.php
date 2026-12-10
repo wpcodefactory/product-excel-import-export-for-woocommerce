@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\Matrix;
+namespace WPFactory\PEIE\Vendor\Matrix;
 
 class Functions
 {

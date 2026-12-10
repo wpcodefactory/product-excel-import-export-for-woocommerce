@@ -1,12 +1,12 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel;
 
 use DateTime;
 use DateTimeImmutable;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date as SharedDateHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date as SharedDateHelper;
 
 class DateValue
 {

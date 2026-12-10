@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer;
 
-use WPFactory\Vendor\ZipStream\ZipStream;
+use WPFactory\PEIE\Vendor\ZipStream\ZipStream;
 
 class ZipStream3
 {

@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
 
 class ChainedBlockStream
 {

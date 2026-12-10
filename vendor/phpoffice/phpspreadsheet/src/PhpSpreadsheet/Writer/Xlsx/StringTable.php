@@ -1,16 +1,16 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\ChartColor;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\Run;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet as ActualWorksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\ChartColor;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\Run;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet as ActualWorksheet;
 
 class StringTable extends WriterPart
 {

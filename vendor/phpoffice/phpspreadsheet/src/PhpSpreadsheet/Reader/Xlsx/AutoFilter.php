@@ -1,12 +1,12 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use SimpleXMLElement;
 
 class AutoFilter

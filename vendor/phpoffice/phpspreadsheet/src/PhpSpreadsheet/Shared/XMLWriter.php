@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 
 class XMLWriter extends \XMLWriter
 {

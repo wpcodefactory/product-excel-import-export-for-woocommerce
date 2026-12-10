@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Logical;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Logical;
 
 class Boolean
 {

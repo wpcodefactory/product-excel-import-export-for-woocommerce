@@ -1,11 +1,11 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 
 abstract class Pdf extends Html
 {

@@ -1,15 +1,15 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
 use SimpleXMLElement;
 
 class Styles

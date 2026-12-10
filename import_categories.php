@@ -8,7 +8,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IOFactory;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\IOFactory;
 
 class Woopei_Import_Categories {
 

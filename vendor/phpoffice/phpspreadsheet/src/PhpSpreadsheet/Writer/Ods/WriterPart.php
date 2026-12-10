@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods;
 
 abstract class WriterPart
 {

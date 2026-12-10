@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer;
 
 use AccBarPlot;
 use AccLinePlot;
@@ -9,8 +9,8 @@ use ContourPlot;
 use Graph;
 use GroupBarPlot;
 use LinePlot;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use PieGraph;
 use PiePlot;
 use PiePlot3D;

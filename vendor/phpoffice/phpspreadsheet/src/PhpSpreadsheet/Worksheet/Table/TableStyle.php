@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
 
 class TableStyle
 {

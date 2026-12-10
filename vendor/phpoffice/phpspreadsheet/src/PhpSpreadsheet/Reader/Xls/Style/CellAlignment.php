@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
 
 class CellAlignment
 {

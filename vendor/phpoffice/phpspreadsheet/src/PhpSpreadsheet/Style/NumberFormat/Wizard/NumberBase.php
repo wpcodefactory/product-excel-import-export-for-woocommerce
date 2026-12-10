@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat\Wizard;
 
 use NumberFormatter;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 use Stringable;
 
 abstract class NumberBase implements Stringable

@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
 class CellMatcher
 {

@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\TextData;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\TextData;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
 
 class Trim
 {

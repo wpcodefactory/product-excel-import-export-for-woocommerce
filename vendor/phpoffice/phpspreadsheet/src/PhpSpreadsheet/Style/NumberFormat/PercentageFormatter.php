@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 
 class PercentageFormatter extends BaseFormatter
 {

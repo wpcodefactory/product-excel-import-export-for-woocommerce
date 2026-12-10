@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 
 abstract class WriterPart
 {

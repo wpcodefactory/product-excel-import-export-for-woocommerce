@@ -1,14 +1,14 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader;
 
 use Closure;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\IValueBinder;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Security\XmlScanner;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\IValueBinder;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Security\XmlScanner;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
 
 abstract class BaseReader implements IReader
 {

@@ -1,6 +1,7 @@
 .wordpress-org/ export-ignore
 .gitignore export-ignore
 .github export-ignore
+/ignore/ export-ignore
 README.md export-ignore
 composer.lock export-ignore
 

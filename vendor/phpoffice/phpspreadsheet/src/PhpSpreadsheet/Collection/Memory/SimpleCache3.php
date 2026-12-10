@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Collection\Memory;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Collection\Memory;
 
 use DateInterval;
-use WPFactory\Vendor\Psr\SimpleCache\CacheInterface;
+use WPFactory\PEIE\Vendor\Psr\SimpleCache\CacheInterface;
 
 /**
  * This is the default implementation for in-memory cell collection.

@@ -1,11 +1,11 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Hyperlink;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IComparable;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing\Shadow;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Hyperlink;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\IComparable;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing\Shadow;
 use SimpleXMLElement;
 
 class BaseDrawing implements IComparable

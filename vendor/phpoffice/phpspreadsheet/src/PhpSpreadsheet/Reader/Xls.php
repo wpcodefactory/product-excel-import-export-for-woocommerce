@@ -1,34 +1,34 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataValidation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Style\CellFont;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Style\FillPattern;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\CodePage;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLERead;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Protection;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\SheetView;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataValidation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Style\CellFont;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls\Style\FillPattern;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\CodePage;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLERead;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Protection;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\SheetView;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
 // Original file header of ParseXL (used as the base for this class):
 // --------------------------------------------------------------------------------

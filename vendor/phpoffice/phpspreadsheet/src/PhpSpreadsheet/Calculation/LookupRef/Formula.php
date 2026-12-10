@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
 
 class Formula
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer;
 
 abstract class BaseWriter implements IWriter
 {

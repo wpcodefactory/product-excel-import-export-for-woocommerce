@@ -1,7 +1,7 @@
 <?php
 
-use WPFactory\Vendor\Complex\Complex as Complex;
-use WPFactory\Vendor\Complex\Operations;
+use WPFactory\PEIE\Vendor\Complex\Complex as Complex;
+use WPFactory\PEIE\Vendor\Complex\Operations;
 
 include(__DIR__ . '/../vendor/autoload.php');
 

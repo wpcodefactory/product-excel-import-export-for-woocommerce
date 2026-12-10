@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Test;
+namespace WPFactory\PEIE\Vendor\ZipStream\Test;
 
 trait Assertions
 {

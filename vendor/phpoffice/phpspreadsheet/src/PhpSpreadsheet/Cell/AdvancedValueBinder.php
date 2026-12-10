@@ -1,12 +1,12 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Engine\FormattedNumber;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Engine\FormattedNumber;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
 
 class AdvancedValueBinder extends DefaultValueBinder implements IValueBinder
 {

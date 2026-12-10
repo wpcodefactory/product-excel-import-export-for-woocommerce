@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Document;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Document;
 
 use DateTime;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\IntOrFloat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\IntOrFloat;
 
 class Properties
 {

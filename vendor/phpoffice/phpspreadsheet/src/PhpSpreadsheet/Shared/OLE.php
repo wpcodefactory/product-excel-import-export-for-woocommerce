@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared;
 
 // vim: set expandtab tabstop=4 shiftwidth=4:
 // +----------------------------------------------------------------------+
@@ -21,10 +21,10 @@ namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared;
 // +----------------------------------------------------------------------+
 //
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\ChainedBlockStream;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\Root;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\ChainedBlockStream;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\Root;
 
 /*
  * Array for storing OLE instances that are accessed from
@@ -200,7 +200,7 @@ class OLE
 
     /**
      * Returns a stream for use with fread() etc. External callers should
-     * use \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\File::getStream().
+     * use \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\File::getStream().
      *
      * @param int|OLE\PPS $blockIdOrPps block id or PPS
      *

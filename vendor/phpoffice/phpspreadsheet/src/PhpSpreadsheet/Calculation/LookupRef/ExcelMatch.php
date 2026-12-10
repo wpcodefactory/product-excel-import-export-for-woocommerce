@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Internal\WildcardMatch;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\ArrayEnabled;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Internal\WildcardMatch;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
 
 class ExcelMatch
 {

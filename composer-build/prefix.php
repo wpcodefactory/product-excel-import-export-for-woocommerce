@@ -5,7 +5,7 @@
  * WordPress plugins share one execution space, so every library bundled by the
  * plugin must use a unique namespace prefix. This script rewrites the standard
  * Composer namespaces of PhpSpreadsheet and its dependencies to the plugin's
- * own `WPFactory\Vendor\` prefix.
+ * own `WPFactory\PEIE\Vendor\` prefix.
  *
  * Usage (from the plugin root):
  *    composer update
@@ -22,7 +22,7 @@
  * @author WPFactory
  */
 
-if ( PHP_SAPI !== 'cli' ) {
+if ( ! defined( 'ABSPATH' ) && PHP_SAPI !== 'cli' ) {
 	exit( 1 );
 }
 
@@ -33,22 +33,22 @@ $vendorDir = isset( $argv[1] ) ? rtrim( $argv[1], '/\\' ) : dirname( __DIR__ ) .
 // substring of another, but keeping the PhpSpreadsheet rewrite first means any
 // internal references to the smaller libraries are handled afterwards.
 $prefixes = array(
-	'PhpOffice\\PhpSpreadsheet\\' => 'WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet\\',
-	'Composer\\Pcre\\'             => 'WPFactory\\Vendor\\Composer\\Pcre\\',
-	'Psr\\SimpleCache\\'           => 'WPFactory\\Vendor\\Psr\\SimpleCache\\',
-	'ZipStream\\'                  => 'WPFactory\\Vendor\\ZipStream\\',
-	'Matrix\\'                     => 'WPFactory\\Vendor\\Matrix\\',
-	'Complex\\'                    => 'WPFactory\\Vendor\\Complex\\',
+	'PhpOffice\\PhpSpreadsheet\\' => 'WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet\\',
+	'Composer\\Pcre\\'             => 'WPFactory\\PEIE\\Vendor\\Composer\\Pcre\\',
+	'Psr\\SimpleCache\\'           => 'WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache\\',
+	'ZipStream\\'                  => 'WPFactory\\PEIE\\Vendor\\ZipStream\\',
+	'Matrix\\'                     => 'WPFactory\\PEIE\\Vendor\\Matrix\\',
+	'Complex\\'                    => 'WPFactory\\PEIE\\Vendor\\Complex\\',
 );
 
 // "namespace X;" (root namespace, no trailing backslash) declarations.
 $rootNamespaces = array(
-	'PhpOffice\\PhpSpreadsheet' => 'WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet',
-	'Composer\\Pcre'             => 'WPFactory\\Vendor\\Composer\\Pcre',
-	'Psr\\SimpleCache'           => 'WPFactory\\Vendor\\Psr\\SimpleCache',
-	'ZipStream'                  => 'WPFactory\\Vendor\\ZipStream',
-	'Matrix'                     => 'WPFactory\\Vendor\\Matrix',
-	'Complex'                    => 'WPFactory\\Vendor\\Complex',
+	'PhpOffice\\PhpSpreadsheet' => 'WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet',
+	'Composer\\Pcre'             => 'WPFactory\\PEIE\\Vendor\\Composer\\Pcre',
+	'Psr\\SimpleCache'           => 'WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache',
+	'ZipStream'                  => 'WPFactory\\PEIE\\Vendor\\ZipStream',
+	'Matrix'                     => 'WPFactory\\PEIE\\Vendor\\Matrix',
+	'Complex'                    => 'WPFactory\\PEIE\\Vendor\\Complex',
 );
 
 $packageDirs = array(
@@ -92,7 +92,7 @@ foreach ( $packageDirs as $packageDir ) {
 
 		// Idempotency guard: never double-prefix if the script is re-run on an
 		// already-prefixed tree.
-		if ( false !== strpos( $contents, 'WPFactory\\Vendor\\' ) ) {
+		if ( false !== strpos( $contents, 'WPFactory\\PEIE\\Vendor\\' ) ) {
 			continue;
 		}
 
@@ -147,12 +147,12 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'WPFactory\\Vendor\\ZipStream\\' => array($vendorDir . '/maennchen/zipstream-php/src'),
-    'WPFactory\\Vendor\\Psr\\SimpleCache\\' => array($vendorDir . '/psr/simple-cache/src'),
-    'WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => array($vendorDir . '/phpoffice/phpspreadsheet/src/PhpSpreadsheet'),
-    'WPFactory\\Vendor\\Matrix\\' => array($vendorDir . '/markbaker/matrix/classes/src'),
-    'WPFactory\\Vendor\\Composer\\Pcre\\' => array($vendorDir . '/composer/pcre/src'),
-    'WPFactory\\Vendor\\Complex\\' => array($vendorDir . '/markbaker/complex/classes/src'),
+    'WPFactory\\PEIE\\Vendor\\ZipStream\\' => array($vendorDir . '/maennchen/zipstream-php/src'),
+    'WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache\\' => array($vendorDir . '/psr/simple-cache/src'),
+    'WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => array($vendorDir . '/phpoffice/phpspreadsheet/src/PhpSpreadsheet'),
+    'WPFactory\\PEIE\\Vendor\\Matrix\\' => array($vendorDir . '/markbaker/matrix/classes/src'),
+    'WPFactory\\PEIE\\Vendor\\Composer\\Pcre\\' => array($vendorDir . '/composer/pcre/src'),
+    'WPFactory\\PEIE\\Vendor\\Complex\\' => array($vendorDir . '/markbaker/complex/classes/src'),
 );
 PHP
 	);
@@ -165,39 +165,39 @@ PHP
     public static $prefixLengthsPsr4 = array (
         'W' => 
         array (
-            'WPFactory\\Vendor\\ZipStream\\' => 27,
-            'WPFactory\\Vendor\\Psr\\SimpleCache\\' => 33,
-            'WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => 42,
-            'WPFactory\\Vendor\\Matrix\\' => 24,
-            'WPFactory\\Vendor\\Composer\\Pcre\\' => 31,
-            'WPFactory\\Vendor\\Complex\\' => 25,
+            'WPFactory\\PEIE\\Vendor\\ZipStream\\' => 27,
+            'WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache\\' => 33,
+            'WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => 42,
+            'WPFactory\\PEIE\\Vendor\\Matrix\\' => 24,
+            'WPFactory\\PEIE\\Vendor\\Composer\\Pcre\\' => 31,
+            'WPFactory\\PEIE\\Vendor\\Complex\\' => 25,
         ),
     );
 PHP;
 
 	$newDirs = <<<'PHP'
     public static $prefixDirsPsr4 = array (
-        'WPFactory\\Vendor\\ZipStream\\' => 
+        'WPFactory\\PEIE\\Vendor\\ZipStream\\' => 
         array (
             0 => __DIR__ . '/..' . '/maennchen/zipstream-php/src',
         ),
-        'WPFactory\\Vendor\\Psr\\SimpleCache\\' => 
+        'WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache\\' => 
         array (
             0 => __DIR__ . '/..' . '/psr/simple-cache/src',
         ),
-        'WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => 
+        'WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => 
         array (
             0 => __DIR__ . '/..' . '/phpoffice/phpspreadsheet/src/PhpSpreadsheet',
         ),
-        'WPFactory\\Vendor\\Matrix\\' => 
+        'WPFactory\\PEIE\\Vendor\\Matrix\\' => 
         array (
             0 => __DIR__ . '/..' . '/markbaker/matrix/classes/src',
         ),
-        'WPFactory\\Vendor\\Composer\\Pcre\\' => 
+        'WPFactory\\PEIE\\Vendor\\Composer\\Pcre\\' => 
         array (
             0 => __DIR__ . '/..' . '/composer/pcre/src',
         ),
-        'WPFactory\\Vendor\\Complex\\' => 
+        'WPFactory\\PEIE\\Vendor\\Complex\\' => 
         array (
             0 => __DIR__ . '/..' . '/markbaker/complex/classes/src',
         ),

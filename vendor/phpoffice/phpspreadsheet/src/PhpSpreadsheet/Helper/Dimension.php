@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Helper;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Helper;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Drawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Drawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
 
 class Dimension
 {

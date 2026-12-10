@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart;
 
 interface IRenderer
 {

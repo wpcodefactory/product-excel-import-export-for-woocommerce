@@ -1,11 +1,11 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\LookupRef;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\AddressHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\DefinedName;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\AddressHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\DefinedName;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
 class Helpers
 {

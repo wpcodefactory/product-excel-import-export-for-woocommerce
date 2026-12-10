@@ -1,19 +1,19 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
 
 use DateTime;
 use DateTimeZone;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Internal\WildcardMatch;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\AddressRange;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellAddress;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellRange;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Internal\WildcardMatch;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\AddressRange;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellAddress;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellRange;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column\Rule;
 use Stringable;
 
 class AutoFilter implements Stringable
@@ -1068,7 +1068,7 @@ class AutoFilter implements Stringable
                     $this->{$key} = clone $value;
                 }
             } elseif ((is_array($value)) && ($key == 'columns')) {
-                //    The columns array of \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\AutoFilter objects
+                //    The columns array of \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\AutoFilter objects
                 $this->{$key} = [];
                 foreach ($value as $k => $v) {
                     $this->{$key}[$k] = clone $v;

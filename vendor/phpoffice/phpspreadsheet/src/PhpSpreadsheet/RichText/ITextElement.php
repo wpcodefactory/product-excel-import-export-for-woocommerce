@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
 
 interface ITextElement
 {

@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xml\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xml\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment as AlignmentStyles;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment as AlignmentStyles;
 use SimpleXMLElement;
 
 class Alignment extends StyleBase

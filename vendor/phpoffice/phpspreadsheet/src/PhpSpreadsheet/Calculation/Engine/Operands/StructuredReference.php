@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Engine\Operands;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Engine\Operands;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
 use Stringable;
 
 final class StructuredReference implements Operand, Stringable
@@ -81,7 +81,7 @@ final class StructuredReference implements Operand, Stringable
 
     /**
      * @throws Exception
-     * @throws \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception
+     * @throws \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception
      */
     public function parse(Cell $cell): string
     {
@@ -104,7 +104,7 @@ final class StructuredReference implements Operand, Stringable
 
     /**
      * @throws Exception
-     * @throws \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception
+     * @throws \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception
      */
     private function getTableStructure(Cell $cell): void
     {
@@ -132,7 +132,7 @@ final class StructuredReference implements Operand, Stringable
 
     /**
      * @throws Exception
-     * @throws \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception
+     * @throws \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception
      */
     private function getTableForCell(Cell $cell): Table
     {
@@ -152,7 +152,7 @@ final class StructuredReference implements Operand, Stringable
 
     /**
      * @throws Exception
-     * @throws \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception
+     * @throws \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception
      */
     private function getTableByName(Cell $cell): Table
     {
@@ -223,7 +223,7 @@ final class StructuredReference implements Operand, Stringable
 
     /**
      * @throws Exception
-     * @throws \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception
+     * @throws \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception
      */
     private function getColumnReference(): string
     {
@@ -247,7 +247,7 @@ final class StructuredReference implements Operand, Stringable
 
     /**
      * @throws Exception
-     * @throws \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception
+     * @throws \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception
      */
     private function validateParsedReference(string $reference): string
     {

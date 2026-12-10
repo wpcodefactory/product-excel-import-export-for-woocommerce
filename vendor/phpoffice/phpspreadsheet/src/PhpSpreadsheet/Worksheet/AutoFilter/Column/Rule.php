@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter\Column;
 
 class Rule
 {

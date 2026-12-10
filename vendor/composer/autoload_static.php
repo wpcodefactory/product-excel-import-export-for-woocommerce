@@ -10,40 +10,40 @@ class ComposerStaticInitWPFactoryWCPEIE
         'c8d460c769879e4903cad859e3e806fc' => __DIR__ . '/..' . '/wpfactory/wpfactory-cross-selling/src/php/my-plugins/loader.php',
     );
 
-        public static $prefixLengthsPsr4 = array (
+            public static $prefixLengthsPsr4 = array (
         'W' => 
         array (
-            'WPFactory\\Vendor\\ZipStream\\' => 27,
-            'WPFactory\\Vendor\\Psr\\SimpleCache\\' => 33,
-            'WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => 42,
-            'WPFactory\\Vendor\\Matrix\\' => 24,
-            'WPFactory\\Vendor\\Composer\\Pcre\\' => 31,
-            'WPFactory\\Vendor\\Complex\\' => 25,
+            'WPFactory\\PEIE\\Vendor\\ZipStream\\' => 27,
+            'WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache\\' => 33,
+            'WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => 42,
+            'WPFactory\\PEIE\\Vendor\\Matrix\\' => 24,
+            'WPFactory\\PEIE\\Vendor\\Composer\\Pcre\\' => 31,
+            'WPFactory\\PEIE\\Vendor\\Complex\\' => 25,
         ),
     );
 
-        public static $prefixDirsPsr4 = array (
-        'WPFactory\\Vendor\\ZipStream\\' => 
+            public static $prefixDirsPsr4 = array (
+        'WPFactory\\PEIE\\Vendor\\ZipStream\\' => 
         array (
             0 => __DIR__ . '/..' . '/maennchen/zipstream-php/src',
         ),
-        'WPFactory\\Vendor\\Psr\\SimpleCache\\' => 
+        'WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache\\' => 
         array (
             0 => __DIR__ . '/..' . '/psr/simple-cache/src',
         ),
-        'WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => 
+        'WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => 
         array (
             0 => __DIR__ . '/..' . '/phpoffice/phpspreadsheet/src/PhpSpreadsheet',
         ),
-        'WPFactory\\Vendor\\Matrix\\' => 
+        'WPFactory\\PEIE\\Vendor\\Matrix\\' => 
         array (
             0 => __DIR__ . '/..' . '/markbaker/matrix/classes/src',
         ),
-        'WPFactory\\Vendor\\Composer\\Pcre\\' => 
+        'WPFactory\\PEIE\\Vendor\\Composer\\Pcre\\' => 
         array (
             0 => __DIR__ . '/..' . '/composer/pcre/src',
         ),
-        'WPFactory\\Vendor\\Complex\\' => 
+        'WPFactory\\PEIE\\Vendor\\Complex\\' => 
         array (
             0 => __DIR__ . '/..' . '/markbaker/complex/classes/src',
         ),

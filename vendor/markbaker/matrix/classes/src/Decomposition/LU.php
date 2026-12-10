@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\Matrix\Decomposition;
+namespace WPFactory\PEIE\Vendor\Matrix\Decomposition;
 
-use WPFactory\Vendor\Matrix\Exception;
-use WPFactory\Vendor\Matrix\Matrix;
+use WPFactory\PEIE\Vendor\Matrix\Exception;
+use WPFactory\PEIE\Vendor\Matrix\Matrix;
 
 class LU
 {

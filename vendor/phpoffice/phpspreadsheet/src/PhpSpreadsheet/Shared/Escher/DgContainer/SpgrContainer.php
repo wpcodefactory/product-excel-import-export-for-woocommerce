@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer;
 
 class SpgrContainer
 {

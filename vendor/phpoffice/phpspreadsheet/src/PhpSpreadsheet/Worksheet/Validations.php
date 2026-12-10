@@ -1,11 +1,11 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\AddressRange;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellAddress;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellRange;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\AddressRange;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellAddress;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellRange;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as SpreadsheetException;
 
 class Validations
 {

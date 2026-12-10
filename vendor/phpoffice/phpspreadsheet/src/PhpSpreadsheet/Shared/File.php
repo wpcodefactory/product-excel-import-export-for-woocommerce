@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared;
 
-use WPFactory\Vendor\Composer\Pcre\Preg;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
+use WPFactory\PEIE\Vendor\Composer\Pcre\Preg;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
 use ZipArchive;
 
 class File

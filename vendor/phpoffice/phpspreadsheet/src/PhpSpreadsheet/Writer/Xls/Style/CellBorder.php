@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
 
 class CellBorder
 {

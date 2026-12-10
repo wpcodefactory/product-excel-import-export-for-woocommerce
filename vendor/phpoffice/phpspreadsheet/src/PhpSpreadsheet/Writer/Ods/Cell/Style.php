@@ -1,18 +1,18 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Cell;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Cell;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Helper\Dimension;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style as CellStyle;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\ColumnDimension;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\RowDimension;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Helper\Dimension;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style as CellStyle;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\ColumnDimension;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\RowDimension;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
 class Style
 {

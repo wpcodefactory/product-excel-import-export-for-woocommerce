@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
 
 class Layout
 {

@@ -1,37 +1,37 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\HashTable;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\BaseDrawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing as WorksheetDrawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Chart;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Comments;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\ContentTypes;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\DocProps;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Drawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Rels;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\RelsRibbon;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\RelsVBA;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\StringTable;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Style;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Table;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Theme;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Workbook;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\HashTable;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Fill;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\NumberFormat;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\BaseDrawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing as WorksheetDrawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Chart;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Comments;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\ContentTypes;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\DocProps;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Drawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Rels;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\RelsRibbon;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\RelsVBA;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\StringTable;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Style;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Table;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Theme;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Workbook;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx\Worksheet;
 use ZipArchive;
-use WPFactory\Vendor\ZipStream\Exception\OverflowException;
-use WPFactory\Vendor\ZipStream\ZipStream;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\OverflowException;
+use WPFactory\PEIE\Vendor\ZipStream\ZipStream;
 
 class Xlsx extends BaseWriter
 {
@@ -62,7 +62,7 @@ class Xlsx extends BaseWriter
     /**
      * Private unique Style HashTable.
      *
-     * @var HashTable<\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style>
+     * @var HashTable<\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style>
      */
     private HashTable $styleHashTable;
 
@@ -74,7 +74,7 @@ class Xlsx extends BaseWriter
     private HashTable $fillHashTable;
 
     /**
-     * Private unique \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font HashTable.
+     * Private unique \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font HashTable.
      *
      * @var HashTable<Font>
      */
@@ -95,7 +95,7 @@ class Xlsx extends BaseWriter
     private HashTable $numFmtHashTable;
 
     /**
-     * Private unique \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\BaseDrawing HashTable.
+     * Private unique \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\BaseDrawing HashTable.
      *
      * @var HashTable<BaseDrawing>
      */
@@ -561,7 +561,7 @@ class Xlsx extends BaseWriter
     /**
      * Get Style HashTable.
      *
-     * @return HashTable<\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style>
+     * @return HashTable<\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style>
      */
     public function getStyleHashTable(): HashTable
     {
@@ -589,7 +589,7 @@ class Xlsx extends BaseWriter
     }
 
     /**
-     * Get \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font HashTable.
+     * Get \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font HashTable.
      *
      * @return HashTable<Font>
      */
@@ -619,7 +619,7 @@ class Xlsx extends BaseWriter
     }
 
     /**
-     * Get \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\BaseDrawing HashTable.
+     * Get \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\BaseDrawing HashTable.
      *
      * @return HashTable<BaseDrawing>
      */

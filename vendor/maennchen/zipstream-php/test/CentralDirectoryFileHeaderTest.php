@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Test;
+namespace WPFactory\PEIE\Vendor\ZipStream\Test;
 
 use DateTimeImmutable;
 use PHPUnit\Framework\TestCase;
-use WPFactory\Vendor\ZipStream\CentralDirectoryFileHeader;
-use WPFactory\Vendor\ZipStream\CompressionMethod;
+use WPFactory\PEIE\Vendor\ZipStream\CentralDirectoryFileHeader;
+use WPFactory\PEIE\Vendor\ZipStream\CompressionMethod;
 
 class CentralDirectoryFileHeaderTest extends TestCase
 {

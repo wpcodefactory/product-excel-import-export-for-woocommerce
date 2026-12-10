@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
 
 class Alignment extends Supervisor
 {
@@ -175,8 +175,8 @@ class Alignment extends Supervisor
      * <code>
      * $spreadsheet->getActiveSheet()->getStyle('B2')->getAlignment()->applyFromArray(
      *        [
-     *            'horizontal'   => \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment::HORIZONTAL_CENTER,
-     *            'vertical'     => \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment::VERTICAL_CENTER,
+     *            'horizontal'   => \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment::HORIZONTAL_CENTER,
+     *            'vertical'     => \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment::VERTICAL_CENTER,
      *            'textRotation' => 0,
      *            'wrapText'     => TRUE
      *        ]

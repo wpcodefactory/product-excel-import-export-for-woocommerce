@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\Complex;
+namespace WPFactory\PEIE\Vendor\Complex;
 
 include(__DIR__ . '/../vendor/autoload.php');
 

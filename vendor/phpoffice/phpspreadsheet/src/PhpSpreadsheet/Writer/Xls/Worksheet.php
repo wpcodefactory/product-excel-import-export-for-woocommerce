@@ -1,24 +1,24 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
 
-use WPFactory\Vendor\Composer\Pcre\Preg;
+use WPFactory\PEIE\Vendor\Composer\Pcre\Preg;
 use GdImage;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\Run;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Xls;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Protection;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\SheetView;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\Run;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Xls;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Border;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Conditional;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Protection;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\PageSetup;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\SheetView;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 
 // Original file header of PEAR::Spreadsheet_Excel_Writer_Worksheet (used as the base for this class):
 // -----------------------------------------------------------------------------------------
@@ -140,12 +140,12 @@ class Worksheet extends BIFFwriter
     /**
      * Sheet object.
      */
-    public \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $phpSheet;
+    public \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $phpSheet;
 
     /**
      * Escher object corresponding to MSODRAWING.
      */
-    private ?\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher $escher = null;
+    private ?\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher $escher = null;
 
     /**
      * Array of font hashes associated to FONT records index.
@@ -167,9 +167,9 @@ class Worksheet extends BIFFwriter
      * @param array $colors Colour Table
      * @param Parser $parser The formula parser created for the Workbook
      * @param bool $preCalculateFormulas Flag indicating whether formulas should be calculated or just written
-     * @param \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $phpSheet The worksheet to write
+     * @param \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $phpSheet The worksheet to write
      */
-    public function __construct(int &$str_total, int &$str_unique, array &$str_table, array &$colors, Parser $parser, bool $preCalculateFormulas, \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $phpSheet, ?Workbook $writerWorkbook = null)
+    public function __construct(int &$str_total, int &$str_unique, array &$str_table, array &$colors, Parser $parser, bool $preCalculateFormulas, \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet $phpSheet, ?Workbook $writerWorkbook = null)
     {
         // It needs to call its parent's constructor explicitly
         parent::__construct();
@@ -246,7 +246,7 @@ class Worksheet extends BIFFwriter
 
         // Column dimensions
         if (($defaultWidth = $phpSheet->getDefaultColumnDimension()->getWidth()) < 0) {
-            $defaultWidth = \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Font::getDefaultColumnWidthByFont($phpSheet->getParentOrThrow()->getDefaultStyle()->getFont());
+            $defaultWidth = \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Font::getDefaultColumnWidthByFont($phpSheet->getParentOrThrow()->getDefaultStyle()->getFont());
         }
 
         $columnDimensions = $phpSheet->getColumnDimensions();
@@ -2501,7 +2501,7 @@ class Worksheet extends BIFFwriter
     /**
      * Get Escher object.
      */
-    public function getEscher(): ?\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher
+    public function getEscher(): ?\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher
     {
         return $this->escher;
     }
@@ -2509,7 +2509,7 @@ class Worksheet extends BIFFwriter
     /**
      * Set Escher object.
      */
-    public function setEscher(?\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher $escher): void
+    public function setEscher(?\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher $escher): void
     {
         $this->escher = $escher;
     }
@@ -2989,27 +2989,27 @@ class Worksheet extends BIFFwriter
             }
             // Underline type
             switch ($conditional->getStyle()->getFont()->getUnderline()) {
-                case \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_NONE:
+                case \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_NONE:
                     $dataBlockFont .= pack('C', 0x00);
                     $fontUnderline = 0;
 
                     break;
-                case \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_DOUBLE:
+                case \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_DOUBLE:
                     $dataBlockFont .= pack('C', 0x02);
                     $fontUnderline = 0;
 
                     break;
-                case \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_DOUBLEACCOUNTING:
+                case \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_DOUBLEACCOUNTING:
                     $dataBlockFont .= pack('C', 0x22);
                     $fontUnderline = 0;
 
                     break;
-                case \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_SINGLE:
+                case \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_SINGLE:
                     $dataBlockFont .= pack('C', 0x01);
                     $fontUnderline = 0;
 
                     break;
-                case \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_SINGLEACCOUNTING:
+                case \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_SINGLEACCOUNTING:
                     $dataBlockFont .= pack('C', 0x21);
                     $fontUnderline = 0;
 

@@ -1,31 +1,31 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\Run;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer\SpContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE\Blip;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\File;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\Root;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\BaseDrawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Parser;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Workbook;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Cell;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\Run;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer\SpContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE\Blip;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\File;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS\Root;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\BaseDrawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\MemoryDrawing;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Parser;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Workbook;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Worksheet;
 
 class Xls extends BaseWriter
 {
@@ -294,7 +294,7 @@ class Xls extends BaseWriter
                 $width = $drawing->getWidth();
                 $height = $drawing->getHeight();
 
-                $twoAnchor = \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Xls::oneAnchor2twoAnchor($sheet, $coordinates, $offsetX, $offsetY, $width, $height);
+                $twoAnchor = \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Xls::oneAnchor2twoAnchor($sheet, $coordinates, $offsetX, $offsetY, $width, $height);
 
                 if (is_array($twoAnchor)) {
                     $spContainer->setStartCoordinates($twoAnchor['startCoordinates']);

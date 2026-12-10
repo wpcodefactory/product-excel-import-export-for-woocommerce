@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Helper\Dimension as CssDimension;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Helper\Dimension as CssDimension;
 
 class RowDimension extends Dimension
 {

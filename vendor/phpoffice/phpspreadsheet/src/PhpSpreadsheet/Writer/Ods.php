@@ -1,18 +1,18 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Content;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Meta;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\MetaInf;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Mimetype;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Settings;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Styles;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Thumbnails;
-use WPFactory\Vendor\ZipStream\Exception\OverflowException;
-use WPFactory\Vendor\ZipStream\ZipStream;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Content;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Meta;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\MetaInf;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Mimetype;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Settings;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Styles;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Ods\Thumbnails;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\OverflowException;
+use WPFactory\PEIE\Vendor\ZipStream\ZipStream;
 
 class Ods extends BaseWriter
 {

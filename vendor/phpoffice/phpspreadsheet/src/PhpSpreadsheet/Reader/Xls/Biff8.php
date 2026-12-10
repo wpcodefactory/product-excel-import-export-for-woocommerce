@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Exception as ReaderException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
 
 class Biff8 extends Xls
 {

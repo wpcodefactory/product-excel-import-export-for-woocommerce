@@ -9,7 +9,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IOFactory;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\IOFactory;
 
 /**
  * woopei_importProducts.

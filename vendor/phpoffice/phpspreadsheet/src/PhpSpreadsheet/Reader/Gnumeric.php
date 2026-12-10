@@ -1,19 +1,19 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\DefinedName;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric\PageSetup;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric\Properties;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric\Styles;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Security\XmlScanner;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\ReferenceHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\DefinedName;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric\PageSetup;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric\Properties;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Gnumeric\Styles;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Security\XmlScanner;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\ReferenceHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\File;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 use SimpleXMLElement;
 use XMLReader;
 

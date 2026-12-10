@@ -3,7 +3,7 @@
  * Plugin Name: Product Excel Import & Export for WooCommerce
  * Plugin URI: https://extend-wp.com/product-import-export-for-woocommerce-with-excel/
  * Description: WordPress Plugin to Import/Update/Export Simple products for WooCommerce in Bulk with Excel.
- * Version: 12.2.0-dev
+ * Version: 12.2.0
  * Author: WPFactory
  * Author URI: https://wpfactory.com
  * Text Domain: woo-product-excel-importer
@@ -16,12 +16,12 @@
  * License: GPLv2 or later
  * License URI: http://www.gnu.org/licenses/gpl-2.0.html
  * Created On: 10-05-2016
- * Updated On: 09-12-2026
+ * Updated On: 10-12-2026
  */
 
 defined( 'ABSPATH' ) || exit;
 
-defined( 'WPFACTORY_WC_PEIE_VERSION' ) || define( 'WPFACTORY_WC_PEIE_VERSION', '12.2.0-dev-20261209-1732' );
+defined( 'WPFACTORY_WC_PEIE_VERSION' ) || define( 'WPFACTORY_WC_PEIE_VERSION', '12.2.0' );
 
 defined( 'WPFACTORY_WC_PEIE_FILE' ) || define( 'WPFACTORY_WC_PEIE_FILE', __FILE__ );
 
@@ -68,12 +68,12 @@ function woopei_js() {
 		return;
 	}
 
-	wp_enqueue_style( 'woo-importer_css', plugins_url( '/css/woo-importer.css', __FILE__ ), array(), WPFACTORY_WC_PEIE_VERSION );
+	wp_enqueue_style( 'wpfactory-peie-woo-importer-css', plugins_url( '/css/woo-importer.css', __FILE__ ), array(), WPFACTORY_WC_PEIE_VERSION );
 
-	wp_enqueue_script( 'woo-importer-xlsx', plugins_url( '/js/xlsx.js', __FILE__ ), array( 'jquery' ), WPFACTORY_WC_PEIE_VERSION, true );
-	wp_enqueue_script( 'woo-importer-filesaver', plugins_url( '/js/filesaver.js', __FILE__ ), array( 'jquery' ), WPFACTORY_WC_PEIE_VERSION, true );
+	wp_enqueue_script( 'wpfactory-peie-woo-importer-xlsx', plugins_url( '/js/xlsx.js', __FILE__ ), array( 'jquery' ), WPFACTORY_WC_PEIE_VERSION, true );
+	wp_enqueue_script( 'wpfactory-peie-woo-importer-filesaver', plugins_url( '/js/filesaver.js', __FILE__ ), array( 'jquery' ), WPFACTORY_WC_PEIE_VERSION, true );
 
-	wp_enqueue_script( 'woopei_js', plugins_url( '/js/woo-importer.js', __FILE__ ), array( 'jquery', 'jquery-ui-core', 'jquery-ui-draggable', 'jquery-ui-droppable' ), WPFACTORY_WC_PEIE_VERSION, true );
+	wp_enqueue_script( 'wpfactory-peie-woo-importer', plugins_url( '/js/woo-importer.js', __FILE__ ), array( 'jquery', 'jquery-ui-core', 'jquery-ui-draggable', 'jquery-ui-droppable' ), WPFACTORY_WC_PEIE_VERSION, true );
 
 	$hide_rating = esc_js( get_option( 'woopei_hide_rating' ) );
 	$woopei      = array(
@@ -84,7 +84,7 @@ function woopei_js() {
 		'push_not_nonce'   => wp_create_nonce( 'woopei_push_not' ),
 		'exportfile'       => plugins_url( '/js/tableexport.js', __FILE__ ),
 	);
-	wp_localize_script( 'woopei_js', 'woopei', $woopei );
+	wp_localize_script( 'wpfactory-peie-woo-importer', 'woopei', $woopei );
 }
 add_action( 'admin_enqueue_scripts', 'woopei_js' );
 
@@ -442,7 +442,7 @@ function woopei_extensions() {
 
 require plugin_dir_path( __FILE__ ) . '/lib/codecabin/plugin-deactivation-survey/deactivate-feedback-form.php';
 add_filter(
-	'wpfactory_vendor_codecabin_deactivate_feedback_form_plugins',
+	'wpfactory_peie_vendor_codecabin_deactivate_feedback_form_plugins',
 	function ( $plugins ) {
 
 		$plugins[] = (object) array(

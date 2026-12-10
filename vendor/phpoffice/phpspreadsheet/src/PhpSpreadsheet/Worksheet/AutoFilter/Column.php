@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\AutoFilter;
 
 class Column
 {
@@ -366,7 +366,7 @@ class Column
                 // Detach from autofilter parent
                 $this->parent = null;
             } elseif ($key === 'ruleset') {
-                // The columns array of \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\AutoFilter objects
+                // The columns array of \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\AutoFilter objects
                 $this->ruleset = [];
                 foreach ($value as $k => $v) {
                     $cloned = clone $v;

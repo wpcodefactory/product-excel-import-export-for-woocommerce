@@ -1,23 +1,23 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Axis;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\AxisText;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\ChartColor;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\DataSeries;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\DataSeriesValues;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\GridLines;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Layout;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Legend;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\PlotArea;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Properties as ChartProperties;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Title;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\TrendLine;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Axis;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\AxisText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\ChartColor;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\DataSeries;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\DataSeriesValues;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\GridLines;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Layout;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Legend;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\PlotArea;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Properties as ChartProperties;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Title;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\TrendLine;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\RichText\RichText;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
 use SimpleXMLElement;
 
 class Chart
@@ -74,7 +74,7 @@ class Chart
         return null;
     }
 
-    public function readChart(SimpleXMLElement $chartElements, string $chartName): \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart
+    public function readChart(SimpleXMLElement $chartElements, string $chartName): \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart
     {
         $chartElementsC = $chartElements->children($this->cNamespace);
 
@@ -464,7 +464,7 @@ class Chart
                     }
             }
         }
-        $chart = new \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart($chartName, $title, $legend, $plotArea, $plotVisOnly, (string) $dispBlanksAs, $XaxisLabel, $YaxisLabel, $xAxis, $yAxis);
+        $chart = new \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart($chartName, $title, $legend, $plotArea, $plotVisOnly, (string) $dispBlanksAs, $XaxisLabel, $YaxisLabel, $xAxis, $yAxis);
         if ($chartNoFill) {
             $chart->setNoFill(true);
         }

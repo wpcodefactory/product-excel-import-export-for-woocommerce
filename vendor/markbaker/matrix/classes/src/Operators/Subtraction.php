@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\Matrix\Operators;
+namespace WPFactory\PEIE\Vendor\Matrix\Operators;
 
-use WPFactory\Vendor\Matrix\Matrix;
-use WPFactory\Vendor\Matrix\Exception;
+use WPFactory\PEIE\Vendor\Matrix\Matrix;
+use WPFactory\PEIE\Vendor\Matrix\Exception;
 
 class Subtraction extends Operator
 {

@@ -1,11 +1,11 @@
 <?php
 
-namespace WPFactory\Vendor\Matrix\Operators;
+namespace WPFactory\PEIE\Vendor\Matrix\Operators;
 
-use WPFactory\Vendor\Matrix\Div0Exception;
-use WPFactory\Vendor\Matrix\Exception;
-use \WPFactory\Vendor\Matrix\Matrix;
-use \WPFactory\Vendor\Matrix\Functions;
+use WPFactory\PEIE\Vendor\Matrix\Div0Exception;
+use WPFactory\PEIE\Vendor\Matrix\Exception;
+use \WPFactory\PEIE\Vendor\Matrix\Matrix;
+use \WPFactory\PEIE\Vendor\Matrix\Functions;
 
 class Division extends Multiplication
 {

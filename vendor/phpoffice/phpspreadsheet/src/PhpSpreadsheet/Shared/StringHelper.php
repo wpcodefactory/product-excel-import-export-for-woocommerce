@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared;
 
 class StringHelper
 {
@@ -543,7 +543,7 @@ class StringHelper
 
     /**
      * Set the decimal separator. Only used by NumberFormat::toFormattedString()
-     * to format output by \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Html and \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Pdf.
+     * to format output by \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Html and \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Pdf.
      *
      * @param ?string $separator Character for decimal separator
      */
@@ -567,7 +567,7 @@ class StringHelper
 
     /**
      * Set the thousands separator. Only used by NumberFormat::toFormattedString()
-     * to format output by \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Html and \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Pdf.
+     * to format output by \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Html and \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Pdf.
      *
      * @param ?string $separator Character for thousands separator
      */
@@ -591,7 +591,7 @@ class StringHelper
 
     /**
      * Set the currency code. Only used by NumberFormat::toFormattedString()
-     *        to format output by \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Html and \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Pdf.
+     *        to format output by \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Html and \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Pdf.
      *
      * @param ?string $currencyCode Character for currency code
      */

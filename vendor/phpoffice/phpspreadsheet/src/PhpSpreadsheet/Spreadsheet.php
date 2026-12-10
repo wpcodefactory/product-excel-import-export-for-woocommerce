@@ -1,18 +1,18 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet;
 
 use JsonSerializable;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\IValueBinder;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Document\Properties;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Document\Security;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Iterator;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Calculation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\IValueBinder;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Document\Properties;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Document\Security;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Date;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Iterator;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
 class Spreadsheet implements JsonSerializable
 {

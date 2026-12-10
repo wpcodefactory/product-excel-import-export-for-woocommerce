@@ -1,14 +1,14 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Protection;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Style\CellAlignment;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Style\CellBorder;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Style\CellFill;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Alignment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Protection;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Style;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Style\CellAlignment;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Style\CellBorder;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls\Style\CellFill;
 
 // Original file header of PEAR::Spreadsheet_Excel_Writer_Format (used as the base for this class):
 // -----------------------------------------------------------------------------------------

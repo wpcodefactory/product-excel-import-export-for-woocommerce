@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Document\Properties as DocumentProperties;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Security\XmlScanner;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Document\Properties as DocumentProperties;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Security\XmlScanner;
 use SimpleXMLElement;
 
 class Properties

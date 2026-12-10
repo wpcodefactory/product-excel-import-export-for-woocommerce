@@ -1,10 +1,10 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IComparable;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\ConditionalColorScale;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\ConditionalDataBar;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\IComparable;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\ConditionalColorScale;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\ConditionalFormatting\ConditionalDataBar;
 
 class Conditional implements IComparable
 {

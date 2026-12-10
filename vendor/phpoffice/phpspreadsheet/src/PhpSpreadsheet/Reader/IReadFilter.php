@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader;
 
 interface IReadFilter
 {

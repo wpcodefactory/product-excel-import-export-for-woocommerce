@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
 
 // vim: set expandtab tabstop=4 shiftwidth=4:
 // +----------------------------------------------------------------------+
@@ -20,8 +20,8 @@ namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
 // | Based on OLE::Storage_Lite by Kawai, Takanori                        |
 // +----------------------------------------------------------------------+
 //
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
 
 /**
  * Class for creating File PPS's for OLE containers.

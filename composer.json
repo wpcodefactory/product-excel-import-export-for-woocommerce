@@ -17,12 +17,12 @@
   },
   "autoload": {
     "psr-4": {
-      "WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet\\": "vendor/phpoffice/phpspreadsheet/src/PhpSpreadsheet",
-      "WPFactory\\Vendor\\Composer\\Pcre\\": "vendor/composer/pcre/src",
-      "WPFactory\\Vendor\\Psr\\SimpleCache\\": "vendor/psr/simple-cache/src",
-      "WPFactory\\Vendor\\ZipStream\\": "vendor/maennchen/zipstream-php/src",
-      "WPFactory\\Vendor\\Matrix\\": "vendor/markbaker/matrix/classes/src",
-      "WPFactory\\Vendor\\Complex\\": "vendor/markbaker/complex/classes/src"
+      "WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet\\": "vendor/phpoffice/phpspreadsheet/src/PhpSpreadsheet",
+      "WPFactory\\PEIE\\Vendor\\Composer\\Pcre\\": "vendor/composer/pcre/src",
+      "WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache\\": "vendor/psr/simple-cache/src",
+      "WPFactory\\PEIE\\Vendor\\ZipStream\\": "vendor/maennchen/zipstream-php/src",
+      "WPFactory\\PEIE\\Vendor\\Matrix\\": "vendor/markbaker/matrix/classes/src",
+      "WPFactory\\PEIE\\Vendor\\Complex\\": "vendor/markbaker/complex/classes/src"
     }
   },
   "scripts": {

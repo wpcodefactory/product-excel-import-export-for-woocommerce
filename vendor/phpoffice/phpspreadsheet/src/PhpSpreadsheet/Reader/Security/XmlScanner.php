@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Security;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Security;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader;
 
 class XmlScanner
 {

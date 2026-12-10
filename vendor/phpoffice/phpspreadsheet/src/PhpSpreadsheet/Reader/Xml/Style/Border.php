@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xml\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xml\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Border as BorderStyle;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Border as BorderStyle;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Borders;
 use SimpleXMLElement;
 
 class Border extends StyleBase

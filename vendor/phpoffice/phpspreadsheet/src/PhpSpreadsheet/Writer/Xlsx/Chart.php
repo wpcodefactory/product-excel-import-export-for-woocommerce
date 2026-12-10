@@ -1,21 +1,21 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xlsx;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Axis;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\ChartColor;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\DataSeries;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\DataSeriesValues;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Layout;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Legend;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\PlotArea;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Properties;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Title;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\TrendLine;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Axis;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\ChartColor;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\DataSeries;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\DataSeriesValues;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Layout;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Legend;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\PlotArea;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Properties;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Title;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\TrendLine;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xlsx\Namespaces;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\XMLWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Exception as WriterException;
 
 class Chart extends WriterPart
 {
@@ -26,7 +26,7 @@ class Chart extends WriterPart
      *
      * @return string XML Output
      */
-    public function writeChart(\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart $chart, bool $calculateCellValues = true): string
+    public function writeChart(\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart $chart, bool $calculateCellValues = true): string
     {
         // Create XML writer
         $objWriter = null;

@@ -1,8 +1,8 @@
 <?php declare(strict_types=1);
 
-namespace WPFactory\Vendor\Composer\Pcre\PHPStan;
+namespace WPFactory\PEIE\Vendor\Composer\Pcre\PHPStan;
 
-use WPFactory\Vendor\Composer\Pcre\Preg;
+use WPFactory\PEIE\Vendor\Composer\Pcre\Preg;
 use PhpParser\Node\Expr\StaticCall;
 use PHPStan\Analyser\Scope;
 use PHPStan\Reflection\MethodReflection;

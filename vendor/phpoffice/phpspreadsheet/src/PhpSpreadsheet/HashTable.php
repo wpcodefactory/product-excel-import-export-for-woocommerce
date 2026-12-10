@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet;
 
 /**
  * @template T of IComparable

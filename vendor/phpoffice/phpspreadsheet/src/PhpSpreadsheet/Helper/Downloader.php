@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Helper;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Helper;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception;
 
 /**
  * Assist downloading files when samples are run in browser.

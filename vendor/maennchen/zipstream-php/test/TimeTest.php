@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Test;
+namespace WPFactory\PEIE\Vendor\ZipStream\Test;
 
 use DateTimeImmutable;
 use PHPUnit\Framework\TestCase;
-use WPFactory\Vendor\ZipStream\Exception\DosTimeOverflowException;
-use WPFactory\Vendor\ZipStream\Time;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\DosTimeOverflowException;
+use WPFactory\PEIE\Vendor\ZipStream\Time;
 
 class TimeTest extends TestCase
 {

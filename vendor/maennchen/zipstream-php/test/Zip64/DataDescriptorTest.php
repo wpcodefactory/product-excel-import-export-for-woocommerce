@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Test\Zip64;
+namespace WPFactory\PEIE\Vendor\ZipStream\Test\Zip64;
 
 use PHPUnit\Framework\TestCase;
-use WPFactory\Vendor\ZipStream\Zip64\DataDescriptor;
+use WPFactory\PEIE\Vendor\ZipStream\Zip64\DataDescriptor;
 
 class DataDescriptorTest extends TestCase
 {

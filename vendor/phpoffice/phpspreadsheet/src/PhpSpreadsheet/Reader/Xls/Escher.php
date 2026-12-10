@@ -1,16 +1,16 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer\SpContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE\Blip;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xls;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DgContainer\SpgrContainer\SpContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher\DggContainer\BstoreContainer\BSE\Blip;
 
 class Escher
 {
@@ -51,12 +51,12 @@ class Escher
     /**
      * The object to be returned by the reader. Modified during load.
      */
-    private BSE|BstoreContainer|DgContainer|DggContainer|\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher|SpContainer|SpgrContainer $object;
+    private BSE|BstoreContainer|DgContainer|DggContainer|\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher|SpContainer|SpgrContainer $object;
 
     /**
      * Create a new Escher instance.
      */
-    public function __construct(BSE|BstoreContainer|DgContainer|DggContainer|\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher|SpContainer|SpgrContainer $object)
+    public function __construct(BSE|BstoreContainer|DgContainer|DggContainer|\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher|SpContainer|SpgrContainer $object)
     {
         $this->object = $object;
     }
@@ -85,7 +85,7 @@ class Escher
     /**
      * Load Escher stream data. May be a partial Escher stream.
      */
-    public function load(string $data): BSE|BstoreContainer|DgContainer|DggContainer|\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher|SpContainer|SpgrContainer
+    public function load(string $data): BSE|BstoreContainer|DgContainer|DggContainer|\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Escher|SpContainer|SpgrContainer
     {
         $this->data = $data;
 

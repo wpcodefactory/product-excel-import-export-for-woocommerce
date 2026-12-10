@@ -9,7 +9,7 @@
  * the LICENSE file that was distributed with this source code.
  */
 
-namespace WPFactory\Vendor\Composer\Pcre;
+namespace WPFactory\PEIE\Vendor\Composer\Pcre;
 
 class PcreException extends \RuntimeException
 {

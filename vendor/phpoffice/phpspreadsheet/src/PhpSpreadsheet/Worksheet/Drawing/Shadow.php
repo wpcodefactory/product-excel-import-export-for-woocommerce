@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Drawing;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IComparable;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Color;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\IComparable;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Color;
 
 class Shadow implements IComparable
 {

@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Test;
+namespace WPFactory\PEIE\Vendor\ZipStream\Test;
 
 use DateTimeImmutable;
 use GuzzleHttp\Psr7\Response;
@@ -12,18 +12,18 @@ use PHPUnit\Framework\TestCase;
 use Psr\Http\Message\StreamInterface;
 use RuntimeException;
 use ZipArchive;
-use WPFactory\Vendor\ZipStream\CompressionMethod;
-use WPFactory\Vendor\ZipStream\Exception\FileNotFoundException;
-use WPFactory\Vendor\ZipStream\Exception\FileNotReadableException;
-use WPFactory\Vendor\ZipStream\Exception\FileSizeIncorrectException;
-use WPFactory\Vendor\ZipStream\Exception\OverflowException;
-use WPFactory\Vendor\ZipStream\Exception\ResourceActionException;
-use WPFactory\Vendor\ZipStream\Exception\SimulationFileUnknownException;
-use WPFactory\Vendor\ZipStream\Exception\StreamNotReadableException;
-use WPFactory\Vendor\ZipStream\Exception\StreamNotSeekableException;
-use WPFactory\Vendor\ZipStream\OperationMode;
-use WPFactory\Vendor\ZipStream\PackField;
-use WPFactory\Vendor\ZipStream\ZipStream;
+use WPFactory\PEIE\Vendor\ZipStream\CompressionMethod;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\FileNotFoundException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\FileNotReadableException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\FileSizeIncorrectException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\OverflowException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\ResourceActionException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\SimulationFileUnknownException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\StreamNotReadableException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\StreamNotSeekableException;
+use WPFactory\PEIE\Vendor\ZipStream\OperationMode;
+use WPFactory\PEIE\Vendor\ZipStream\PackField;
+use WPFactory\PEIE\Vendor\ZipStream\ZipStream;
 
 class ZipStreamTest extends TestCase
 {

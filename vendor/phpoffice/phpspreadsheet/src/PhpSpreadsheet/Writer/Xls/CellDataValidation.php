@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\Xls;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataValidation;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataValidation;
 
 class CellDataValidation
 {

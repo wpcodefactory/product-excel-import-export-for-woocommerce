@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Exception;
+namespace WPFactory\PEIE\Vendor\ZipStream\Exception;
 
-use WPFactory\Vendor\ZipStream\Exception;
+use WPFactory\PEIE\Vendor\ZipStream\Exception;
 
 /**
  * This Exception gets invoked if a strict simulation is executed and the file

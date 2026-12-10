@@ -2,12 +2,12 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream;
+namespace WPFactory\PEIE\Vendor\ZipStream;
 
 use DateInterval;
 use DateTimeImmutable;
 use DateTimeInterface;
-use WPFactory\Vendor\ZipStream\Exception\DosTimeOverflowException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\DosTimeOverflowException;
 
 /**
  * @internal

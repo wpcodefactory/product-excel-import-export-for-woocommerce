@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Collection;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Collection;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Settings;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Settings;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
 
 abstract class CellsFactory
 {

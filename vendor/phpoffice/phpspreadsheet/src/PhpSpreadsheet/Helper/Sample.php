@@ -1,14 +1,14 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Helper;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Helper;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\MtJpGraphRenderer;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\IOFactory;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Settings;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Writer\IWriter;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Chart;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer\MtJpGraphRenderer;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\IOFactory;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Settings;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Writer\IWriter;
 use RecursiveDirectoryIterator;
 use RecursiveIteratorIterator;
 use RecursiveRegexIterator;

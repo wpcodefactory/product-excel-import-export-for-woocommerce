@@ -1,12 +1,12 @@
 <?php
 
-namespace WPFactory\Vendor\Matrix;
+namespace WPFactory\PEIE\Vendor\Matrix;
 
-use WPFactory\Vendor\Matrix\Operators\Addition;
-use WPFactory\Vendor\Matrix\Operators\DirectSum;
-use WPFactory\Vendor\Matrix\Operators\Division;
-use WPFactory\Vendor\Matrix\Operators\Multiplication;
-use WPFactory\Vendor\Matrix\Operators\Subtraction;
+use WPFactory\PEIE\Vendor\Matrix\Operators\Addition;
+use WPFactory\PEIE\Vendor\Matrix\Operators\DirectSum;
+use WPFactory\PEIE\Vendor\Matrix\Operators\Division;
+use WPFactory\PEIE\Vendor\Matrix\Operators\Multiplication;
+use WPFactory\PEIE\Vendor\Matrix\Operators\Subtraction;
 
 class Operations
 {

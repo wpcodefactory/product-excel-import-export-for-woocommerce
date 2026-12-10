@@ -1,6 +1,6 @@
 <?php
 
-use WPFactory\Vendor\Complex\Complex as Complex;
+use WPFactory\PEIE\Vendor\Complex\Complex as Complex;
 
 include(__DIR__ . '/../vendor/autoload.php');
 

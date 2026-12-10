@@ -1,6 +1,6 @@
 <?php declare(strict_types=1);
 
-namespace WPFactory\Vendor\Composer\Pcre\PHPStan;
+namespace WPFactory\PEIE\Vendor\Composer\Pcre\PHPStan;
 
 use PHPStan\Analyser\Scope;
 use PHPStan\Type\ArrayType;

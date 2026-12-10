@@ -6,10 +6,10 @@ $vendorDir = dirname(__DIR__);
 $baseDir = dirname($vendorDir);
 
 return array(
-    'WPFactory\\Vendor\\ZipStream\\' => array($vendorDir . '/maennchen/zipstream-php/src'),
-    'WPFactory\\Vendor\\Psr\\SimpleCache\\' => array($vendorDir . '/psr/simple-cache/src'),
-    'WPFactory\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => array($vendorDir . '/phpoffice/phpspreadsheet/src/PhpSpreadsheet'),
-    'WPFactory\\Vendor\\Matrix\\' => array($vendorDir . '/markbaker/matrix/classes/src'),
-    'WPFactory\\Vendor\\Composer\\Pcre\\' => array($vendorDir . '/composer/pcre/src'),
-    'WPFactory\\Vendor\\Complex\\' => array($vendorDir . '/markbaker/complex/classes/src'),
+    'WPFactory\\PEIE\\Vendor\\ZipStream\\' => array($vendorDir . '/maennchen/zipstream-php/src'),
+    'WPFactory\\PEIE\\Vendor\\Psr\\SimpleCache\\' => array($vendorDir . '/psr/simple-cache/src'),
+    'WPFactory\\PEIE\\Vendor\\PhpOffice\\PhpSpreadsheet\\' => array($vendorDir . '/phpoffice/phpspreadsheet/src/PhpSpreadsheet'),
+    'WPFactory\\PEIE\\Vendor\\Matrix\\' => array($vendorDir . '/markbaker/matrix/classes/src'),
+    'WPFactory\\PEIE\\Vendor\\Composer\\Pcre\\' => array($vendorDir . '/composer/pcre/src'),
+    'WPFactory\\PEIE\\Vendor\\Complex\\' => array($vendorDir . '/markbaker/complex/classes/src'),
 );

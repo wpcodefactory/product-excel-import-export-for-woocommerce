@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
 
 // vim: set expandtab tabstop=4 shiftwidth=4:
 // +----------------------------------------------------------------------+
@@ -20,8 +20,8 @@ namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
 // | Based on OLE::Storage_Lite by Kawai, Takanori                        |
 // +----------------------------------------------------------------------+
 //
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE\PPS;
 
 /**
  * Class for creating Root PPS's for OLE containers.
@@ -221,7 +221,7 @@ class Root extends PPS
     }
 
     /**
-     * Saving big data (PPS's with data bigger than \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE::OLE_DATA_SIZE_SMALL).
+     * Saving big data (PPS's with data bigger than \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE::OLE_DATA_SIZE_SMALL).
      *
      * @param array $raList Reference to array of PPS's
      */
@@ -251,7 +251,7 @@ class Root extends PPS
     }
 
     /**
-     * get small data (PPS's with data smaller than \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE::OLE_DATA_SIZE_SMALL).
+     * get small data (PPS's with data smaller than \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\OLE::OLE_DATA_SIZE_SMALL).
      *
      * @param array $raList Reference to array of PPS's
      */

@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xml\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Reader\Xml\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font as FontUnderline;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font as FontUnderline;
 use SimpleXMLElement;
 
 class Font extends StyleBase

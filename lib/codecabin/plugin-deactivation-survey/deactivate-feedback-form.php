@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\Codecabin;
+namespace WPFactory\PEIE\Vendor\Codecabin;
 
 defined( 'ABSPATH' ) || exit;
 
@@ -12,9 +12,9 @@ global $pagenow;
 if($pagenow != "plugins.php")
 	return;
 
-if(defined('WPFACTORY_VENDOR_CODECABIN_DEACTIVATE_FEEDBACK_FORM_INCLUDED'))
+if(defined('WPFACTORY_PEIE_VENDOR_CODECABIN_DEACTIVATE_FEEDBACK_FORM_INCLUDED'))
 	return;
-define('WPFACTORY_VENDOR_CODECABIN_DEACTIVATE_FEEDBACK_FORM_INCLUDED', true);
+define('WPFACTORY_PEIE_VENDOR_CODECABIN_DEACTIVATE_FEEDBACK_FORM_INCLUDED', true);
 
 add_action('admin_enqueue_scripts', function() {
 
@@ -26,15 +26,15 @@ add_action('admin_enqueue_scripts', function() {
 	$version = defined( 'WPFACTORY_WC_PEIE_VERSION' ) ? WPFACTORY_WC_PEIE_VERSION : '12.1.6';
 
 	// Enqueue scripts
-	wp_enqueue_script('remodal', plugin_dir_url(__FILE__) . 'remodal.min.js', array(), $version, true);
-	wp_enqueue_style('remodal', plugin_dir_url(__FILE__) . 'remodal.css', array(), $version);
-	wp_enqueue_style('remodal-default-theme', plugin_dir_url(__FILE__) . 'remodal-default-theme.css', array(), $version);
+	wp_enqueue_script('wpfactory-peie-vendor-remodal', plugin_dir_url(__FILE__) . 'remodal.min.js', array(), $version, true);
+	wp_enqueue_style('wpfactory-peie-vendor-remodal', plugin_dir_url(__FILE__) . 'remodal.css', array(), $version);
+	wp_enqueue_style('wpfactory-peie-vendor-remodal-default-theme', plugin_dir_url(__FILE__) . 'remodal-default-theme.css', array(), $version);
 
-	wp_enqueue_script('wpfactory-vendor-codecabin-deactivate-feedback-form', plugin_dir_url(__FILE__) . 'deactivate-feedback-form.js', array('jquery'), $version, true);
-	wp_enqueue_style('wpfactory-vendor-codecabin-deactivate-feedback-form', plugin_dir_url(__FILE__) . 'deactivate-feedback-form.css', array(), $version);
+	wp_enqueue_script('wpfactory-peie-vendor-codecabin-deactivate-feedback-form', plugin_dir_url(__FILE__) . 'deactivate-feedback-form.js', array('jquery'), $version, true);
+	wp_enqueue_style('wpfactory-peie-vendor-codecabin-deactivate-feedback-form', plugin_dir_url(__FILE__) . 'deactivate-feedback-form.css', array(), $version);
 	
 	// Localized strings
-	wp_localize_script('wpfactory-vendor-codecabin-deactivate-feedback-form', 'wpfactory_vendor_codecabin_deactivate_feedback_form_strings', array(
+	wp_localize_script('wpfactory-peie-vendor-codecabin-deactivate-feedback-form', 'wpfactory_peie_vendor_codecabin_deactivate_feedback_form_strings', array(
 		'ajax_url'					=> admin_url( 'admin-ajax.php' ),
 		'nonce'						=> wp_create_nonce( 'woopei_deactivate_feedback' ),
 		'quick_feedback'			=> __('We are sorry to see you go...', 'woo-product-excel-importer'),
@@ -53,7 +53,7 @@ add_action('admin_enqueue_scripts', function() {
 	));
 	
 	// Plugins
-	$plugins = apply_filters('wpfactory_vendor_codecabin_deactivate_feedback_form_plugins', array());
+	$plugins = apply_filters('wpfactory_peie_vendor_codecabin_deactivate_feedback_form_plugins', array());
 	
 	// Reasons
 	$defaultReasons = array(
@@ -67,11 +67,11 @@ add_action('admin_enqueue_scripts', function() {
 	
 	foreach($plugins as $plugin)
 	{
-		$plugin->reasons = apply_filters('wpfactory_vendor_codecabin_deactivate_feedback_form_reasons', $defaultReasons, $plugin);
+		$plugin->reasons = apply_filters('wpfactory_peie_vendor_codecabin_deactivate_feedback_form_reasons', $defaultReasons, $plugin);
 	}
 	
 	// Send plugin data
-	wp_localize_script('wpfactory-vendor-codecabin-deactivate-feedback-form', 'wpfactory_vendor_codecabin_deactivate_feedback_form_plugins', $plugins);
+	wp_localize_script('wpfactory-peie-vendor-codecabin-deactivate-feedback-form', 'wpfactory_peie_vendor_codecabin_deactivate_feedback_form_plugins', $plugins);
 });
 
 /**
@@ -80,7 +80,7 @@ add_action('admin_enqueue_scripts', function() {
  *  'version'	=> 'plugin-version'
  * @return array The plugins in the format described above
  */
-add_filter('wpfactory_vendor_codecabin_deactivate_feedback_form_plugins', function($plugins) {
+add_filter('wpfactory_peie_vendor_codecabin_deactivate_feedback_form_plugins', function($plugins) {
 	return $plugins;
 });
 

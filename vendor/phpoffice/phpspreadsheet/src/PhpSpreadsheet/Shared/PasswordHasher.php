@@ -1,9 +1,9 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as SpException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Protection;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as SpException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Protection;
 
 class PasswordHasher
 {

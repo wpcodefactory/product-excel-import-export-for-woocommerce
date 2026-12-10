@@ -1,7 +1,7 @@
 <?php
 
-use WPFactory\Vendor\Matrix\Matrix;
-use WPFactory\Vendor\Matrix\Decomposition\QR;
+use WPFactory\PEIE\Vendor\Matrix\Matrix;
+use WPFactory\PEIE\Vendor\Matrix\Decomposition\QR;
 
 include __DIR__ . '/../vendor/autoload.php';
 

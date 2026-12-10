@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer;
 
 /**
  * Jpgraph is not oficially maintained in Composer, so the version there

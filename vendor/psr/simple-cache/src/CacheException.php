@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\Psr\SimpleCache;
+namespace WPFactory\PEIE\Vendor\Psr\SimpleCache;
 
 /**
  * Interface used for all types of exceptions thrown by the implementing library.

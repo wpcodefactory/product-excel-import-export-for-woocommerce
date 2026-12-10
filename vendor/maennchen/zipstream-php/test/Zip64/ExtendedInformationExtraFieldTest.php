@@ -2,10 +2,10 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Test\Zip64;
+namespace WPFactory\PEIE\Vendor\ZipStream\Test\Zip64;
 
 use PHPUnit\Framework\TestCase;
-use WPFactory\Vendor\ZipStream\Zip64\ExtendedInformationExtraField;
+use WPFactory\PEIE\Vendor\ZipStream\Zip64\ExtendedInformationExtraField;
 
 class ExtendedInformationExtraFieldTest extends TestCase
 {

@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared;
 
 use SimpleXMLElement;
 
@@ -44,7 +44,7 @@ class Drawing
      *
      * @return float|int Value in cell dimension
      */
-    public static function pixelsToCellDimension(int $pixelValue, \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font $defaultFont): int|float
+    public static function pixelsToCellDimension(int $pixelValue, \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font $defaultFont): int|float
     {
         // Font name and size
         $name = $defaultFont->getName();
@@ -66,11 +66,11 @@ class Drawing
      * Convert column width from (intrinsic) Excel units to pixels.
      *
      * @param float $cellWidth Value in cell dimension
-     * @param \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font $defaultFont Default font of the workbook
+     * @param \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font $defaultFont Default font of the workbook
      *
      * @return int Value in pixels
      */
-    public static function cellDimensionToPixels(float $cellWidth, \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font $defaultFont): int
+    public static function cellDimensionToPixels(float $cellWidth, \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font $defaultFont): int
     {
         // Font name and size
         $name = $defaultFont->getName();

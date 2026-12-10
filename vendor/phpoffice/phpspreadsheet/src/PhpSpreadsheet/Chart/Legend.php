@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart;
 
 class Legend
 {

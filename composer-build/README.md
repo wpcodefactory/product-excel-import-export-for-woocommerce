@@ -11,8 +11,8 @@ and are managed by the root `composer.json`:
 
 WordPress loads all plugins in a single process, so every library the plugin
 bundles must use a unique namespace. The third-party packages above are shipped
-with their namespaces rewritten to the plugin's own `WPFactory\Vendor\` prefix
-(e.g. `PhpOffice\PhpSpreadsheet\` becomes `WPFactory\Vendor\PhpOffice\PhpSpreadsheet\`).
+with their namespaces rewritten to the plugin's own `WPFactory\PEIE\Vendor\` prefix
+(e.g. `PhpOffice\PhpSpreadsheet\` becomes `WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\`).
 The two `wpfactory/*` packages already use the unique `WPFactory\` namespace and
 are left untouched.
 
@@ -41,7 +41,7 @@ every `composer install` / `composer update` — there is nothing else to run.
 ## Notes
 
 - The prefix step is idempotent: it skips files that already contain the
-  `WPFactory\Vendor\` prefix.
+  `WPFactory\PEIE\Vendor\` prefix.
 - Dead files removed by `composer-build/prefix.php` (PhpSpreadsheet's PHPUnit-only
   `Helper/Handler.php` and `maennchen/zipstream-php`'s `results.sarif`) are also
   excluded from the release zip in `.distignore`/`.gitattributes` as a belt and

@@ -1,14 +1,14 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DAverage;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DCount;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DMax;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DMin;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DSum;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DAverage;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DCount;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DMax;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DMin;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Database\DSum;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception as CalcException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
 
 class Conditional
 {

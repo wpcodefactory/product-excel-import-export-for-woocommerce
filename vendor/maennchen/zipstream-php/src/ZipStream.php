@@ -2,7 +2,7 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream;
+namespace WPFactory\PEIE\Vendor\ZipStream;
 
 use Closure;
 use DateTimeImmutable;
@@ -10,10 +10,10 @@ use DateTimeInterface;
 use GuzzleHttp\Psr7\StreamWrapper;
 use Psr\Http\Message\StreamInterface;
 use RuntimeException;
-use WPFactory\Vendor\ZipStream\Exception\FileNotFoundException;
-use WPFactory\Vendor\ZipStream\Exception\FileNotReadableException;
-use WPFactory\Vendor\ZipStream\Exception\OverflowException;
-use WPFactory\Vendor\ZipStream\Exception\ResourceActionException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\FileNotFoundException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\FileNotReadableException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\OverflowException;
+use WPFactory\PEIE\Vendor\ZipStream\Exception\ResourceActionException;
 
 /**
  * Streamed, dynamically generated zip archives.
@@ -301,8 +301,8 @@ class ZipStream
      * );
      * ```
      *
-     * @throws \WPFactory\Vendor\ZipStream\Exception\FileNotFoundException
-     * @throws \WPFactory\Vendor\ZipStream\Exception\FileNotReadableException
+     * @throws \WPFactory\PEIE\Vendor\ZipStream\Exception\FileNotFoundException
+     * @throws \WPFactory\PEIE\Vendor\ZipStream\Exception\FileNotReadableException
      */
     public function addFileFromPath(
         /**

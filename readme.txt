@@ -2,9 +2,9 @@
 Contributors: wpcodefactory, anbinder, karzin, omardabbas
 Tags:  product import, excel import, product export, import products, bulk import
 Requires at least: 5.9
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 12.1.9
+Stable tag: 12.2.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -189,10 +189,12 @@ Both services are provided by WPFactory LLC. Terms and conditions: https://wpfac
 
 == Changelog ==
 
-= 12.2.0 - 09/12/2026 =
+= 12.2.0 - 10/12/2026 =
 * Fix - Export now includes all product types (removed the simple-product-only restriction, which was a locked Pro feature).
 * Dev - Consolidated all Composer dependencies (PhpSpreadsheet and its dependencies) into the root vendor/ folder, managed by a single composer.json.
-* Dev - Namespaced every bundled third-party library under the WPFactory\Vendor\ prefix to prevent conflicts with other plugins loading the same libraries, and prefixed the deactivation-survey library identifiers.
+* Dev - Namespaced every bundled third-party library under the WPFactory\PEIE\Vendor\ prefix to prevent conflicts with other plugins loading the same libraries, and prefixed the deactivation-survey library identifiers.
+* Dev - Prefixed the plugin's script and style handles (`wpfactory-peie-*`) to avoid collisions with other plugins.
+* Dev - Prefixed the deactivation-survey filter hooks (`wpfactory_peie_vendor_codecabin_*`) to avoid collisions with other plugins.
 
 = 12.1.9 - 01/12/2026 =
 * Fix - Category importer now imports into any product taxonomy selected in the dropdown (removed the Pro-only taxonomy restriction and now honors the selected taxonomy).

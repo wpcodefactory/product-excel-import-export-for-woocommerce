@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend;
 
 class Trend
 {
@@ -71,7 +71,7 @@ class Trend
             case self::TREND_EXPONENTIAL:
             case self::TREND_POWER:
                 if (!isset(self::$trendCache[$key])) {
-                    $className = '\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend\\' . $trendType . 'BestFit';
+                    $className = '\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend\\' . $trendType . 'BestFit';
                     self::$trendCache[$key] = new $className($yValues, $xValues, $const);
                 }
 
@@ -94,7 +94,7 @@ class Trend
                 $bestFit = [];
                 $bestFitValue = [];
                 foreach (self::$trendTypes as $trendMethod) {
-                    $className = '\WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend\\' . $trendType . 'BestFit';
+                    $className = '\WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\Trend\\' . $trendType . 'BestFit';
                     //* @phpstan-ignore-next-line
                     $bestFit[$trendMethod] = new $className($yValues, $xValues, $const);
                     $bestFitValue[$trendMethod] = $bestFit[$trendMethod]->getGoodnessOfFit();

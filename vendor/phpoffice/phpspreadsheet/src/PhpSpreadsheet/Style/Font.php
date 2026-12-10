@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\ChartColor;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\ChartColor;
 
 class Font extends Supervisor
 {
@@ -153,7 +153,7 @@ class Font extends Supervisor
      *         'name' => 'Arial',
      *         'bold' => TRUE,
      *         'italic' => FALSE,
-     *         'underline' => \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_DOUBLE,
+     *         'underline' => \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font::UNDERLINE_DOUBLE,
      *         'strikethrough' => FALSE,
      *         'color' => [
      *             'rgb' => '808080'
@@ -621,7 +621,7 @@ class Font extends Supervisor
     /**
      * Set Underline.
      *
-     * @param bool|string $underlineStyle \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Style\Font underline type
+     * @param bool|string $underlineStyle \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Style\Font underline type
      *                                    If a boolean is passed, then TRUE equates to UNDERLINE_SINGLE,
      *                                        false equates to UNDERLINE_NONE
      *

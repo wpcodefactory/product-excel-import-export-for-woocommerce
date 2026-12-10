@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\MathTrig;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\MathTrig;
 
-use WPFactory\Vendor\Matrix\Builder;
-use WPFactory\Vendor\Matrix\Div0Exception as MatrixDiv0Exception;
-use WPFactory\Vendor\Matrix\Exception as MatrixException;
-use WPFactory\Vendor\Matrix\Matrix;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\Matrix\Builder;
+use WPFactory\PEIE\Vendor\Matrix\Div0Exception as MatrixDiv0Exception;
+use WPFactory\PEIE\Vendor\Matrix\Exception as MatrixException;
+use WPFactory\PEIE\Vendor\Matrix\Matrix;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 
 class MatrixFunctions
 {

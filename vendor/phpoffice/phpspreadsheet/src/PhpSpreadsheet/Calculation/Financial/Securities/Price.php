@@ -1,14 +1,14 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial\Securities;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial\Constants as FinancialConstants;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial\Coupons;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial\Helpers;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\DateTimeExcel;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Exception;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial\Constants as FinancialConstants;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial\Coupons;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Financial\Helpers;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
 
 class Price
 {

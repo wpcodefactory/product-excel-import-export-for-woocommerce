@@ -1,13 +1,13 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\MathTrig;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical\Counts;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical\Minimum;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Functions;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Information\ExcelError;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\MathTrig;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical\Averages;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical\Counts;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation\Statistical\Minimum;
 
 class Mean
 {

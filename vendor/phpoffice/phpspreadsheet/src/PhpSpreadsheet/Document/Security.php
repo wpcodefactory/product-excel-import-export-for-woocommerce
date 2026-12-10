@@ -1,8 +1,8 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Document;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Document;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\PasswordHasher;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\PasswordHasher;
 
 class Security
 {

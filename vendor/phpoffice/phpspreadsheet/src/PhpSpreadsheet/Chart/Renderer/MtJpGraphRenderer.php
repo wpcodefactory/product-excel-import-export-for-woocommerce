@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Chart\Renderer;
 
 use mitoteam\jpgraph\MtJpGraph;
 

@@ -1,6 +1,6 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Calculation;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Calculation;
 
 /**
  * PARTLY BASED ON:

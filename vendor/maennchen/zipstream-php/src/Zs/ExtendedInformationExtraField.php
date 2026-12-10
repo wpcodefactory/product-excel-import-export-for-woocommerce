@@ -2,9 +2,9 @@
 
 declare(strict_types=1);
 
-namespace WPFactory\Vendor\ZipStream\Zs;
+namespace WPFactory\PEIE\Vendor\ZipStream\Zs;
 
-use WPFactory\Vendor\ZipStream\PackField;
+use WPFactory\PEIE\Vendor\ZipStream\PackField;
 
 /**
  * @internal

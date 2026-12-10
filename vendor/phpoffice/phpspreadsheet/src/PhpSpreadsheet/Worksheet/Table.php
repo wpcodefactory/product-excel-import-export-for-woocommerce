@@ -1,15 +1,15 @@
 <?php
 
-namespace WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
+namespace WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet;
 
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\AddressRange;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellAddress;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
-use WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table\TableStyle;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\AddressRange;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\CellAddress;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\Coordinate;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Cell\DataType;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Exception as PhpSpreadsheetException;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Shared\StringHelper;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Spreadsheet;
+use WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Table\TableStyle;
 use Stringable;
 
 class Table implements Stringable
@@ -555,7 +555,7 @@ class Table implements Stringable
                     $this->{$key} = clone $value;
                 }
             } elseif ((is_array($value)) && ($key === 'columns')) {
-                //    The columns array of \WPFactory\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\Table objects
+                //    The columns array of \WPFactory\PEIE\Vendor\PhpOffice\PhpSpreadsheet\Worksheet\Worksheet\Table objects
                 $this->{$key} = [];
                 foreach ($value as $k => $v) {
                     $this->{$key}[$k] = clone $v;
