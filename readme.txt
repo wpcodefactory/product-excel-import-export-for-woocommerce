@@ -4,7 +4,7 @@ Tags: product import, product export, excel, csv, woocommerce import
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 12.2.0
+Stable tag: 13.0.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -76,7 +76,7 @@ The "Recommendations" page lists other WPFactory plugins from wpfactory.com. No 
 
 == Changelog ==
 
-= Next release =
+= 13.0.0 - 22/12/2026 =
 * New - New screens: a start screen, an import in four steps (file, columns, check, import), export, categories, history and settings. Works on phones.
 * New - Every file is checked before anything is saved; the rows with problems are listed and written back into the sheet.
 * New - Imports run in the background and keep going after the tab is closed.

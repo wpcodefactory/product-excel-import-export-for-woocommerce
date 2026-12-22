@@ -75,3 +75,5 @@ composer.lock
 /vendor/wpfactory/wpfactory-cross-selling/CHANGELOG.md
 /vendor/wpfactory/wpfactory-cross-selling/README.md
 /vendor/wpfactory/wpfactory-cross-selling/.*
+/vendor/markbaker/matrix/buildPhar.php
+

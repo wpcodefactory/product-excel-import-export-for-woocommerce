@@ -3,7 +3,7 @@
  * Plugin Name: Product Import Export with Excel & CSV for WooCommerce
  * Plugin URI: https://wordpress.org/plugins/woo-product-excel-importer/
  * Description: Import, update and export WooCommerce products and categories with Excel or CSV files: match columns, check the file before anything is saved, run large files in the background.
- * Version: 12.2.0
+ * Version: 13.0.0
  * Author: WPFactory
  * Author URI: https://wpfactory.com
  * Text Domain: woo-product-excel-importer
@@ -21,7 +21,7 @@
 
 defined( 'ABSPATH' ) || exit;
 
-defined( 'WPFACTORY_WC_PEIE_VERSION' ) || define( 'WPFACTORY_WC_PEIE_VERSION', '12.2.0' );
+defined( 'WPFACTORY_WC_PEIE_VERSION' ) || define( 'WPFACTORY_WC_PEIE_VERSION', '13.0.0' );
 
 defined( 'WPFACTORY_WC_PEIE_FILE' ) || define( 'WPFACTORY_WC_PEIE_FILE', __FILE__ );
 
