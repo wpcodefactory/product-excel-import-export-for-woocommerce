@@ -1,6 +1,6 @@
 /**
  * Product Import Export screens: Start, Export, Import (file, match columns, check, import, result), History, Settings.
- * Plain JavaScript on the engine's AJAX actions. Pro adds its parts with window.wpfactoryWcProcm.extend( function ( api ) {...} ).
+ * Plain JavaScript on the engine's AJAX actions. Pro adds its parts with window.wpfactoryWcPex.extend( function ( api ) {...} ).
  * The same file ships in the Pro plugin.
  */
 ( function () {
@@ -1173,13 +1173,13 @@
 		ext.nav.push( [ 'schedules', __( 'Schedules', 'woo-product-excel-importer' ) ] );
 		ext.screens.schedules = screenSchedulesPreview;
 	}
-	window.wpfactoryWcProcm = {
+	window.wpfactoryWcPex = {
 		extend: function ( fn ) {
 			fn( api );
 			show();
 		},
 	};
-	( window.wpfactoryWcProcmExt || [] ).forEach( function ( fn ) {
+	( window.wpfactoryWcPexExt || [] ).forEach( function ( fn ) {
 		fn( api );
 	} );
 	window.addEventListener( 'hashchange', show );

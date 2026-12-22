@@ -162,7 +162,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Jobs' ) ) :
 				'state'   => $job['state'],
 				'last'    => $job['last'],
 				'started' => (int) $job['started'],
-				'updated' => (int) $job['updated'],
+				'updated' => isset( $job['updated'] ) ? (int) $job['updated'] : 0,
 			);
 		}
 

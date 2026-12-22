@@ -927,6 +927,11 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 			if ( '' === $ref ) {
 				return 0;
 			}
+			if ( 0 === stripos( $ref, 'name:' ) ) {
+				// A product (not a variation) by its exact name: the 12.x layout names a variation's parent by title.
+				$found = $this->find_by( 'name', trim( substr( $ref, 5 ) ) );
+				return $found ? (int) $found : 0;
+			}
 			$num = preg_match( '/^id:\s*(\d+)$/i', $ref, $m ) ? (int) $m[1] : 0;
 			if ( ! $num ) {
 				$id = (int) wc_get_product_id_by_sku( $ref );
@@ -1059,7 +1064,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		/**
 		 * Row number of the file where a SKU or ID appears (another row than this one), or 0.
 		 *
-		 * @param string $ref     SKU, "id:123" or 123.
+		 * @param string $ref     SKU, "id:123", 123 or "name:Product name".
 		 * @param bool   $earlier Only rows above this one.
 		 * @return int
 		 */
@@ -1072,14 +1077,14 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 			if ( '' === $ref || ! $rows ) {
 				return 0;
 			}
-			$key = ( isset( $this->opts['token'] ) ? $this->opts['token'] : '' ) . '|' . ( isset( $map['sku'] ) ? $map['sku'] : '' ) . '|' . ( isset( $map['id'] ) ? $map['id'] : '' );
+			$key = ( isset( $this->opts['token'] ) ? $this->opts['token'] : '' ) . '|' . ( isset( $map['sku'] ) ? $map['sku'] : '' ) . '|' . ( isset( $map['id'] ) ? $map['id'] : '' ) . '|' . ( isset( $map['name'] ) ? $map['name'] : '' );
 			if ( ! isset( $index[ $key ] ) ) {
 				$index[ $key ] = array();
 				foreach ( $rows as $n => $row ) {
 					if ( (int) $n < 2 ) {
 						continue;
 					}
-					foreach ( array( 'sku' => '', 'id' => 'id:' ) as $field => $prefix ) {
+					foreach ( array( 'sku' => '', 'id' => 'id:', 'name' => 'name:' ) as $field => $prefix ) {
 						$v = isset( $map[ $field ], $row[ $map[ $field ] ] ) ? strtolower( trim( (string) $row[ $map[ $field ] ] ) ) : '';
 						if ( '' !== $v ) {
 							$index[ $key ][ $prefix . $v ][] = (int) $n;
@@ -1088,6 +1093,9 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 				}
 			}
 			$look = preg_match( '/^id:\s*(\d+)$/', $ref, $m ) ? array( 'id:' . $m[1] ) : ( ctype_digit( $ref ) ? array( $ref, 'id:' . $ref ) : array( $ref ) );
+			if ( 0 === strpos( $ref, 'name:' ) ) {
+				$look = array( 'name:' . trim( substr( $ref, 5 ) ) );
+			}
 			foreach ( $look as $l ) {
 				foreach ( isset( $index[ $key ][ $l ] ) ? $index[ $key ][ $l ] : array() as $n ) {
 					if ( $n !== $me && ( ! $earlier || $n < $me ) ) {

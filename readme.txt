@@ -1,6 +1,6 @@
 === Product Excel Import & Export for WooCommerce ===
 Contributors: wpcodefactory, anbinder, karzin, omardabbas
-Tags:  product import, excel import, product export, import products, bulk import
+Tags: product import, product export, excel, csv, woocommerce import
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 8.1
@@ -8,186 +8,92 @@ Stable tag: 12.2.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-WordPress Plugin to Import Products and Export Products for Woocommerce in Bulk with Excel.
+Import, update and export WooCommerce products and categories with Excel or CSV. Every file is checked before anything is saved.
 
 == Description ==
 
-With this WordPress plugin you can do Product Import & Export for Woocommerce in Bulk with Excel instantly.
-Unlimited import/updates of Simple products is possible as the process works in batched to avoid PHP memory limits.
-Export your WooCommerce products in excel file to later do Inventory Stock Updates or change your Prices in bulk.
+Add new products, update prices and stock, or move a catalog between stores with a spreadsheet. The plugin reads .xlsx, .xls, .ods and .csv files, matches your columns to product fields, checks every row and shows what will change before it saves anything.
 
-== MAIN FEATURES ==
+= What it does =
 
-* **Product Import Simple** Products  with Excel
-* **Product Update Simple** Products  with Excel easily , stock inventory and prices updates.
-* **Product Export for Woocommerce of your Products** in Excel - by the hit of a button!
-* **Filter Product Exports** by keyword
-* **Import Product Categories tree** with excel - Independently from products to create your product categories hierarchy for your eShop.
-* **Data mapping** - Drag and drop Excel Columns to Product Fields easily. No More Hassle with CSV's!
-* **Automatch feature** - The plugin can automatically map excel columns to the relevant product fields based on label names.
+* **Import products**: simple, variable (with variations), grouped and external products, with categories, tags, attributes, featured and gallery images by URL.
+* **Update products**: change prices, sale prices, stock and any other column. Only the columns in your file change; everything else stays as it was.
+* **Choose per import**: add new products only, update existing ones only, or both. Find existing products by SKU, ID or name.
+* **Check first**: every row is checked before the import. You see how many products will be added, updated or skipped, and the rows with problems, written back into the sheet so you can fix them.
+* **Runs in the background**: big files keep going after you close the tab.
+* **Export products**: every product and variation, with the same columns the import reads, as .xlsx or .csv. Filter by category, type, status or stock.
+* **Import categories and tags** with their parents, slugs and descriptions.
+* **Import history**: the result of each row, failed rows to download, and a reference for support.
+* **Shop managers** can use it too (a setting turns that off).
+* **Your files stay private**: uploads are kept in a protected folder with random names and deleted after the import.
 
-== OTHER FEATURES ==
-* Custom `wpeieWoo` capability to allow other roles to use the plugin
+= Pro =
 
-== You need to Import Variable Products or Export Variations? ==
-
-The [PRO Version](https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/ "Woo Product Importer Exporter Premium") of this wp plugin allows you to do Product Import Export for WooCommerce, **Simple or Variable with Multiple Attributes**,  **import Images & Galleries for custom fields - [ACF pro](https://www.advancedcustomfields.com/pro/ "ACF pro")**, **update products by ID, SKU** or TITLE. Moreover, **WPML compatibility** and multilingual support for product import , **Import [WooCommerce Subscription Products](https://woocommerce.com/products/woocommerce-subscriptions/ "WooCommerce Subscription Products")** , **Schedule Product Import with CRON** Job and create **Import Template** to Save Time, import **Product Categories with their Images**, all using Excel!
-
-= How to =
-1. Create an excel or use the sample from plugin setting's page with your data - 1st row  is the heading e.g., TITLE, 2nd row will have the product title. Use 1 row for each product. Each Column represents a field to import along with your product.
-2. Upload the excel file on Product Excel Import & Export for WooCommerce settings page.
-3. Once you upload, you will see a screen where you can map the data from the excel to the product fields of WooCommerce.
-4. Click Upload and wait. Product Import in Bulk will function with no hassle!
-
-Lastly, added "wpeieWoo" user capability for admin, you are free to set this capability either programmatically or with a plugin like 'User Role Editor'.
-
-= Video Instructions =
-[youtube https://www.youtube.com/watch?v=Cgf2QoyhwLs&rel=0]
-
-**PRO VERSION**
-
-* PRODUCT IMPORT - SIMPLE & VARIABLE - You can upload simple products with attributes or variables, along with their attributes and their images!
-* Import [WooCommerce Subscription Products](https://woocommerce.com/products/woocommerce-subscriptions/ "WooCommerce Subscription Products")
-* Support for WPML WooCommerce Product Translations Import with Excel
-* Import Affiliate/External products and export their product URL and button text
-* Import Product Featured image
-* Import Product Image Gallery
-* Schedule Product Import / Update with CRON JOB
-* Save Template for Product Import to save time
-* UPDATE SIMPLE & VARIABLE PRODUCTS - Through WooCommerce Product Excel Importer Premium, users are free to update those products with simple attributes and variables.
-* Define which attributes will be used for your Variable Products during Import
-* Update by Product ID, SKU or Title. You can easily export get the necessary fields and update back.
-* PRODUCT IMPORT - SIMPLE PRODUCTS WITH ATTRIBUTES: add multiple attributes,comma separated, this means you need only one Excel row for each product!
-* Update Feature Supports Update by PRODUCT ID - given in the Export Feature! This was you can easily update simple products or variable, along with product variations on the fly!
-* FIELDS SUPPORTED: User preConfigured Attributes, User preConfigured Custom Taxonomies, downloadable, download url, download expiry, download limit, purchase note, cross-sell ids, upsell ids, backorders, sold individually, featured, tax class, tax status, shipping class
-* CUSTOM FIELDS SUPPORT: ACF / ACF PRO and other plugin's post meta fields  - YOU CAN ALSO manually set the name of custom field you need to be available for import & export
-* Import / Export YOAST SEO Meta Product fields,  like META TITLE, META DESCRIPTION
-* Compatible with [YITH WooCommerce Color and Label Variations](https://yithemes.com/themes/plugins/yith-woocommerce-color-and-label-variations/ "YITH WooCommerce Color and Label Variations")
-* Compatible with [Additional Variation Images Gallery for WooCommerce](https://wordpress.org/plugins/woo-variation-gallery/ "Additional Variation Images Gallery for WooCommerce")
-* Compatible with [Perfect Brands for WooCommerce](https://wordpress.org/plugins/perfect-woocommerce-brands/ "Perfect Brands for WooCommerce")
-* Compatible with [Variation Swatches for WooCommerce](https://wordpress.org/plugins/woo-variation-swatches/ "Variation Swatches for WooCommerce")
-* IMPORTS CUSTOM TAXONOMIES - along with product creation you can import terms for any custom taxonomy which is pre assigned to post type product.
-* EXPORT SIMPLE & VARIABLE PRODUCTS WITH THEIR VARIATIONS - The excel provides the product or Variation ID, and you can choose what products to show and which columns - product fields to export
-* DELETE PRODUCTS WITH EXCEL - Just like you can import multiple products, you can delete them as well. Deleting is based on ID or product Title.
-* IMPORT PRODUCT CATEGORIES with Images: you are able to import multiple product categories individually from product creation along with uploading Product Category Image. This allows you to complete your work a lot quicker, without missing out on important stuff such as e-shop categories.
-* DELETE CATEGORY TERMS THROUGH EXCEL FILE
-* HTML SUPPORT for PRODUCT DESCRIPTION - directly from an excel column you can right html to import as content for your product description. As simple as that!
-* HTML SUPPORT for PRODUCT EXCERPT - directly from an excel column you can right html to import as content for your product excerpt. As simple as that!
-* Set Default Attribute Combination for Variable Products
-* Define custom separator for when importing / exporting multiple values of a field. This avoids conflicts with comma separated values , mixed with values with comma as delimiter
-
--- Last but not least, define which WordPress role will access the plugin apart from Admin straight in settings page
-
-[youtube https://www.youtube.com/watch?v=wCloPECyTPo&rel=0]
-
-[PRO VERSION DEMO](https://demo.extend-wp.com/enter "Woo Product Importer Exporter PRO") user:demo - pass:demo
-[Get it Here](https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/ "Woo Product Importer Exporter PRO")
-
-[youtube https://www.youtube.com/watch?v=w8YkbMrUuMY&rel=0]
-
-== Check our other Plugins ==
-[Orders Import - Orders Export, Coupons Import Export, Reviews & Products Import/Export Bundle](https://wordpress.org/plugins/store-migration-products-orders-import-export-with-excel/")
-[Bulk Edit + Excel Importer](https://extend-wp.com/product/woocommerce-product-excel-importer-bulk-editing-pro/ "WebD WooCommerce Product Excel Importer & Bulk Edit")
-[Excel Importer for Any Content Type](https://extend-wp.com/product/content-importer-wordpress-woocommerce-excel/ "WordPress
-CONTENT EXCEL IMPORTER")
-[Users & Customers Import Export with Excel](https://wordpress.org/plugins/users-import-export-with-excel-for-wp/ "Users & Customers Import Export with Excel")
-[Stock Manager with Excel & Auto Updates](https://wordpress.org/plugins/products-stock-manager-with-excel/")
+[Pro](https://wpfactory.com/item/woocommerce-products-import-export-with-excel/) adds undo for any import, delete products by sheet, scheduled imports and exports (from a web address, FTP or SFTP, emailed or saved), saved column templates, and extra columns: custom fields, SEO fields, ACF, languages and plugin fields.
 
 == Installation ==
 
-1. Upload the plugin files to the `/wp-content/plugins` directory and unzip, or install the plugin through the WordPress plugins screen directly.
-2. Activate the plugin through the "Plugins" screen in WordPress.
-3. Use the "WPFactory > Product Import Export" menu link, or "Settings" link on plugins page to use the plugin.
-4. Upload your excel file (there is a link for a sample excel file) and proceed to data mapping and creating your products.
+1. Install the plugin from the Plugins screen, or upload it to `/wp-content/plugins` and activate it.
+2. Open **WPFactory > Product Import Export**.
+3. Download the sample file from the start screen, or use your own: row 1 holds the column names, each row below is one product.
+4. Upload the file, check the matched columns, run the check, then import.
 
 == Frequently Asked Questions ==
 
-= How to do product import in excel for WooCommerce? =
-Add one row for each product and each column will refer to a product field, such as title, description, prices, etc. Example excel provided to download through plugin's configuration scren.
+= Which columns can my file have? =
+Any of the product fields: name, SKU, prices, stock, descriptions, categories, tags, images, attributes and more. Column names from our earlier versions, from WooCommerce's own CSV export and from Shopify are matched automatically; you can change any match by hand.
 
-= Can I update the existing products  for WooCommerce? =
-Yes, update is also supported and will be mentioned while uploading. Update is based on Title. If a title entered in an excel column exists as product in your website, this product's fields will be updated.
+= How do I update prices or stock only? =
+Make a file with the SKU (or ID, or name) column and the columns you want to change, choose "Update only" and match by that column. Columns not in the file are not touched.
 
-= Can I add categories with Excel for WooCommerce Products? =
-Yes, when you add a category terms in excel, this will be created along with the product.
-You can add them comma separated in an excel column.
+= How do I import variable products? =
+Give the variable product one row with its attributes (for example "Color" with "Red|Blue"), then one row per variation with Type "variation", the parent's SKU in the Parent column, and its own attribute values, price and stock. The export uses the same layout.
 
-= How do i define if a WooCommerce Product is in stock? =
-By default, leaving stock column blank will create products that are 'in stock'.
-If you need the to be as 'out of stock', simple add '0' to stock column and map it through the import process.
+= Can I undo an import? =
+Undo is in Pro. In the free plugin, run the check first: nothing is saved until you start the import.
 
-= How can I add custom taxonomies along with the product? =
-This feature is available in the [PRO Version](https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/ "Woo Product Importer Premium").
+= Can someone other than an administrator use it? =
+Shop managers can, unless you turn that off in Settings. The `wpeieWoo` capability from earlier versions still works for any role.
 
-= Can I add WooCommerce Product Gallery Images and Featured Image? =
-This feature is available in the [PRO Version](https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/ "Woo Product Importer Premium").
-
-= Can I import Orders, Coupons or Reviews with this plugin?
-This feature is available in [Products Reviews Orders Customers Coupons WooCommerce Migration Pro](https://extend-wp.com/product/products-reviews-orders-customers-woocommerce-migration-excel/")
-
-= Can I update by SKU? =
-This feature is available in the [PRO Version](https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/ "Woo Product Importer Premium").
-
-= Can I import / update Product ACF fields or other Custom Fields? =
-This feature is available in the [PRO Version](https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/ "Woo Product Importer Premium").
-The only prerequisite is that you have already created manually a product and pressed 'PUBLISH' after you installed and created fields with ACF or other Similar plugin, so that the entry of this custom field exists in the database.
-
-= Can I import or export WordPress Users with this plugin? =
-For such a feature you can use [Users Import Export with Excel](https://wordpress.org/plugins/users-import-export-with-excel-for-wp/ "Users Import Export with Excel for WordPress").
-
-= Can I update just Stock and Prices automatically with Cron? =
-For such a feature you can use [Product Stock Manager PRO](https://wordpress.org/plugins/products-stock-manager-with-excel/ "Product Stock Manager PRO").
-
-= Can I import Coupons and Products Reviews with this plugin? =
-For such a feature you can use [Orders, WooCommerce Subscriptions, Coupons, Reviews & Products shop Migration](https://extend-wp.com/product/products-reviews-orders-customers-woocommerce-migration-excel/ "Orders, WooCommerce Subscriptions, Coupons, Reviews & Products shop" )
-
-= Is plugin compatible with WPML? =
-WPML compatibility and multilingual support product import is available in the [PRO Version](https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/ "Woo Product Importer Premium").
-
-= Can Other user apart from admin access the plugin? =
-Yes, we added "wpeieWoo" user capability for admin, you are free to set this capability either programmatically or with a plugin like 'User Role Editor'
-
-= Can I import / export WooCommerce Orders and Subscriptions with this plugin?  =
-This feature is available in the [PRO Version of Orders Import Export for WooCommerce with Excel](https://extend-wp.com/product/orders-import-export-for-woocommerce-with-excel/ "Orders Import Export for WooCommerce with Excel")
-
-= Does this plugin connect to any external services? =
-Yes, the plugin contacts the websites of WPFactory LLC (the plugin's author) for a few optional, administrator-initiated features. See the "External services" section for the full details, including links to the provider's terms and privacy policy. In short:
-* When the "More extensions" popup is opened, the plugin downloads the list of available premium plugins from extend-wp.com. No personal data is transmitted.
-* The optional discount signup notice sends the email address an administrator types into the form to extend-wp.com so that discount notifications can be delivered. Nothing is sent unless the administrator enters an email and presses "Sign up".
-* If an administrator submits deactivation feedback, the selected reason, their comments and the plugin slug and version are sent to extend-wp.com. No data is sent when deactivating with "Skip & Deactivate".
-* Cross-promotional banners shown in the plugin's admin screens are fetched from wpfactory.com. No personal data is transmitted and the results are cached locally.
-No other data is ever transmitted, and no third-party tracking is used.
+= Does the plugin connect to external services? =
+Only for optional features you start yourself. See "External services" below.
 
 == External services ==
 
-This plugin connects to the websites of WPFactory LLC (the plugin's author) for a few optional, administrator-initiated features. No data is sent automatically and no visitor or shop data is ever transmitted or tracked.
+This plugin can use WPFactory AI (https://ai.wpfactory.com), a service by WPFactory, to help with an import: match the file's columns, match its values (such as categories or stock statuses), explain the problems a check found, and write missing product text. It is paid with WPFactory AI credits. Nothing is sent until a site administrator connects the site with an email address and a 6-digit code sent to it. When connecting, the site address and that email address are sent.
 
-= extend-wp.com - product catalog, discount signup and deactivation feedback =
+After that, data is sent only when a user clicks an AI button: the column names and up to 3 sample rows, each cell cut to 60 characters; columns that look personal (email, phone, name, address) are sent as a description of their shape only. Value matching sends the distinct values of the columns being matched. Product text sends that product's own name, categories, attributes and existing text. WPFactory AI passes the request to its AI provider, Anthropic, to produce the answer, and keeps only numbers about each request (credits, time), never the text. Terms: https://wpfactory.com/terms-conditions/#wpfactory-ai Privacy: https://wpfactory.com/privacy-policy/#wpfactory-ai
 
-What the service is and what it is used for: extend-wp.com is WPFactory's own plugin store. It is used to (1) populate the "More extensions" popup with the available premium plugins, (2) deliver optional discount notifications when an administrator signs up with an email address, and (3) receive optional deactivation feedback.
-
-What data is sent and when:
-
-* When an administrator opens the "More extensions" popup, a request is made to https://extend-wp.com/wp-json/products/v2/product/category/woocommerce to download the list of available plugins. No personal data is sent.
-* When an administrator types an email address into the discount signup notice and presses "Sign up", that email address and a product identifier are sent to https://extend-wp.com/wp-json/signups/v2/post so that discount notifications can be delivered. Nothing is sent unless the administrator submits the form.
-* When an administrator submits the deactivation feedback form, the selected reason, any comments they enter, and the plugin slug and version are sent to https://extend-wp.com/wp-json/feedback/v2/post. Nothing is sent when deactivating with "Skip & Deactivate".
-
-= wpfactory.com - cross-promotional banners =
-
-What the service is and what it is used for: wpfactory.com is WPFactory's main website. It is used to fetch cross-promotional banners that may be displayed on the plugin's admin screens.
-
-What data is sent and when: When an admin screen that can display a banner is loaded, requests are made to https://wpfactory.com/wp-json/advanced-ads/v1/groups and https://wpfactory.com/wp-json/advanced-ads/v1/ads/{id}. No personal data is sent, and the results are cached locally.
-
-Both services are provided by WPFactory LLC. Terms and conditions: https://wpfactory.com/terms-conditions/ - Privacy policy: https://wpfactory.com/privacy-policy/
+The "Recommendations" page lists other WPFactory plugins from wpfactory.com. No personal data is sent. Terms: https://wpfactory.com/terms-conditions/ Privacy: https://wpfactory.com/privacy-policy/
 
 == Screenshots ==
 
-1. WordPress Product Excel Import & Export configuration screen
-2. WordPress Product Excel Import & Export data mapping
-3. WordPress Product Excel Import & Export mapped data
-4. WordPress Product Excel Import & Export Functionality
+1. The start screen: recent imports, the sample file and what each screen does.
+2. Matching your file's columns to product fields.
+3. The check: what will be added, updated or skipped, and the rows with problems.
+4. The result of an import, with failed rows to download.
+5. Exporting products.
 
 == Changelog ==
+
+= Next release =
+* New - New screens: a start screen, an import in four steps (file, columns, check, import), export, categories, history and settings. Works on phones.
+* New - Every file is checked before anything is saved; the rows with problems are listed and written back into the sheet.
+* New - Imports run in the background and keep going after the tab is closed.
+* New - Choose per import: add, update or both, and match products by SKU, ID or name.
+* New - Variable, grouped and external products, attributes, featured and gallery images by URL.
+* New - .csv, .xls and .ods files besides .xlsx.
+* New - Export every product and variation with the same columns as the import, as .xlsx or .csv, built in the background.
+* New - Import history with the result of each row and failed rows to download.
+* New - Shop managers can use the plugin (a setting turns it off; stores upgrading from 12.x keep it off).
+* Fix - An update changes only the columns in the file: drafts are no longer published and slugs, short descriptions and authors stay.
+* Fix - A page or post with the same title is never turned into a product or changed.
+* Fix - A product on sale stays on sale when only its regular price is updated.
+* Fix - Uploaded files are no longer stored in the plugin folder, where anyone could download them; they are kept in a protected folder and deleted after the import. Old files are removed on update.
+* Fix - Product HTML descriptions keep their formatting.
+* Dev - Products are saved through WooCommerce, so its hooks, price lookup table and stock statuses stay correct.
+* Dev - The old import, export and categories screens, the deactivation survey and the discount signup were removed.
+* Tested up to: 7.2.
 
 = 12.2.0 - 10/12/2026 =
 * Fix - Export now includes all product types (removed the simple-product-only restriction, which was a locked Pro feature).

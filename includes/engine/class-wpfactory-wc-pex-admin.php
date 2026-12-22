@@ -62,7 +62,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Admin' ) ) :
 		 * @return bool
 		 */
 		private static function ours() {
-			return isset( $_GET['page'] ) && self::slug() === sanitize_key( wp_unslash( $_GET['page'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a page check.
+			return isset( $_GET['page'] ) && self::slug() === sanitize_text_field( wp_unslash( $_GET['page'] ) ); // phpcs:ignore WordPress.Security.NonceVerification.Recommended -- a page check.
 		}
 
 		/**
