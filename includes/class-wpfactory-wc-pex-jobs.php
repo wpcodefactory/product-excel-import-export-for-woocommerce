@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - Imports that keep running after the merchant leaves the page.
+ * Product Import Export with Excel & CSV for WooCommerce - Imports that keep running after the merchant leaves the page.
  *
  * The import screen starts a job with the same request it sends for a row. The job then sends every row to the same
  * row handler on the server: in short slices while the screen is open (each progress check runs one), and through

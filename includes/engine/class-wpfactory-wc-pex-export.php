@@ -1,9 +1,9 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - Export with the import's columns.
+ * Product Import Export with Excel & CSV for WooCommerce - Export with the import's columns.
  *
  * Writes every record of a data type with the same columns the import reads (headers are the field names the column
- * matching knows), so an exported file imports back unchanged: products of every type with their variations, image web
+ * matching knows), so an exported file imports back unchanged: products of the types the processor knows, image web
  * addresses, category paths, attributes; categories and tags. Column groups that no exported record uses (attribute
  * groups) are left out.
  *

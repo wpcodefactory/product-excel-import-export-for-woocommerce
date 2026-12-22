@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - Column matching.
+ * Product Import Export with Excel & CSV for WooCommerce - Column matching.
  *
  * Suggests a field for every column of an uploaded sheet, in this order:
  * 1. a template the merchant chose (Pro, filter wpfactory_wc_pex_match_template);

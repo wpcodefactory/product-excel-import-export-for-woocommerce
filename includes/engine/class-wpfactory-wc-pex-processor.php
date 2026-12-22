@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - Row processor base.
+ * Product Import Export with Excel & CSV for WooCommerce - Row processor base.
  *
  * One processor per data type (products, customers, coupons...). A row goes through prepare(), which finds the
  * existing record by the chosen key, decides what to do in the chosen mode and lists every change without saving,

@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - Terms processor.
+ * Product Import Export with Excel & CSV for WooCommerce - Terms processor.
  *
  * Product categories, tags and attribute terms through the import engine: taxonomy, name, slug, parent (by its path
  * "Clothing > Shirts" or slug), description, category image (web address, downloaded once and reused), display type and

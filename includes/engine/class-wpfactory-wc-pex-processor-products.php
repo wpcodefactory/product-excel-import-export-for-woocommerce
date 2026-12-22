@@ -1,12 +1,13 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - Products processor.
+ * Product Import Export with Excel & CSV for WooCommerce - Products processor.
  *
- * Simple, variable, grouped and external products and variations through WC_Product, so WooCommerce's own rules apply
- * (shop price, sale dates, stock status, lookup table, variation prices). Existing products are found by SKU, ID or
- * name, only among products that are not in the trash; a variation row (a row with a parent) by SKU or ID, else by its
- * parent and attribute values. Images by web address are downloaded once and reused (meta _wc_attachment_source, as
- * WooCommerce's importer); categories with "Parent > Child" paths; attributes in numbered column groups as
+ * Simple, grouped and external products through WC_Product, so WooCommerce's own rules apply (shop price, sale dates,
+ * stock status, lookup table). Existing products are found by SKU, ID or name, only among products that are not in
+ * the trash. An existing variable product can be updated; new variable products and variations come from Pro (a
+ * subclass), and a row that would add one is refused here. The export writes variable products without their
+ * variations, as 12.x did. Images
+ * by web address are downloaded once and reused (meta _wc_attachment_source, as WooCommerce's importer); categories with "Parent > Child" paths; attributes in numbered column groups as
  * WooCommerce's export writes them. The export writes the same columns, so an exported file imports back unchanged.
  *
  * @author  WPFactory
@@ -29,11 +30,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		 * Statuses a product can be found in.
 		 */
 		const STATUSES = array( 'publish', 'private', 'draft', 'pending', 'future' );
-
-		/**
-		 * Fields a variation does not have; a variation row ignores them.
-		 */
-		const NOT_FOR_VARIATIONS = array( 'name', 'slug', 'short_description', 'categories', 'tags', 'featured', 'catalog_visibility', 'reviews_allowed', 'upsell_ids', 'cross_sell_ids', 'grouped_products', 'product_url', 'button_text', 'gallery', 'purchase_note', 'sold_individually' );
 
 		/**
 		 * Attachment meta with the web address an image was downloaded from (WooCommerce's importer uses it too).
@@ -111,7 +107,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 						'variation' => array( 'product variation' ),
 					),
 				),
-				'parent'             => array( 'label' => __( 'Parent (SKU or ID)', 'woo-product-excel-importer' ), 'type' => 'text', 'key' => 'parent' ),
 				'sku'                => array( 'label' => __( 'SKU', 'woo-product-excel-importer' ), 'type' => 'text' ),
 				'name'               => array( 'label' => __( 'Name', 'woo-product-excel-importer' ), 'type' => 'title' ),
 				'slug'               => array( 'label' => __( 'URL slug', 'woo-product-excel-importer' ), 'type' => 'slug' ),
@@ -235,9 +230,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		 * A new product needs a name.
 		 */
 		public function required_for_new( $values = array() ) {
-			if ( isset( $values['type'] ) && 'variation' === $values['type'] ) {
-				return array(); // A variation is named after its parent.
-			}
 			return array( 'name' => __( 'Name', 'woo-product-excel-importer' ) );
 		}
 
@@ -349,43 +341,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
-		 * The existing product or variation a row is about. A variation is found by SKU or ID, else by its parent and
-		 * attribute values (WooCommerce's own export often leaves variation SKUs empty).
-		 *
-		 * @param string $match  Match key.
-		 * @param array  $values Parsed values.
-		 * @return int|WP_Error
-		 */
-		protected function find( $match, $values ) {
-			if ( ! isset( $values['type'] ) || 'variation' !== $values['type'] ) {
-				return parent::find( $match, $values );
-			}
-			foreach ( array( 'sku', 'id' ) as $key ) {
-				if ( $key !== $match || empty( $values[ $key ] ) ) {
-					continue;
-				}
-				$id = 'sku' === $key ? (int) wc_get_product_id_by_sku( (string) $values['sku'] ) : (int) $values['id'];
-				$p  = $id ? wc_get_product( $id ) : null;
-				if ( $p && $p->is_type( 'variation' ) ) {
-					return $id;
-				}
-			}
-			$parent = $this->parent_id( $values );
-			$pp     = $parent ? wc_get_product( $parent ) : null;
-			$pairs  = $pp ? $this->variation_pairs( $values, $pp ) : array();
-			if ( ! $pairs ) {
-				return 0;
-			}
-			foreach ( $pp->get_children() as $child ) {
-				$v = wc_get_product( $child );
-				if ( $v && $this->same_pairs( $pairs, $v->get_attributes( 'edit' ) ) ) {
-					return (int) $child;
-				}
-			}
-			return 0;
-		}
-
-		/**
 		 * Product object; during an import that changes the type, the object of the new type.
 		 *
 		 * @param int $id Id.
@@ -402,7 +357,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
-		 * New product of the row's type (simple when the row has none); a variation gets its parent.
+		 * New product of the row's type (simple when the row has none).
 		 *
 		 * @param array $values Values.
 		 */
@@ -411,9 +366,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 			$class = WC_Product_Factory::get_product_classname( 0, $type );
 			$p     = ( $class && class_exists( $class ) ) ? new $class() : new WC_Product_Simple();
 			$p->set_status( 'publish' );
-			if ( $p->is_type( 'variation' ) ) {
-				$p->set_parent_id( $this->parent_id( $values ) );
-			}
 			$this->creating = true;
 			return $p;
 		}
@@ -441,31 +393,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		 */
 		protected function label( $object ) {
 			return $object->get_name();
-		}
-
-		/**
-		 * Name of a product that does not exist yet; a variation is named after its parent and values.
-		 *
-		 * @param array $values Parsed values.
-		 */
-		protected function label_for_new( $values ) {
-			if ( ! isset( $values['type'] ) || 'variation' !== $values['type'] ) {
-				return parent::label_for_new( $values );
-			}
-			$parent = $this->parent_id( $values );
-			$name   = $parent ? wc_get_product( $parent )->get_name() : ( isset( $values['parent'] ) ? (string) $values['parent'] : '' );
-			$at     = $parent ? 0 : $this->in_file( $name, true );
-			if ( $at && isset( $this->opts['map']['name'], $this->opts['rows'][ $at ][ $this->opts['map']['name'] ] ) && '' !== trim( (string) $this->opts['rows'][ $at ][ $this->opts['map']['name'] ] ) ) {
-				$name = trim( (string) $this->opts['rows'][ $at ][ $this->opts['map']['name'] ] ); // The parent is added by a row above.
-			}
-			$picked = array();
-			for ( $n = 1; $n <= self::attribute_count(); $n++ ) {
-				if ( ! empty( $values[ "attribute_{$n}_values" ] ) ) {
-					$picked[] = (string) reset( $values[ "attribute_{$n}_values" ] );
-				}
-			}
-			/* translators: 1: product name, 2: attribute values, for example "Red, L" */
-			return $picked ? sprintf( __( '%1$s, variation %2$s', 'woo-product-excel-importer' ), $name, implode( ', ', $picked ) ) : sprintf( __( '%s, new variation', 'woo-product-excel-importer' ), $name );
 		}
 
 		/**
@@ -503,45 +430,42 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
-		 * A row with a parent is a variation: it keeps only the fields a variation has. A parent equal to the row's
-		 * own ID (our 3.0 Pro export writes one for every product) is no parent.
+		 * Type cell flags ("simple, virtual") become the virtual and downloadable fields unless their own columns say.
 		 *
 		 * @param array $values Parsed values.
-		 * @return array|WP_Error
+		 * @return array
 		 */
-		protected function adjust( $values ) {
+		protected function adjust_flags( $values ) {
 			foreach ( $this->type_flags as $flag => $on ) {
 				if ( ! array_key_exists( $flag, $values ) ) {
 					$values[ $flag ] = $on;
 				}
 			}
 			$this->type_flags = array();
-			if ( array_key_exists( 'parent', $values ) ) {
-				$ref = strtolower( trim( (string) $values['parent'] ) );
-				$own = isset( $values['id'] ) ? (string) $values['id'] : '';
-				if ( '' === $ref || '0' === $ref || ( '' !== $own && in_array( $ref, array( $own, 'id:' . $own ), true ) ) ) {
-					unset( $values['parent'] );
-				}
-			}
-			$type = isset( $values['type'] ) ? $values['type'] : '';
-			if ( '' !== $type && 'variation' !== $type && ! empty( $values['parent'] ) ) {
-				return new WP_Error( 'pex_parent', __( 'Only a variation has a parent product. Leave Parent empty or set the type to variation.', 'woo-product-excel-importer' ) );
-			}
-			if ( 'variation' === $type || ( '' === $type && ! empty( $values['parent'] ) ) ) {
-				$values['type'] = 'variation';
-				if ( array_key_exists( 'images', $values ) && ! array_key_exists( 'image', $values ) ) {
-					$values['image'] = null === $values['images'] ? null : array_slice( (array) $values['images'], 0, 1 );
-				}
-				$drop = array_merge( self::NOT_FOR_VARIATIONS, array( 'images' ) );
-				for ( $n = 1; $n <= self::attribute_count(); $n++ ) {
-					$drop = array_merge( $drop, array( "attribute_{$n}_visible", "attribute_{$n}_global", "attribute_{$n}_default" ) );
-				}
-				$values = array_diff_key( $values, array_flip( $drop ) );
-				if ( isset( $values['status'] ) && 'publish' !== $values['status'] ) {
-					$values['status'] = 'private'; // A variation is enabled (published) or disabled (private).
-				}
+			return $values;
+		}
+
+		/**
+		 * Variations need Pro.
+		 *
+		 * @param array $values Parsed values.
+		 * @return array|WP_Error
+		 */
+		protected function adjust( $values ) {
+			$values = $this->adjust_flags( $values );
+			if ( isset( $values['type'] ) && 'variation' === $values['type'] ) {
+				return new WP_Error( 'pex_pro', __( 'Variations need Pro. This row was not imported.', 'woo-product-excel-importer' ) );
 			}
 			return $values;
+		}
+
+		/**
+		 * Whether new variable products can be added (Pro).
+		 *
+		 * @return bool
+		 */
+		protected function adds_variable() {
+			return false;
 		}
 
 		/**
@@ -612,14 +536,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 				case 'id':
 				case 'type':
 					return; // The id finds the product; the type picks its class when it is created or loaded.
-				case 'parent':
-					if ( $p->is_type( 'variation' ) && null !== $value ) {
-						$id = $this->ref_id( $value );
-						if ( $id ) {
-							$p->set_parent_id( $id );
-						}
-					}
-					return;
 				case 'image':
 				case 'gallery':
 				case 'images':
@@ -684,28 +600,13 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
-		 * Saves the product: a variation under its variable parent (the parent gets the attribute values the
-		 * variation uses), then images (downloaded once per web address), links to rows further down the file.
+		 * Saves the product, then images (downloaded once per web address), links to rows further down the file.
 		 *
 		 * @param WC_Product $p      Product.
 		 * @param array      $values Values.
 		 */
 		protected function save( $p, $values ) {
-			$variation = $p->is_type( 'variation' );
-			$parent    = null;
-			if ( $variation ) {
-				$pid    = $p->get_parent_id( 'edit' ) ? $p->get_parent_id( 'edit' ) : $this->parent_id( $this->values );
-				$parent = $pid ? wc_get_product( $pid ) : null;
-				if ( ! $parent ) {
-					/* translators: %s: SKU or ID of the parent product */
-					return new WP_Error( 'pex_parent', sprintf( __( 'The parent product %s is not in your store.', 'woo-product-excel-importer' ), isset( $this->values['parent'] ) ? $this->values['parent'] : '' ) );
-				}
-				if ( ! $parent->is_type( 'variable' ) ) {
-					/* translators: %s: product name */
-					return new WP_Error( 'pex_parent', sprintf( __( 'The parent product %s is not a variable product. Set its type to variable first.', 'woo-product-excel-importer' ), $parent->get_name() ) );
-				}
-				$p->set_parent_id( $parent->get_id() );
-			} elseif ( '' === $p->get_name( 'edit' ) ) {
+			if ( '' === $p->get_name( 'edit' ) && ! $p->is_type( 'variation' ) ) {
 				return new WP_Error( 'pex_name', __( 'A product needs a name.', 'woo-product-excel-importer' ) );
 			}
 			$sku = $p->get_sku( 'edit' );
@@ -717,11 +618,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 				}
 			}
 			if ( ! empty( $this->pending['attributes'] ) ) {
-				if ( $variation ) {
-					$this->variation_attributes( $p, $parent );
-				} else {
-					$this->product_attributes( $p );
-				}
+				$this->write_attributes( $p );
 			}
 			$id = $p->save();
 			if ( ! $id ) {
@@ -735,18 +632,13 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 				$this->save_images( $p );
 				$p->save();
 			}
-			if ( $variation ) {
-				WC_Product_Variable::sync( $parent->get_id() );
-				wc_delete_product_transients( $parent->get_id() );
-			}
 			$this->remember_waiting( $id );
 			$this->link_waiting( $p );
 			return $id;
 		}
 
 		/**
-		 * Rules: a sale price below the regular price, sale dates in order, a SKU no other product has, a variation's
-		 * parent in the store or earlier in the file, image references that can be used; products named in upsells,
+		 * Rules: a sale price below the regular price, sale dates in order, a SKU no other product has, image references that can be used; products named in upsells,
 		 * cross-sells or grouped products that are neither in the store nor in the file are reported.
 		 *
 		 * @param array           $values Values that will be written.
@@ -759,24 +651,13 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 			);
 			$row     = $this->values;
 			$type    = isset( $row['type'] ) ? $row['type'] : ( $p ? $p->get_type() : 'simple' );
-			if ( $p && ( 'variation' === $type ) !== $p->is_type( 'variation' ) ) {
-				$out['errors'][] = __( 'A product cannot become a variation, and a variation cannot become a product.', 'woo-product-excel-importer' );
+			if ( ! $this->adds_variable() && 'variable' === $type && ( ! $p || ! $p->is_type( 'variable' ) ) ) {
+				$out['errors'][] = __( 'New variable products need Pro. Existing variable products can be updated.', 'woo-product-excel-importer' );
 			}
 			if ( $p && isset( $values['type'] ) && $p->is_type( 'variable' ) && 'variable' !== $values['type'] && $p->get_children() ) {
 				$count           = count( $p->get_children() );
 				/* translators: %d: number of variations */
 				$out['warnings'][] = sprintf( _n( 'This variable product has %d variation; as another type it is no longer sold.', 'This variable product has %d variations; as another type they are no longer sold.', $count, 'woo-product-excel-importer' ), $count );
-			}
-			if ( 'variation' === $type && ! $p ) {
-				$parent = $this->parent_id( $row );
-				$ref    = isset( $row['parent'] ) ? (string) $row['parent'] : '';
-				if ( ! $parent && ! $this->in_file( $ref, true ) ) {
-					/* translators: %s: SKU or ID of the parent product */
-					$out['errors'][] = sprintf( __( 'The parent product %s is not in your store or in an earlier row of this file.', 'woo-product-excel-importer' ), $ref );
-				} elseif ( $parent && ! wc_get_product( $parent )->is_type( 'variable' ) && ! $this->in_file( $ref, true ) ) {
-					/* translators: %s: product name */
-					$out['errors'][] = sprintf( __( 'The parent product %s is not a variable product. Set its type to variable first.', 'woo-product-excel-importer' ), wc_get_product( $parent )->get_name() );
-				}
 			}
 			$regular = array_key_exists( 'regular_price', $values ) ? $values['regular_price'] : ( $p ? $p->get_regular_price( 'edit' ) : '' );
 			$sale    = array_key_exists( 'sale_price', $values ) ? $values['sale_price'] : ( $p ? $p->get_sale_price( 'edit' ) : '' );
@@ -969,18 +850,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
-		 * Parent product id of a variation row (0 when not in the store).
-		 *
-		 * @param array $values Parsed values.
-		 * @return int
-		 */
-		protected function parent_id( $values ) {
-			$id = ! empty( $values['parent'] ) ? $this->ref_id( $values['parent'] ) : 0;
-			$p  = $id ? wc_get_product( $id ) : null;
-			return ( $p && ! $p->is_type( 'variation' ) ) ? $id : 0;
-		}
-
-		/**
 		 * Ids for products named in a cell; a name that is a row further down the file is linked when that row is
 		 * saved.
 		 *
@@ -1068,7 +937,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		 * @param bool   $earlier Only rows above this one.
 		 * @return int
 		 */
-		private function in_file( $ref, $earlier ) {
+		protected function in_file( $ref, $earlier ) {
 			static $index = array();
 			$rows = isset( $this->opts['rows'] ) ? (array) $this->opts['rows'] : array();
 			$map  = isset( $this->opts['map'] ) ? (array) $this->opts['map'] : array();
@@ -1107,53 +976,6 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
-		 * The attribute values a variation row picks: attribute key => term slug (global attributes) or value text.
-		 *
-		 * @param array      $values Parsed values.
-		 * @param WC_Product $parent Parent product.
-		 * @return array
-		 */
-		private function variation_pairs( $values, $parent ) {
-			$pairs = array();
-			for ( $n = 1; $n <= self::attribute_count(); $n++ ) {
-				$name = isset( $values[ "attribute_{$n}_name" ] ) ? trim( (string) $values[ "attribute_{$n}_name" ] ) : '';
-				if ( '' === $name ) {
-					continue;
-				}
-				$att   = $this->attribute_of( $parent, $name );
-				$value = ! empty( $values[ "attribute_{$n}_values" ] ) ? trim( (string) reset( $values[ "attribute_{$n}_values" ] ) ) : '';
-				if ( $att['taxonomy'] && '' !== $value ) {
-					$t     = get_term_by( 'name', $value, $att['taxonomy'] );
-					$t     = $t ? $t : get_term_by( 'slug', sanitize_title( $value ), $att['taxonomy'] );
-					$value = $t ? $t->slug : sanitize_title( $value );
-				}
-				$pairs[ $att['key'] ] = $value;
-			}
-			return $pairs;
-		}
-
-		/**
-		 * Whether a variation's attributes are the ones a row picks.
-		 *
-		 * @param array $pairs From variation_pairs().
-		 * @param array $attrs Variation attributes (key => value, '' for any).
-		 * @return bool
-		 */
-		private function same_pairs( $pairs, $attrs ) {
-			foreach ( $attrs as $k => $v ) {
-				if ( '' !== (string) $v && ! array_key_exists( $k, $pairs ) ) {
-					return false;
-				}
-			}
-			foreach ( $pairs as $k => $v ) {
-				if ( ! isset( $attrs[ $k ] ) || strtolower( (string) $attrs[ $k ] ) !== strtolower( (string) $v ) ) {
-					return false;
-				}
-			}
-			return true;
-		}
-
-		/**
 		 * The attribute a name means on a product: the product's own attribute with that name, else the store's
 		 * global attribute with that name, else a custom attribute of the product.
 		 *
@@ -1161,7 +983,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		 * @param string          $name Attribute name.
 		 * @return array key, taxonomy, id, label
 		 */
-		private function attribute_of( $p, $name ) {
+		protected function attribute_of( $p, $name ) {
 			if ( $p ) {
 				foreach ( $p->get_attributes( 'edit' ) as $key => $a ) {
 					$label = $a->is_taxonomy() ? wc_attribute_label( $a->get_name() ) : $a->get_name();
@@ -1254,7 +1076,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		 * @param array  $names    Value names.
 		 * @return array
 		 */
-		private function attribute_term_ids( $taxonomy, $names ) {
+		protected function attribute_term_ids( $taxonomy, $names ) {
 			$ids = array();
 			foreach ( (array) $names as $name ) {
 				$t = get_term_by( 'name', $name, $taxonomy );
@@ -1269,6 +1091,15 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 				}
 			}
 			return array_values( array_unique( $ids ) );
+		}
+
+		/**
+		 * Writes the row's attribute columns to the product being saved.
+		 *
+		 * @param WC_Product $p Product.
+		 */
+		protected function write_attributes( $p ) {
+			$this->product_attributes( $p );
 		}
 
 		/**
@@ -1334,96 +1165,13 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
-		 * Writes the row's attribute values to a variation, and adds them to the parent's attributes (used for
-		 * variations) when the parent does not have them yet.
-		 *
-		 * @param WC_Product_Variation $v      Variation.
-		 * @param WC_Product_Variable  $parent Parent.
-		 */
-		private function variation_attributes( $v, $parent ) {
-			$pairs   = $v->get_attributes( 'edit' );
-			$attrs   = $parent->get_attributes( 'edit' );
-			$changed = false;
-			for ( $n = 1; $n <= self::attribute_count(); $n++ ) {
-				$name = isset( $this->values[ "attribute_{$n}_name" ] ) ? trim( (string) $this->values[ "attribute_{$n}_name" ] ) : '';
-				if ( '' === $name ) {
-					continue;
-				}
-				$att   = $this->attribute_of( $parent, $name );
-				$key   = $att['key'];
-				$value = ! empty( $this->values[ "attribute_{$n}_values" ] ) ? trim( (string) reset( $this->values[ "attribute_{$n}_values" ] ) ) : '';
-				if ( ! isset( $attrs[ $key ] ) ) {
-					$obj = new WC_Product_Attribute();
-					$obj->set_id( $att['id'] );
-					$obj->set_name( $att['taxonomy'] ? $att['taxonomy'] : $att['label'] );
-					$obj->set_position( count( $attrs ) );
-					$obj->set_visible( true );
-					$obj->set_options( array() );
-					$attrs[ $key ] = $obj;
-					$changed       = true;
-				}
-				$obj           = clone $attrs[ $key ]; // A copy: WooCommerce saves attributes only when it gets new objects.
-				$attrs[ $key ] = $obj;
-				if ( ! $obj->get_variation() ) {
-					$obj->set_variation( true );
-					$changed = true;
-				}
-				if ( '' !== $value ) {
-					if ( $att['taxonomy'] ) {
-						$ids   = $this->attribute_term_ids( $att['taxonomy'], array( $value ) );
-						$t     = $ids ? get_term( $ids[0], $att['taxonomy'] ) : null;
-						$value = $t && ! is_wp_error( $t ) ? $t->slug : sanitize_title( $value );
-						if ( $ids && ! in_array( $ids[0], $obj->get_options(), true ) ) {
-							$obj->set_options( array_merge( $obj->get_options(), array( $ids[0] ) ) );
-							$changed = true;
-						}
-					} elseif ( ! in_array( strtolower( $value ), array_map( 'strtolower', $obj->get_options() ), true ) ) {
-						$obj->set_options( array_merge( $obj->get_options(), array( $value ) ) );
-						$changed = true;
-					}
-				}
-				$pairs[ $key ] = $value;
-			}
-			if ( $changed ) {
-				$parent->set_attributes( $attrs );
-				$parent->save();
-			}
-			$v->set_attributes( $pairs );
-		}
-
-		/**
-		 * Attributes of a product in order, or of a variation (its values), as the import columns read them.
+		 * Attributes of a product in order, as the import columns read them.
 		 *
 		 * @param WC_Product $p Product.
 		 * @return array List of key, tax, name, values, visible, global, default.
 		 */
-		private function attribute_list( $p ) {
+		protected function attribute_list( $p ) {
 			$out = array();
-			if ( $p->is_type( 'variation' ) ) {
-				$parent = wc_get_product( $p->get_parent_id( 'edit' ) );
-				$labels = array();
-				foreach ( $parent ? $parent->get_attributes( 'edit' ) : array() as $key => $a ) {
-					$labels[ $key ] = $a->is_taxonomy() ? wc_attribute_label( $a->get_name() ) : $a->get_name();
-				}
-				foreach ( $p->get_attributes( 'edit' ) as $key => $value ) {
-					$tax  = taxonomy_exists( $key ) ? $key : '';
-					$name = (string) $value;
-					if ( $tax && '' !== $name ) {
-						$t    = get_term_by( 'slug', $name, $tax );
-						$name = $t ? $t->name : $name;
-					}
-					$out[] = array(
-						'key'     => $key,
-						'tax'     => $tax,
-						'name'    => isset( $labels[ $key ] ) ? $labels[ $key ] : ( $tax ? wc_attribute_label( $tax ) : $key ),
-						'values'  => '' === $name ? array() : array( $name ),
-						'visible' => null,
-						'global'  => null,
-						'default' => '',
-					);
-				}
-				return $out;
-			}
 			$defaults = $p->get_default_attributes( 'edit' );
 			$attrs    = $p->get_attributes( 'edit' );
 			uasort(
@@ -1626,15 +1374,14 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
-		 * Products and variations to export: every product that is not in the trash (filters: status, type,
-		 * category), each variable product followed by its variations in WooCommerce's order.
+		 * Products to export: every product that is not in the trash (filters: status, type, category), variable
+		 * products without their variations.
 		 *
 		 * @param array $args status, type, category (term IDs, with their children).
 		 * @return int[]
 		 */
 		public function record_ids( $args = array() ) {
-			global $wpdb;
-			$types = array( 'simple', 'variable', 'grouped', 'external' );
+			$types = $this->export_types();
 			$query = array(
 				'post_type'        => 'product',
 				'post_status'      => ! empty( $args['status'] ) ? array_values( array_intersect( (array) $args['status'], self::STATUSES ) ) : self::STATUSES,
@@ -1643,75 +1390,45 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 				'order'            => 'ASC',
 				'fields'           => 'ids',
 				'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- an exact lookup by key; translation and query filters must not change it.
+				'tax_query'        => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query
+					array(
+						'taxonomy' => 'product_type',
+						'field'    => 'slug',
+						'terms'    => ! empty( $args['type'] ) ? array_values( array_intersect( (array) $args['type'], $types ) ) : $types,
+					),
+				),
 			);
-			$tax   = array();
-			if ( ! empty( $args['type'] ) ) {
-				$tax[] = array(
-					'taxonomy' => 'product_type',
-					'field'    => 'slug',
-					'terms'    => array_values( array_intersect( (array) $args['type'], $types ) ),
-				);
-			}
 			if ( ! empty( $args['category'] ) ) {
-				$tax[] = array(
+				$query['tax_query'][] = array(
 					'taxonomy'         => 'product_cat',
 					'field'            => 'term_id',
 					'terms'            => array_map( 'intval', (array) $args['category'] ),
 					'include_children' => true,
 				);
 			}
-			if ( $tax ) {
-				$query['tax_query'] = $tax; // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query
-			}
-			if ( ! $query['post_status'] ) {
+			if ( ! $query['post_status'] || ! $query['tax_query'][0]['terms'] ) {
 				return array();
 			}
-			$parents  = array_map( 'intval', get_posts( $query ) );
-			$variable = $parents ? array_map(
-				'intval',
-				get_posts(
-					array(
-						'post_type'        => 'product',
-						'post_status'      => 'any',
-						'post__in'         => $parents,
-						'numberposts'      => -1,
-						'fields'           => 'ids',
-						'suppress_filters' => true, // phpcs:ignore WordPressVIPMinimum.Performance.WPQueryParams.SuppressFilters_suppress_filters -- an exact lookup by key; translation and query filters must not change it.
-						'tax_query'        => array( // phpcs:ignore WordPress.DB.SlowDBQuery.slow_db_query_tax_query
-							array(
-								'taxonomy' => 'product_type',
-								'field'    => 'slug',
-								'terms'    => 'variable',
-							),
-						),
-					)
-				)
-			) : array();
-			$children = array();
-			foreach ( array_chunk( $variable, 500 ) as $chunk ) {
-				$rows = $wpdb->get_results( "SELECT ID, post_parent FROM {$wpdb->posts} WHERE post_type = 'product_variation' AND post_status IN ( 'publish', 'private' ) AND post_parent IN ( " . implode( ',', array_map( 'intval', $chunk ) ) . ' ) ORDER BY menu_order ASC, ID ASC' ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery,WordPress.DB.PreparedSQL.NotPrepared -- integers only.
-				foreach ( $rows as $r ) {
-					$children[ (int) $r->post_parent ][] = (int) $r->ID;
-				}
-			}
-			$out = array();
-			foreach ( $parents as $id ) {
-				$out[] = $id;
-				if ( isset( $children[ $id ] ) ) {
-					$out = array_merge( $out, $children[ $id ] );
-				}
-			}
-			return $out;
+			return array_map( 'intval', get_posts( $query ) );
 		}
 
 		/**
-		 * A product or variation of the types the import knows, or null.
+		 * Product types the export and import handle.
+		 *
+		 * @return string[]
+		 */
+		protected function export_types() {
+			return array( 'simple', 'variable', 'grouped', 'external' );
+		}
+
+		/**
+		 * A product of the types the import knows, or null.
 		 *
 		 * @param int $id Id.
 		 */
 		public function record( $id ) {
 			$p = wc_get_product( (int) $id );
-			return ( $p && in_array( $p->get_type(), array( 'simple', 'variable', 'grouped', 'external', 'variation' ), true ) ) ? $p : null;
+			return ( $p && in_array( $p->get_type(), $this->export_types(), true ) ) ? $p : null;
 		}
 
 		/**
@@ -1745,18 +1462,12 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		 * @return string
 		 */
 		public function export_value( $p, $field ) {
-			$variation = $p->is_type( 'variation' );
 			if ( preg_match( '/^attribute_(\d+)_(name|values|visible|global|default)$/', $field, $m ) ) {
 				$list = $this->attribute_list( $p );
 				$a    = isset( $list[ (int) $m[1] - 1 ] ) ? $list[ (int) $m[1] - 1 ] : null;
 				return $a ? self::format( $a[ $m[2] ] ) : '';
 			}
-			if ( $variation && 'name' !== $field && in_array( $field, self::NOT_FOR_VARIATIONS, true ) ) {
-				return '';
-			}
 			switch ( $field ) {
-				case 'parent':
-					return $variation ? $this->ref_of( $p->get_parent_id( 'edit' ) ) : '';
 				case 'categories':
 				case 'tags':
 					$tax   = 'categories' === $field ? 'product_cat' : 'product_tag';
@@ -1795,7 +1506,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		 * @param int $id Product id.
 		 * @return string
 		 */
-		private function ref_of( $id ) {
+		protected function ref_of( $id ) {
 			$q = $id ? wc_get_product( $id ) : null;
 			if ( ! $q ) {
 				return '';

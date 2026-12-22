@@ -1,4 +1,4 @@
-=== Product Excel Import & Export for WooCommerce ===
+=== Product Import Export with Excel & CSV for WooCommerce ===
 Contributors: wpcodefactory, anbinder, karzin, omardabbas
 Tags: product import, product export, excel, csv, woocommerce import
 Requires at least: 5.9
@@ -16,12 +16,12 @@ Add new products, update prices and stock, or move a catalog between stores with
 
 = What it does =
 
-* **Import products**: simple, variable (with variations), grouped and external products, with categories, tags, attributes, featured and gallery images by URL.
+* **Import products**: simple, grouped and external products, with categories, tags, attributes, featured and gallery images by URL. Existing variable products can be updated.
 * **Update products**: change prices, sale prices, stock and any other column. Only the columns in your file change; everything else stays as it was.
 * **Choose per import**: add new products only, update existing ones only, or both. Find existing products by SKU, ID or name.
 * **Check first**: every row is checked before the import. You see how many products will be added, updated or skipped, and the rows with problems, written back into the sheet so you can fix them.
 * **Runs in the background**: big files keep going after you close the tab.
-* **Export products**: every product and variation, with the same columns the import reads, as .xlsx or .csv. Filter by category, type, status or stock.
+* **Export products**: every product (variable products without their variations), with the same columns the import reads, as .xlsx or .csv. Filter by category, type, status or stock.
 * **Import categories and tags** with their parents, slugs and descriptions.
 * **Import history**: the result of each row, failed rows to download, and a reference for support.
 * **Shop managers** can use it too (a setting turns that off).
@@ -46,8 +46,8 @@ Any of the product fields: name, SKU, prices, stock, descriptions, categories, t
 = How do I update prices or stock only? =
 Make a file with the SKU (or ID, or name) column and the columns you want to change, choose "Update only" and match by that column. Columns not in the file are not touched.
 
-= How do I import variable products? =
-Give the variable product one row with its attributes (for example "Color" with "Red|Blue"), then one row per variation with Type "variation", the parent's SKU in the Parent column, and its own attribute values, price and stock. The export uses the same layout.
+= Can I import variable products? =
+Adding variable products and importing or exporting their variations is in Pro. The free plugin exports variable products and updates their own fields (name, description, categories and more), matched by SKU, ID or name.
 
 = Can I undo an import? =
 Undo is in Pro. In the free plugin, run the check first: nothing is saved until you start the import.
@@ -81,9 +81,9 @@ The "Recommendations" page lists other WPFactory plugins from wpfactory.com. No 
 * New - Every file is checked before anything is saved; the rows with problems are listed and written back into the sheet.
 * New - Imports run in the background and keep going after the tab is closed.
 * New - Choose per import: add, update or both, and match products by SKU, ID or name.
-* New - Variable, grouped and external products, attributes, featured and gallery images by URL.
+* New - Grouped and external products, attributes, featured and gallery images by URL.
 * New - .csv, .xls and .ods files besides .xlsx.
-* New - Export every product and variation with the same columns as the import, as .xlsx or .csv, built in the background.
+* New - Export products with the same columns as the import, as .xlsx or .csv, built in the background.
 * New - Import history with the result of each row and failed rows to download.
 * New - Shop managers can use the plugin (a setting turns it off; stores upgrading from 12.x keep it off).
 * Fix - An update changes only the columns in the file: drafts are no longer published and slugs, short descriptions and authors stay.

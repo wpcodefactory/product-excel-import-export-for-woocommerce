@@ -2,12 +2,12 @@
 # This file is distributed under the GPL-2.0+.
 msgid ""
 msgstr ""
-"Project-Id-Version: Product Import Export\n"
+"Project-Id-Version: Product Import Export with Excel & CSV for WooCommerce\n"
 "Report-Msgid-Bugs-To: https://wpfactory.com/\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-12-22T10:05:45+00:00\n"
+"POT-Creation-Date: 2026-12-22T10:48:35+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 "X-Domain: woo-product-excel-importer\n"
@@ -69,7 +69,7 @@ msgstr ""
 
 #: includes/engine/class-wpfactory-wc-pex-admin.php:107
 #: assets/js/pex-admin.js:290
-#: assets/js/pex-admin.js:1056
+#: assets/js/pex-admin.js:1059
 msgid "Loading..."
 msgstr ""
 
@@ -122,7 +122,7 @@ msgid "Every column is matched already."
 msgstr ""
 
 #: includes/engine/class-wpfactory-wc-pex-ai.php:515
-#: assets/js/pex-admin.js:869
+#: assets/js/pex-admin.js:872
 msgid "Every value matches your store."
 msgstr ""
 
@@ -214,340 +214,310 @@ msgid_plural "We matched %1$d of %2$d columns by name. Check the highlighted one
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:102
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:229
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:98
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:224
 msgid "ID"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:104
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:100
 msgid "Type"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:114
-msgid "Parent (SKU or ID)"
-msgstr ""
-
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:115
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:228
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:110
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:223
 msgid "SKU"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:116
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:230
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:241
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:111
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:225
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:233
 #: includes/engine/class-wpfactory-wc-pex-processor-terms.php:57
 #: includes/engine/class-wpfactory-wc-pex-processor-terms.php:96
 msgid "Name"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:117
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:112
 msgid "URL slug"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:119
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:114
 msgid "Status"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:128
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:123
 #: includes/engine/class-wpfactory-wc-pex-processor-terms.php:60
 msgid "Description"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:129
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:124
 msgid "Short description"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:130
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:125
 msgid "Regular price"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:131
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:126
 msgid "Sale price"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:132
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:127
 msgid "Sale starts"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:133
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:128
 msgid "Sale ends"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:135
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:130
 msgid "Tax status"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:143
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:138
 msgid "Tax class"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:144
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:139
 msgid "Manage stock"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:145
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:140
 msgid "Stock quantity"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:147
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:142
 msgid "Stock status"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:156
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:151
 msgid "Backorders"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:164
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:159
 msgid "Low stock threshold"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:165
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:160
 msgid "Sold individually"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:166
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:161
 msgid "Weight"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:167
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:162
 msgid "Length"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:168
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:163
 msgid "Width"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:169
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:164
 msgid "Height"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:170
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:165
 msgid "Shipping class"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:171
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:166
 msgid "Purchase note"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:172
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:167
 msgid "Catalog order"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:173
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:168
 msgid "Featured"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:175
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:170
 msgid "Visibility"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:184
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:179
 msgid "Reviews allowed"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:185
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:180
 msgid "Virtual"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:186
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:181
 msgid "Downloadable"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:187
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:182
 msgid "Download limit"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:188
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:183
 msgid "Download expiry (days)"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:189
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:184
 msgid "Categories"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:190
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:185
 msgid "Tags"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:191
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:186
 msgid "Upsells"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:192
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:187
 msgid "Cross-sells"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:193
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:188
 msgid "Date created"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:194
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:189
 msgid "Grouped products"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:195
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:190
 msgid "External URL"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:196
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:191
 msgid "Button text"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:197
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:192
 msgid "Main image"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:198
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:193
 msgid "Gallery images"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:199
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:194
 msgid "Images (first is the main image)"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:205
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:200
 msgid "GTIN, UPC, EAN, or ISBN"
 msgstr ""
 
 #. translators: %d: attribute number
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:210
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:205
 msgid "Attribute %d name"
 msgstr ""
 
 #. translators: %d: attribute number
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:212
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:207
 msgid "Attribute %d values"
 msgstr ""
 
 #. translators: %d: attribute number
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:214
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:209
 msgid "Attribute %d visible"
 msgstr ""
 
 #. translators: %d: attribute number
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:216
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:211
 msgid "Attribute %d global"
 msgstr ""
 
 #. translators: %d: attribute number
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:218
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:213
 msgid "Attribute %d default"
 msgstr ""
 
 #. translators: %s: product name
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:346
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:338
 msgid "More than one product is called \"%s\"; match by SKU or ID instead."
 msgstr ""
 
-#. translators: 1: product name, 2: attribute values, for example "Red, L"
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:468
-msgid "%1$s, variation %2$s"
-msgstr ""
-
-#. translators: 1: product name, 2: attribute values, for example "Red, L"
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:468
-msgid "%s, new variation"
-msgstr ""
-
 #. translators: %s: allowed values
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:499
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:426
 #: includes/engine/class-wpfactory-wc-pex-processor.php:824
 msgid "needs one of: %s"
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:528
-msgid "Only a variation has a parent product. Leave Parent empty or set the type to variation."
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:457
+msgid "Variations need Pro. This row was not imported."
 msgstr ""
 
-#. translators: %s: SKU or ID of the parent product
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:701
-msgid "The parent product %s is not in your store."
-msgstr ""
-
-#. translators: %s: product name
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:705
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:778
-msgid "The parent product %s is not a variable product. Set its type to variable first."
-msgstr ""
-
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:709
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:610
 msgid "A product needs a name."
 msgstr ""
 
 #. translators: %s: SKU
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:716
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:796
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:617
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:677
 msgid "Another product already has the SKU %s."
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:728
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:625
 msgid "The product could not be saved."
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:763
-msgid "A product cannot become a variation, and a variation cannot become a product."
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:655
+msgid "New variable products need Pro. Existing variable products can be updated."
 msgstr ""
 
 #. translators: %d: number of variations
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:768
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:660
 msgid "This variable product has %d variation; as another type it is no longer sold."
 msgid_plural "This variable product has %d variations; as another type they are no longer sold."
 msgstr[0] ""
 msgstr[1] ""
 
-#. translators: %s: SKU or ID of the parent product
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:775
-msgid "The parent product %s is not in your store or in an earlier row of this file."
-msgstr ""
-
 #. translators: 1: sale price, 2: regular price
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:785
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:666
 msgid "The sale price %1$s is not below the regular price %2$s."
 msgstr ""
 
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:790
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:671
 msgid "The sale ends before it starts."
 msgstr ""
 
 #. translators: %s: GTIN, UPC, EAN or ISBN
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:803
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:684
 msgid "Another product already has the GTIN, UPC, EAN, or ISBN %s."
 msgstr ""
 
 #. translators: %s: attachment id
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:811
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1535
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:692
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1283
 msgid "Image %s is not in your media library."
 msgstr ""
 
 #. translators: %s: cell value
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:814
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1540
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:695
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1288
 msgid "%s is not the web address of an image."
 msgstr ""
 
 #. translators: 1: column name, 2: list of SKUs or ids
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:829
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:710
 msgid "%1$s not in the store, left out: %2$s."
 msgstr ""
 
 #. translators: 1: attribute name, 2: reason
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1214
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1036
 msgid "Attribute %1$s was added to this product only: %2$s"
 msgstr ""
 
 #. translators: 1: web address, 2: reason
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1548
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1296
 msgid "Image %1$s could not be downloaded: %2$s"
 msgstr ""
 
 #. translators: 1: web address, 2: reason
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1571
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1319
 msgid "Image %1$s could not be saved: %2$s"
 msgstr ""
 
 #. translators: 1: web address, 2: reason
-#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1571
+#: includes/engine/class-wpfactory-wc-pex-processor-products.php:1319
 msgid "the file is not an image"
 msgstr ""
 
@@ -746,7 +716,7 @@ msgid "You will need %s."
 msgstr ""
 
 #: assets/js/pex-admin.js:149
-msgid "Product Import Export with Excel for WooCommerce Pro"
+msgid "Product Import Export with Excel & CSV for WooCommerce Pro"
 msgstr ""
 
 #: assets/js/pex-admin.js:189
@@ -762,7 +732,7 @@ msgid "Every import is saved in a backup first, so you can undo it: what it adde
 msgstr ""
 
 #: assets/js/pex-admin.js:207
-#: assets/js/pex-admin.js:1173
+#: assets/js/pex-admin.js:1176
 msgid "Schedules"
 msgstr ""
 
@@ -779,7 +749,7 @@ msgid "New schedule"
 msgstr ""
 
 #: assets/js/pex-admin.js:210
-#: assets/js/pex-admin.js:1059
+#: assets/js/pex-admin.js:1062
 msgid "Job"
 msgstr ""
 
@@ -793,7 +763,7 @@ msgstr ""
 #: assets/js/pex-admin.js:261
 #: assets/js/pex-admin.js:295
 #: assets/js/pex-admin.js:316
-#: assets/js/pex-admin.js:451
+#: assets/js/pex-admin.js:454
 msgid "Export"
 msgstr ""
 
@@ -810,7 +780,7 @@ msgid "A web address (or a Google Sheets link)"
 msgstr ""
 
 #: assets/js/pex-admin.js:213
-#: assets/js/pex-admin.js:1059
+#: assets/js/pex-admin.js:1062
 msgid "When"
 msgstr ""
 
@@ -873,18 +843,22 @@ msgid "Start"
 msgstr ""
 
 #: assets/js/pex-admin.js:263
-#: assets/js/pex-admin.js:1058
+#: assets/js/pex-admin.js:1061
 msgid "History"
 msgstr ""
 
 #: assets/js/pex-admin.js:264
-#: assets/js/pex-admin.js:1129
+#: assets/js/pex-admin.js:1132
 msgid "Settings"
 msgstr ""
 
 #: assets/js/pex-admin.js:265
-#: assets/js/pex-admin.js:1123
+#: assets/js/pex-admin.js:1126
 msgid "AI credits"
+msgstr ""
+
+#: assets/js/pex-admin.js:287
+msgid "Simple, grouped and external products, updates to variable products, images by web address, categories and attributes."
 msgstr ""
 
 #: assets/js/pex-admin.js:287
@@ -924,7 +898,7 @@ msgid "What Pro adds"
 msgstr ""
 
 #: assets/js/pex-admin.js:307
-msgid "Undo any import, delete products with a sheet, scheduled imports from a web address or a Google Sheets link, scheduled exports, saved column templates, and custom fields: ACF, Yoast SEO, Rank Math, WPML."
+msgid "Variable products with their variations, undo any import, delete products with a sheet, scheduled imports from a web address or a Google Sheets link, scheduled exports, saved column templates, and custom fields: ACF, Yoast SEO, Rank Math, WPML."
 msgstr ""
 
 #: assets/js/pex-admin.js:308
@@ -940,7 +914,7 @@ msgid "Import or update products from a sheet, or export them to edit in Excel. 
 msgstr ""
 
 #: assets/js/pex-admin.js:317
-#: assets/js/pex-admin.js:545
+#: assets/js/pex-admin.js:548
 msgid "Import a file"
 msgstr ""
 
@@ -1001,6 +975,10 @@ msgid "Simple"
 msgstr ""
 
 #: assets/js/pex-admin.js:362
+msgid "Variable"
+msgstr ""
+
+#: assets/js/pex-admin.js:362
 msgid "Variable, with variations"
 msgstr ""
 
@@ -1016,640 +994,648 @@ msgstr ""
 msgid "Product type"
 msgstr ""
 
-#: assets/js/pex-admin.js:380
+#: assets/js/pex-admin.js:364
+msgid "Variations"
+msgstr ""
+
+#: assets/js/pex-admin.js:364
+msgid "Export and import variations, and add new variable products."
+msgstr ""
+
+#: assets/js/pex-admin.js:383
 msgid "Excel (.xlsx)"
 msgstr ""
 
-#: assets/js/pex-admin.js:387
+#: assets/js/pex-admin.js:390
 msgid "Create export file"
 msgstr ""
 
-#: assets/js/pex-admin.js:415
+#: assets/js/pex-admin.js:418
 msgid "No file yet."
 msgstr ""
 
-#: assets/js/pex-admin.js:418
+#: assets/js/pex-admin.js:421
 msgid "Download"
 msgstr ""
 
-#: assets/js/pex-admin.js:418
+#: assets/js/pex-admin.js:421
 msgid "Failed"
 msgstr ""
 
-#: assets/js/pex-admin.js:418
+#: assets/js/pex-admin.js:421
 msgid "Working"
 msgstr ""
 
-#: assets/js/pex-admin.js:419
+#: assets/js/pex-admin.js:422
 msgid "Preparing: %1$s of %2$s"
 msgstr ""
 
-#: assets/js/pex-admin.js:419
+#: assets/js/pex-admin.js:422
 msgid "%s record"
 msgid_plural "%s records"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/pex-admin.js:441
-#: assets/js/pex-admin.js:443
+#: assets/js/pex-admin.js:444
+#: assets/js/pex-admin.js:446
 msgid "What to export"
 msgstr ""
 
-#: assets/js/pex-admin.js:446
-#: assets/js/pex-admin.js:448
+#: assets/js/pex-admin.js:449
+#: assets/js/pex-admin.js:451
 msgid "File type"
 msgstr ""
 
-#: assets/js/pex-admin.js:448
-#: assets/js/pex-admin.js:555
+#: assets/js/pex-admin.js:451
+#: assets/js/pex-admin.js:558
 msgid "More file types"
 msgstr ""
 
-#: assets/js/pex-admin.js:448
+#: assets/js/pex-admin.js:451
 msgid "Export as an XML file too."
 msgstr ""
 
-#: assets/js/pex-admin.js:451
+#: assets/js/pex-admin.js:454
 msgid "Export to Excel"
 msgstr ""
 
-#: assets/js/pex-admin.js:451
+#: assets/js/pex-admin.js:454
 msgid "The file has every column the import needs, so it imports here or on another store as it is."
 msgstr ""
 
-#: assets/js/pex-admin.js:453
+#: assets/js/pex-admin.js:456
 msgid "The file is built on your server in the background; you can leave this page."
 msgstr ""
 
-#: assets/js/pex-admin.js:454
+#: assets/js/pex-admin.js:457
 msgid "Your files"
 msgstr ""
 
-#: assets/js/pex-admin.js:454
+#: assets/js/pex-admin.js:457
 msgid "Files are deleted from your server after a day."
 msgstr ""
 
-#: assets/js/pex-admin.js:494
+#: assets/js/pex-admin.js:497
 msgid "Drop your file here"
 msgstr ""
 
-#: assets/js/pex-admin.js:495
+#: assets/js/pex-admin.js:498
 msgid "%s. The first row holds the column names."
 msgstr ""
 
-#: assets/js/pex-admin.js:503
+#: assets/js/pex-admin.js:506
 msgid "Choose a file"
 msgstr ""
 
-#: assets/js/pex-admin.js:527
+#: assets/js/pex-admin.js:530
 msgid "Reading %s..."
 msgstr ""
 
-#: assets/js/pex-admin.js:545
+#: assets/js/pex-admin.js:548
 msgid "Import, step 1 of 3"
 msgstr ""
 
-#: assets/js/pex-admin.js:545
+#: assets/js/pex-admin.js:548
 msgid "You check every change before anything is saved."
 msgstr ""
 
-#: assets/js/pex-admin.js:548
-#: assets/js/pex-admin.js:550
+#: assets/js/pex-admin.js:551
+#: assets/js/pex-admin.js:553
 msgid "What is in the file?"
 msgstr ""
 
-#: assets/js/pex-admin.js:554
+#: assets/js/pex-admin.js:557
 msgid "Which file works?"
 msgstr ""
 
-#: assets/js/pex-admin.js:554
+#: assets/js/pex-admin.js:557
 msgid "Our own export imports as it is. Files from Shopify, Magento or another system work too: we match the columns by name, and AI can match the rest."
 msgstr ""
 
-#: assets/js/pex-admin.js:555
+#: assets/js/pex-admin.js:558
 msgid "XML files, and Shopify or Matrixify export files as they are, with no column to rename."
 msgstr ""
 
-#: assets/js/pex-admin.js:587
+#: assets/js/pex-admin.js:590
 msgid "Import, step 2 of 3, %1$s, %2$s rows"
 msgstr ""
 
-#: assets/js/pex-admin.js:587
+#: assets/js/pex-admin.js:590
 msgid "Match your columns"
 msgstr ""
 
-#: assets/js/pex-admin.js:592
+#: assets/js/pex-admin.js:595
 msgid "Your column"
 msgstr ""
 
-#: assets/js/pex-admin.js:592
+#: assets/js/pex-admin.js:595
 msgid "First value"
 msgstr ""
 
-#: assets/js/pex-admin.js:592
+#: assets/js/pex-admin.js:595
 msgid "Goes to"
 msgstr ""
 
-#: assets/js/pex-admin.js:593
+#: assets/js/pex-admin.js:596
 msgid "Back"
 msgstr ""
 
-#: assets/js/pex-admin.js:593
-#: assets/js/pex-admin.js:757
+#: assets/js/pex-admin.js:596
+#: assets/js/pex-admin.js:760
 msgid "Check my file"
 msgstr ""
 
-#: assets/js/pex-admin.js:596
+#: assets/js/pex-admin.js:599
 msgid "Match at least one column."
 msgstr ""
 
-#: assets/js/pex-admin.js:609
+#: assets/js/pex-admin.js:612
 msgid "Match the rest with AI"
 msgstr ""
 
-#: assets/js/pex-admin.js:609
-#: assets/js/pex-admin.js:856
+#: assets/js/pex-admin.js:612
+#: assets/js/pex-admin.js:859
 msgid "about 1 credit"
 msgstr ""
 
-#: assets/js/pex-admin.js:638
+#: assets/js/pex-admin.js:641
 msgid "AI matched %s column. Check the ones marked AI."
 msgid_plural "AI matched %s columns. Check the ones marked AI."
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/pex-admin.js:646
+#: assets/js/pex-admin.js:649
 msgid "Field for %s"
 msgstr ""
 
-#: assets/js/pex-admin.js:665
+#: assets/js/pex-admin.js:668
 msgid "Skip this column"
 msgstr ""
 
-#: assets/js/pex-admin.js:668
+#: assets/js/pex-admin.js:671
 msgid "Check"
 msgstr ""
 
-#: assets/js/pex-admin.js:668
+#: assets/js/pex-admin.js:671
 msgid "Matched"
 msgstr ""
 
-#: assets/js/pex-admin.js:668
+#: assets/js/pex-admin.js:671
 msgid "Not imported"
 msgstr ""
 
-#: assets/js/pex-admin.js:668
+#: assets/js/pex-admin.js:671
 msgid "Skipped"
 msgstr ""
 
-#: assets/js/pex-admin.js:672
+#: assets/js/pex-admin.js:675
 msgid "%1$s of %2$s columns go to a field. Check the highlighted ones; skipped columns are not imported."
 msgstr ""
 
-#: assets/js/pex-admin.js:682
 #: assets/js/pex-admin.js:685
+#: assets/js/pex-admin.js:688
 msgid "How to import"
 msgstr ""
 
-#: assets/js/pex-admin.js:685
+#: assets/js/pex-admin.js:688
 msgid "Delete listed records"
 msgstr ""
 
-#: assets/js/pex-admin.js:685
+#: assets/js/pex-admin.js:688
 msgid "More ways to import"
 msgstr ""
 
-#: assets/js/pex-admin.js:685
+#: assets/js/pex-admin.js:688
 msgid "Delete the records listed in your file. Each one is saved in a backup first, so it can be undone."
 msgstr ""
 
-#: assets/js/pex-admin.js:686
+#: assets/js/pex-admin.js:689
 msgid "Find existing records by"
 msgstr ""
 
-#: assets/js/pex-admin.js:694
+#: assets/js/pex-admin.js:697
 msgid "Import into"
 msgstr ""
 
-#: assets/js/pex-admin.js:698
+#: assets/js/pex-admin.js:701
 msgid "Used for rows without a Taxonomy column."
 msgstr ""
 
-#: assets/js/pex-admin.js:702
+#: assets/js/pex-admin.js:705
 msgid "Saved matchings"
 msgstr ""
 
-#: assets/js/pex-admin.js:704
+#: assets/js/pex-admin.js:707
 msgid "Saved column matching"
 msgstr ""
 
-#: assets/js/pex-admin.js:704
+#: assets/js/pex-admin.js:707
 msgid "Use a saved matching..."
 msgstr ""
 
-#: assets/js/pex-admin.js:705
+#: assets/js/pex-admin.js:708
 msgid "Name for this matching"
 msgstr ""
 
-#: assets/js/pex-admin.js:705
+#: assets/js/pex-admin.js:708
 msgid "Template name"
 msgstr ""
 
-#: assets/js/pex-admin.js:705
+#: assets/js/pex-admin.js:708
 msgid "Save"
 msgstr ""
 
-#: assets/js/pex-admin.js:706
+#: assets/js/pex-admin.js:709
 msgid "Save this column matching under a name and use it again for the next file."
 msgstr ""
 
-#: assets/js/pex-admin.js:715
+#: assets/js/pex-admin.js:718
 msgid "Import settings"
 msgstr ""
 
-#: assets/js/pex-admin.js:715
+#: assets/js/pex-admin.js:718
 msgid "Overwrite: an empty cell clears that field."
 msgstr ""
 
-#: assets/js/pex-admin.js:715
+#: assets/js/pex-admin.js:718
 msgid "Only the columns in your file change. Empty cells change nothing."
 msgstr ""
 
-#: assets/js/pex-admin.js:719
+#: assets/js/pex-admin.js:722
 msgid "The file could not be read."
 msgstr ""
 
-#: assets/js/pex-admin.js:756
+#: assets/js/pex-admin.js:759
 msgid "Checking every row. Nothing is saved yet."
 msgstr ""
 
-#: assets/js/pex-admin.js:756
+#: assets/js/pex-admin.js:759
 msgid "Check progress"
 msgstr ""
 
-#: assets/js/pex-admin.js:757
+#: assets/js/pex-admin.js:760
 msgid "Import, step 3 of 3, %s, nothing is saved yet"
 msgstr ""
 
-#: assets/js/pex-admin.js:788
+#: assets/js/pex-admin.js:791
 msgid "Delete %s record"
 msgid_plural "Delete %s records"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/pex-admin.js:788
+#: assets/js/pex-admin.js:791
 msgid "Import %s row"
 msgid_plural "Import %s rows"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/pex-admin.js:794
+#: assets/js/pex-admin.js:797
 msgid "Skip the %s row with a problem"
 msgid_plural "Skip the %s rows with a problem"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/pex-admin.js:803
+#: assets/js/pex-admin.js:806
 msgid "Download the file with the check results"
 msgstr ""
 
-#: assets/js/pex-admin.js:804
+#: assets/js/pex-admin.js:807
 msgid "to delete"
 msgstr ""
 
-#: assets/js/pex-admin.js:804
+#: assets/js/pex-admin.js:807
 msgid "not found or skipped"
 msgstr ""
 
-#: assets/js/pex-admin.js:804
+#: assets/js/pex-admin.js:807
 msgid "rows to look at"
 msgstr ""
 
-#: assets/js/pex-admin.js:804
+#: assets/js/pex-admin.js:807
 msgid "with a note"
 msgstr ""
 
-#: assets/js/pex-admin.js:804
+#: assets/js/pex-admin.js:807
 msgid "to add"
 msgstr ""
 
-#: assets/js/pex-admin.js:804
+#: assets/js/pex-admin.js:807
 msgid "to update"
 msgstr ""
 
-#: assets/js/pex-admin.js:804
+#: assets/js/pex-admin.js:807
 msgid "unchanged or skipped"
 msgstr ""
 
-#: assets/js/pex-admin.js:809
+#: assets/js/pex-admin.js:812
 msgid "What will happen"
 msgstr ""
 
-#: assets/js/pex-admin.js:809
+#: assets/js/pex-admin.js:812
 msgid "First %1$s of %2$s rows"
 msgstr ""
 
-#: assets/js/pex-admin.js:810
+#: assets/js/pex-admin.js:813
 msgid "Row"
 msgstr ""
 
-#: assets/js/pex-admin.js:810
+#: assets/js/pex-admin.js:813
 msgid "Record"
 msgstr ""
 
-#: assets/js/pex-admin.js:810
+#: assets/js/pex-admin.js:813
 msgid "What is saved"
 msgstr ""
 
-#: assets/js/pex-admin.js:811
+#: assets/js/pex-admin.js:814
 msgid "Add"
 msgstr ""
 
-#: assets/js/pex-admin.js:811
+#: assets/js/pex-admin.js:814
 msgid "Update"
 msgstr ""
 
-#: assets/js/pex-admin.js:811
+#: assets/js/pex-admin.js:814
 msgid "Delete"
 msgstr ""
 
-#: assets/js/pex-admin.js:811
+#: assets/js/pex-admin.js:814
 msgid "Skip"
 msgstr ""
 
-#: assets/js/pex-admin.js:826
+#: assets/js/pex-admin.js:829
 msgid "%s row to look at"
 msgid_plural "%s rows to look at"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/pex-admin.js:828
+#: assets/js/pex-admin.js:831
 msgid "Row %s"
 msgstr ""
 
-#: assets/js/pex-admin.js:832
+#: assets/js/pex-admin.js:835
 msgid "Explain with AI, about 1 credit"
 msgstr ""
 
-#: assets/js/pex-admin.js:845
+#: assets/js/pex-admin.js:848
 msgid "%s row:"
 msgid_plural "%s rows:"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/pex-admin.js:850
+#: assets/js/pex-admin.js:853
 msgid "Every record is saved in a backup before it goes."
 msgstr ""
 
-#: assets/js/pex-admin.js:850
+#: assets/js/pex-admin.js:853
 msgid "Nothing is emailed to your customers."
 msgstr ""
 
-#: assets/js/pex-admin.js:855
+#: assets/js/pex-admin.js:858
 msgid "Statuses, categories or countries from another system that do not match your store can be matched with AI. Accepted matches are remembered for the next file."
 msgstr ""
 
-#: assets/js/pex-admin.js:856
+#: assets/js/pex-admin.js:859
 msgid "Match with AI"
 msgstr ""
 
-#: assets/js/pex-admin.js:873
+#: assets/js/pex-admin.js:876
 msgid "Use %1$s for %2$s"
 msgstr ""
 
-#: assets/js/pex-admin.js:875
+#: assets/js/pex-admin.js:878
 msgid "No match"
 msgstr ""
 
-#: assets/js/pex-admin.js:877
+#: assets/js/pex-admin.js:880
 msgid "In your file"
 msgstr ""
 
-#: assets/js/pex-admin.js:877
+#: assets/js/pex-admin.js:880
 msgid "Becomes"
 msgstr ""
 
-#: assets/js/pex-admin.js:878
+#: assets/js/pex-admin.js:881
 msgid "Accept and check again"
 msgstr ""
 
-#: assets/js/pex-admin.js:891
+#: assets/js/pex-admin.js:894
 msgid "Values that do not match your store"
 msgstr ""
 
-#: assets/js/pex-admin.js:902
+#: assets/js/pex-admin.js:905
 msgid "Starting..."
 msgstr ""
 
-#: assets/js/pex-admin.js:905
-#: assets/js/pex-admin.js:930
+#: assets/js/pex-admin.js:908
+#: assets/js/pex-admin.js:933
 msgid "Pause"
 msgstr ""
 
-#: assets/js/pex-admin.js:908
+#: assets/js/pex-admin.js:911
 msgid "Stop"
 msgstr ""
 
-#: assets/js/pex-admin.js:912
+#: assets/js/pex-admin.js:915
 msgid "Importing %s"
 msgstr ""
 
-#: assets/js/pex-admin.js:912
+#: assets/js/pex-admin.js:915
 msgid "You can leave this page or close the browser. The import keeps running, and the result waits on the History page."
 msgstr ""
 
-#: assets/js/pex-admin.js:914
+#: assets/js/pex-admin.js:917
 msgid "Import progress"
 msgstr ""
 
-#: assets/js/pex-admin.js:929
+#: assets/js/pex-admin.js:932
 msgid "%1$s of %2$s rows"
 msgstr ""
 
-#: assets/js/pex-admin.js:930
+#: assets/js/pex-admin.js:933
 msgid "Resume"
 msgstr ""
 
-#: assets/js/pex-admin.js:933
+#: assets/js/pex-admin.js:936
 msgid "Row %1$s: %2$s"
 msgstr ""
 
-#: assets/js/pex-admin.js:939
+#: assets/js/pex-admin.js:942
 msgid "The import could not be followed."
 msgstr ""
 
-#: assets/js/pex-admin.js:959
+#: assets/js/pex-admin.js:962
 msgid "Loading the result..."
 msgstr ""
 
-#: assets/js/pex-admin.js:968
+#: assets/js/pex-admin.js:971
 msgid "This import is not in the history (yet). It may still be running: see History."
 msgstr ""
 
-#: assets/js/pex-admin.js:974
-#: assets/js/pex-admin.js:993
+#: assets/js/pex-admin.js:977
+#: assets/js/pex-admin.js:996
 msgid "Download failed rows"
 msgstr ""
 
-#: assets/js/pex-admin.js:986
+#: assets/js/pex-admin.js:989
 msgid "View %s"
 msgstr ""
 
-#: assets/js/pex-admin.js:988
+#: assets/js/pex-admin.js:991
 msgid "%1$s, finished %2$s, reference %3$s"
 msgstr ""
 
-#: assets/js/pex-admin.js:988
+#: assets/js/pex-admin.js:991
 msgid "Import stopped"
 msgstr ""
 
-#: assets/js/pex-admin.js:988
+#: assets/js/pex-admin.js:991
 msgid "%s imported"
 msgstr ""
 
-#: assets/js/pex-admin.js:989
+#: assets/js/pex-admin.js:992
 msgid "added"
 msgstr ""
 
-#: assets/js/pex-admin.js:989
+#: assets/js/pex-admin.js:992
 msgid "updated"
 msgstr ""
 
-#: assets/js/pex-admin.js:989
+#: assets/js/pex-admin.js:992
 msgid "deleted or skipped"
 msgstr ""
 
-#: assets/js/pex-admin.js:989
+#: assets/js/pex-admin.js:992
 msgid "skipped"
 msgstr ""
 
-#: assets/js/pex-admin.js:989
+#: assets/js/pex-admin.js:992
 msgid "failed"
 msgstr ""
 
-#: assets/js/pex-admin.js:993
+#: assets/js/pex-admin.js:996
 msgid "Download them with the problem in a last column, fix them and import that file."
 msgstr ""
 
-#: assets/js/pex-admin.js:993
+#: assets/js/pex-admin.js:996
 msgid "%s row failed"
 msgid_plural "%s rows failed"
 msgstr[0] ""
 msgstr[1] ""
 
-#: assets/js/pex-admin.js:1006
+#: assets/js/pex-admin.js:1009
 msgid "Write missing text with AI"
 msgstr ""
 
-#: assets/js/pex-admin.js:1027
+#: assets/js/pex-admin.js:1030
 msgid "Apply this text"
 msgstr ""
 
-#: assets/js/pex-admin.js:1030
+#: assets/js/pex-admin.js:1033
 msgid "Apply the chosen texts"
 msgstr ""
 
-#: assets/js/pex-admin.js:1039
+#: assets/js/pex-admin.js:1042
 msgid "Applied."
 msgstr ""
 
-#: assets/js/pex-admin.js:1040
+#: assets/js/pex-admin.js:1043
 msgid "Undo"
 msgstr ""
 
-#: assets/js/pex-admin.js:1043
+#: assets/js/pex-admin.js:1046
 msgid "The old text is back."
 msgstr ""
 
-#: assets/js/pex-admin.js:1050
+#: assets/js/pex-admin.js:1053
 msgid "Products without a short description or image text?"
 msgstr ""
 
-#: assets/js/pex-admin.js:1050
+#: assets/js/pex-admin.js:1053
 msgid "Written from each product's own data. You review them before anything is saved."
 msgstr ""
 
-#: assets/js/pex-admin.js:1058
+#: assets/js/pex-admin.js:1061
 msgid "Imports"
 msgstr ""
 
-#: assets/js/pex-admin.js:1058
+#: assets/js/pex-admin.js:1061
 msgid "Kept for 30 days. Each job has a reference you can give to support."
 msgstr ""
 
-#: assets/js/pex-admin.js:1059
+#: assets/js/pex-admin.js:1062
 msgid "File"
 msgstr ""
 
-#: assets/js/pex-admin.js:1059
-#: assets/js/pex-admin.js:1069
+#: assets/js/pex-admin.js:1062
+#: assets/js/pex-admin.js:1072
 msgid "Result"
 msgstr ""
 
-#: assets/js/pex-admin.js:1066
+#: assets/js/pex-admin.js:1069
 msgid "No import in the last 30 days."
 msgstr ""
 
-#: assets/js/pex-admin.js:1071
+#: assets/js/pex-admin.js:1074
 msgid "Failed rows"
 msgstr ""
 
-#: assets/js/pex-admin.js:1081
+#: assets/js/pex-admin.js:1084
 msgid "%s import"
 msgstr ""
 
-#: assets/js/pex-admin.js:1083
+#: assets/js/pex-admin.js:1086
 msgid "Undone"
 msgstr ""
 
-#: assets/js/pex-admin.js:1103
+#: assets/js/pex-admin.js:1106
 msgid "Saved."
 msgstr ""
 
-#: assets/js/pex-admin.js:1109
+#: assets/js/pex-admin.js:1112
 msgid "Shop managers can import and export"
 msgstr ""
 
-#: assets/js/pex-admin.js:1109
+#: assets/js/pex-admin.js:1112
 msgid "They can add and change products, categories and tags with a file."
 msgstr ""
 
-#: assets/js/pex-admin.js:1113
-#: assets/js/pex-admin.js:1114
+#: assets/js/pex-admin.js:1116
+#: assets/js/pex-admin.js:1117
 msgid "Product custom fields"
 msgstr ""
 
-#: assets/js/pex-admin.js:1113
+#: assets/js/pex-admin.js:1116
 msgid "Offer the products' own custom fields (not starting with an underscore) as columns, beside cost of goods, EAN, SEO, ACF and languages."
 msgstr ""
 
-#: assets/js/pex-admin.js:1124
+#: assets/js/pex-admin.js:1127
 msgid "Connected"
 msgstr ""
 
-#: assets/js/pex-admin.js:1124
+#: assets/js/pex-admin.js:1127
 msgid "Not connected"
 msgstr ""
 
-#: assets/js/pex-admin.js:1125
+#: assets/js/pex-admin.js:1128
 msgid "Match columns and values from other systems, explain problem rows, write missing product text. Free monthly credits, no API key. Customer and order values never leave your site."
 msgstr ""
 
-#: assets/js/pex-admin.js:1126
+#: assets/js/pex-admin.js:1129
 msgid "Credits and usage"
 msgstr ""
 
-#: assets/js/pex-admin.js:1126
+#: assets/js/pex-admin.js:1129
 msgid "Connect"
 msgstr ""
 
-#: assets/js/pex-admin.js:1129
+#: assets/js/pex-admin.js:1132
 msgid "%s settings"
 msgstr ""
 
 #. Plugin Name of the plugin
 #: woo-product-excel-importer.php
-msgid "Product Excel Import & Export for WooCommerce"
+msgid "Product Import Export with Excel & CSV for WooCommerce"
 msgstr ""
 
 #. Description of the plugin

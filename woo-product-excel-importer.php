@@ -1,6 +1,6 @@
 <?php
 /*
- * Plugin Name: Product Excel Import & Export for WooCommerce
+ * Plugin Name: Product Import Export with Excel & CSV for WooCommerce
  * Plugin URI: https://wordpress.org/plugins/woo-product-excel-importer/
  * Description: Import, update and export WooCommerce products and categories with Excel or CSV files: match columns, check the file before anything is saved, run large files in the background.
  * Version: 12.2.0

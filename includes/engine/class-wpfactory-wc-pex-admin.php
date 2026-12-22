@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - The plugin's screens.
+ * Product Import Export with Excel & CSV for WooCommerce - The plugin's screens.
  *
  * One page (WPFactory > Product Import Export) drawn by assets/js/pex-admin.js on the engine's AJAX actions: Start
  * (store counts, recent jobs, sample file), Import (file, match columns, check, import in the background, result),

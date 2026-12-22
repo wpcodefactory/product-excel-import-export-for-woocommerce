@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Excel Import & Export for WooCommerce - Main Class
+ * Product Import Export with Excel & CSV for WooCommerce - Main Class
  *
  * @version 7.0.6
  * @since   7.0.0

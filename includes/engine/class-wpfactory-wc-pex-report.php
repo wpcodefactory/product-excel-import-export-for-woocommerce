@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - Check report.
+ * Product Import Export with Excel & CSV for WooCommerce - Check report.
  *
  * The check (dry run) of a sheet writes one line per row next to the sheet in the private folder
  * (<kind>-<token>.report): what the row would do, the changes, problems and notes. The report remembers the import

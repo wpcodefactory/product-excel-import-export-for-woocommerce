@@ -1,6 +1,6 @@
 <?php
 /**
- * Product Import Export with Excel for WooCommerce - Upgrade from 12.x.
+ * Product Import Export with Excel & CSV for WooCommerce - Upgrade from 12.x.
  *
  * Runs once per version, before the plugin's capability is handed out. A store that used 12.x keeps its old access:
  * shop managers get in only if the store owner turns that on in Settings (new stores: on). Files 12.x left in the plugin

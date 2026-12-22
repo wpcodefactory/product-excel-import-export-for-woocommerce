@@ -146,7 +146,7 @@
 	function proNote() {
 		/* translators: %s: Pro plugin name, linked to its page. */
 		var parts = __( 'You will need %s.', 'woo-product-excel-importer' ).split( '%s' );
-		return el( 'span', { class: 'pex-pro-note' }, [ parts[ 0 ], el( 'a', { href: C.urls.pro, target: '_blank', rel: 'noopener', text: __( 'Product Import Export with Excel for WooCommerce Pro', 'woo-product-excel-importer' ) } ), parts.slice( 1 ).join( '%s' ) ] );
+		return el( 'span', { class: 'pex-pro-note' }, [ parts[ 0 ], el( 'a', { href: C.urls.pro, target: '_blank', rel: 'noopener', text: __( 'Product Import Export with Excel & CSV for WooCommerce Pro', 'woo-product-excel-importer' ) } ), parts.slice( 1 ).join( '%s' ) ] );
 	}
 
 	/**
@@ -284,7 +284,7 @@
 			return C.kinds[ k ];
 		} );
 		var texts = {
-			products: __( 'Simple, variable, grouped and external products with their variations, images by web address, categories and attributes.', 'woo-product-excel-importer' ),
+			products: FREE ? __( 'Simple, grouped and external products, updates to variable products, images by web address, categories and attributes.', 'woo-product-excel-importer' ) : __( 'Simple, variable, grouped and external products with their variations, images by web address, categories and attributes.', 'woo-product-excel-importer' ),
 			terms: __( 'Categories with their parents, images and order; tags; attribute terms.', 'woo-product-excel-importer' ),
 		};
 		var recent = el( 'ul', { class: 'pex-list' }, el( 'li', { class: 'pex-muted', text: __( 'Loading...', 'woo-product-excel-importer' ) } ) );
@@ -304,7 +304,7 @@
 		];
 		if ( 'free' === C.edition ) {
 			side.push( card( __( 'What Pro adds', 'woo-product-excel-importer' ), [
-				el( 'p', { class: 'pex-muted', style: 'margin:0 0 10px', text: __( 'Undo any import, delete products with a sheet, scheduled imports from a web address or a Google Sheets link, scheduled exports, saved column templates, and custom fields: ACF, Yoast SEO, Rank Math, WPML.', 'woo-product-excel-importer' ) } ),
+				el( 'p', { class: 'pex-muted', style: 'margin:0 0 10px', text: __( 'Variable products with their variations, undo any import, delete products with a sheet, scheduled imports from a web address or a Google Sheets link, scheduled exports, saved column templates, and custom fields: ACF, Yoast SEO, Rank Math, WPML.', 'woo-product-excel-importer' ) } ),
 				link( __( 'See Pro', 'woo-product-excel-importer' ), C.urls.pro ),
 			] ) );
 		}
@@ -359,7 +359,10 @@
 		}
 		if ( 'products' === kind ) {
 			checks( 'status', { publish: __( 'Published', 'woo-product-excel-importer' ), draft: __( 'Draft', 'woo-product-excel-importer' ), pending: __( 'Pending', 'woo-product-excel-importer' ), private: __( 'Private', 'woo-product-excel-importer' ) }, __( 'Product status', 'woo-product-excel-importer' ) );
-			checks( 'type', { simple: __( 'Simple', 'woo-product-excel-importer' ), variable: __( 'Variable, with variations', 'woo-product-excel-importer' ), grouped: __( 'Grouped', 'woo-product-excel-importer' ), external: __( 'External', 'woo-product-excel-importer' ) }, __( 'Product type', 'woo-product-excel-importer' ) );
+			checks( 'type', { simple: __( 'Simple', 'woo-product-excel-importer' ), variable: FREE ? __( 'Variable', 'woo-product-excel-importer' ) : __( 'Variable, with variations', 'woo-product-excel-importer' ), grouped: __( 'Grouped', 'woo-product-excel-importer' ), external: __( 'External', 'woo-product-excel-importer' ) }, __( 'Product type', 'woo-product-excel-importer' ) );
+			if ( FREE ) {
+				box.push( proPreview( proSeg( [ __( 'Variations', 'woo-product-excel-importer' ) ], __( 'Variations', 'woo-product-excel-importer' ) ), __( 'Export and import variations, and add new variable products.', 'woo-product-excel-importer' ) ) );
+			}
 		}
 		return box;
 	}
