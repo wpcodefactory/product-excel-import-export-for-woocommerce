@@ -7,10 +7,11 @@ namespace Composer\Autoload;
 class ComposerStaticInitWPFactoryWCPEIE
 {
     public static $files = array (
+        'c9e94061304adc4c944e07a363eaeb28' => __DIR__ . '/..' . '/wpfactory/wpfactory-ai/wpfactory-ai.php',
         'c8d460c769879e4903cad859e3e806fc' => __DIR__ . '/..' . '/wpfactory/wpfactory-cross-selling/src/php/my-plugins/loader.php',
     );
 
-            public static $prefixLengthsPsr4 = array (
+        public static $prefixLengthsPsr4 = array (
         'W' => 
         array (
             'WPFactory\\PEIE\\Vendor\\ZipStream\\' => 27,
@@ -22,7 +23,7 @@ class ComposerStaticInitWPFactoryWCPEIE
         ),
     );
 
-            public static $prefixDirsPsr4 = array (
+        public static $prefixDirsPsr4 = array (
         'WPFactory\\PEIE\\Vendor\\ZipStream\\' => 
         array (
             0 => __DIR__ . '/..' . '/maennchen/zipstream-php/src',

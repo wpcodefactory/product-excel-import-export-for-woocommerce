@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "648079f2d61607020bc47d0a2d874c6c",
+    "content-hash": "6e591725adeb09bc67a51da07c47eb90",
     "packages": [
         {
             "name": "composer/pcre",
@@ -472,6 +472,36 @@
             "time": "2026-10-14T20:54:53+00:00"
         },
         {
+            "name": "wpfactory/wpfactory-ai",
+            "version": "1.8.0",
+            "source": {
+                "type": "git",
+                "url": "git@github.com:wpcodefactory/wpfactory-ai.git",
+                "reference": "d31d3ed264f9ba95c06e52c7c5bf506b5e8a0e1e"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://api.github.com/repos/wpcodefactory/wpfactory-ai/zipball/d31d3ed264f9ba95c06e52c7c5bf506b5e8a0e1e",
+                "reference": "d31d3ed264f9ba95c06e52c7c5bf506b5e8a0e1e",
+                "shasum": ""
+            },
+            "require": {
+                "php": ">=7.4"
+            },
+            "type": "library",
+            "autoload": {
+                "files": [
+                    "wpfactory-ai.php"
+                ]
+            },
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "description": "WPFactory AI for WordPress plugins: connect a site with an email code, call AI with WPFactory credits, balance, refunds and usage. The newest bundled copy loads.",
+            "homepage": "https://ai.wpfactory.com",
+            "time": "2026-11-26T07:08:34+00:00"
+        },
+        {
             "name": "wpfactory/wpfactory-cross-selling",
             "version": "v1.2.3",
             "source": {
@@ -530,15 +560,15 @@
     "packages-dev": [],
     "aliases": [],
     "minimum-stability": "stable",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": false,
     "prefer-lowest": false,
     "platform": {
         "php": ">=8.1"
     },
-    "platform-dev": [],
+    "platform-dev": {},
     "platform-overrides": {
         "php": "8.1.0"
     },
-    "plugin-api-version": "2.3.0"
+    "plugin-api-version": "2.11.0"
 }

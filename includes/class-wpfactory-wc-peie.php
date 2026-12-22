@@ -65,7 +65,7 @@ final class WPFactory_WC_PEIE {
 		add_action( 'before_woocommerce_init', array( $this, 'wc_declare_compatibility' ) );
 
 		// Admin
-		if ( is_admin() ) {
+		if ( is_admin() && ! wpfactory_wc_pex_pro_active() ) {
 			$this->admin();
 		}
 
@@ -97,9 +97,6 @@ final class WPFactory_WC_PEIE {
 	 */
 	function admin() {
 
-		// Load libs
-		require_once plugin_dir_path( WPFACTORY_WC_PEIE_FILE ) . 'vendor/autoload.php';
-
 		// Action links
 		add_filter(
 			'plugin_action_links_' . plugin_basename( WPFACTORY_WC_PEIE_FILE ),
@@ -126,12 +123,11 @@ final class WPFactory_WC_PEIE {
 	function action_links( $links ) {
 		$custom_links = array();
 
-		$custom_links[] = '<a href="' . admin_url( 'admin.php?page=woo-product-importer' ) . '">' .
-			__( 'Settings', 'woo-product-excel-importer' ) .
+		$custom_links[] = '<a href="' . esc_url( admin_url( 'admin.php?page=woo-product-importer' ) ) . '">' .
+			__( 'Open', 'woo-product-excel-importer' ) .
 		'</a>';
 
-		$pro_url = 'https://extend-wp.com/product/wordpress-product-import-export-excel-woocommerce/';
-		$custom_links[] = '<a target="_blank" style="font-weight: bold; color: green;" href="' . $pro_url . '">' .
+		$custom_links[] = '<a target="_blank" href="' . esc_url( WPFactory_WC_PEX_Admin::PRO_URL ) . '">' .
 			__( 'Go Pro', 'woo-product-excel-importer' ) .
 		'</a>';
 
@@ -164,7 +160,7 @@ final class WPFactory_WC_PEIE {
 	 */
 	function add_settings() {
 
-		if ( ! class_exists( 'WPFactory\WPFactory_Admin_Menu\WPFactory_Admin_Menu' ) ) {
+		if ( ! class_exists( 'WPFactory\WPFactory_Admin_Menu\WPFactory_Admin_Menu' ) || ! class_exists( 'WPFactory_WC_PEX_Admin' ) ) {
 			return;
 		}
 
@@ -174,9 +170,9 @@ final class WPFactory_WC_PEIE {
 			$admin_menu->get_menu_slug(),
 			__( 'Product Import Export', 'woo-product-excel-importer' ),
 			__( 'Product Import Export', 'woo-product-excel-importer' ),
-			'wpeieWoo',
+			WPFactory_WC_PEX_Jobs::menu_capability(),
 			'woo-product-importer',
-			'woopei_init',
+			array( 'WPFactory_WC_PEX_Admin', 'render' ),
 			30
 		);
 

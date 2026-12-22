@@ -7,13 +7,18 @@
     {
       "type": "vcs",
       "url": "https://github.com/wpcodefactory/wpfactory-admin-menu"
+    },
+    {
+      "type": "vcs",
+      "url": "https://github.com/wpcodefactory/wpfactory-ai"
     }
   ],
   "require": {
     "php": ">=8.1",
     "phpoffice/phpspreadsheet": "3.10.8",
     "wpfactory/wpfactory-cross-selling": "*",
-    "wpfactory/wpfactory-admin-menu": "*"
+    "wpfactory/wpfactory-admin-menu": "*",
+    "wpfactory/wpfactory-ai": "^1.8"
   },
   "autoload": {
     "psr-4": {
@@ -34,6 +39,7 @@
     "platform": {
       "php": "8.1.0"
     },
-    "sort-packages": true
+    "sort-packages": true,
+    "platform-check": false
   }
 }
