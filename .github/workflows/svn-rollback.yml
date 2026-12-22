@@ -1,0 +1,25 @@
+name: Undo 13.0.0 on WordPress.org SVN
+on:
+  push:
+    branches:
+      - svn-rollback-13.0.0
+jobs:
+  rollback:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Install SVN
+        run: sudo apt-get update && sudo apt-get install -y subversion
+      - name: Remove tags/13.0.0, put trunk back to tags/12.2.0
+        env:
+          SVN_PASSWORD: ${{ secrets.SVN_PASSWORD }}
+          SVN_USERNAME: ${{ secrets.SVN_USERNAME }}
+          SLUG: ${{ secrets.SVN_PLUGIN_SLUG }}
+        run: |
+          set -e
+          U="https://plugins.svn.wordpress.org/${SLUG}"
+          A="--non-interactive --no-auth-cache --username ${SVN_USERNAME} --password ${SVN_PASSWORD}"
+          test "$(svn cat ${U}/tags/12.2.0/readme.txt | grep -c 'Stable tag: 12.2.0')" = "1"
+          svn rm ${A} -m "Undo 13.0.0: remove tag" "${U}/tags/13.0.0"
+          svn rm ${A} -m "Undo 13.0.0: remove trunk" "${U}/trunk"
+          svn cp ${A} -m "Undo 13.0.0: trunk back to 12.2.0" "${U}/tags/12.2.0" "${U}/trunk"
+          svn cat "${U}/trunk/readme.txt" | sed -n 1,8p
