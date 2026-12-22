@@ -666,7 +666,7 @@
 					c.status = e.target.value ? 'matched' : 'skipped';
 					rows();
 				} }, [ el( 'option', { value: '', text: __( 'Skip this column', 'woo-product-excel-importer' ) } ) ].concat( Object.keys( fields ).map( function ( k ) {
-					return el( 'option', { value: k, selected: k === c.field, text: fields[ k ].label } );
+					return el( 'option', { value: k, selected: k === c.field, text: 'string' === typeof fields[ k ] ? fields[ k ] : ( fields[ k ] && fields[ k ].label ) || k } );
 				} ) ) );
 				var st = c.field ? ( 'check' === c.status ? chip( __( 'Check', 'woo-product-excel-importer' ), 'warn' ) : ( 'ai' === c.status ? chip( 'AI', 'info' ) : chip( __( 'Matched', 'woo-product-excel-importer' ), 'ok' ) ) ) : chip( 'not_imported' === c.status ? __( 'Not imported', 'woo-product-excel-importer' ) : __( 'Skipped', 'woo-product-excel-importer' ) );
 				tbody.appendChild( el( 'tr', {}, [ el( 'td', {}, el( 'b', { text: c.header || c.col } ) ), el( 'td', { class: 'pex-muted', text: c.sample || '' } ), el( 'td', {}, sel ), el( 'td', {}, st ) ] ) );
@@ -886,7 +886,6 @@
 					} );
 					post( 'wpfactory_wc_pex_ai_values_save', { pex_kind: state.kind, matches: JSON.stringify( keep ) } ).then( function () {
 						go( '#check' );
-						show();
 					} );
 				}, { style: 'margin-top:12px' } ) );
 			} );

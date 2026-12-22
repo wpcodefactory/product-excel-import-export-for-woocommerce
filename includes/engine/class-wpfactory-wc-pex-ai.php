@@ -876,7 +876,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_AI' ) ) :
 				array(
 					'model'      => $better ? self::BETTER : self::FAST,
 					'max_tokens' => 4000,
-					'system'     => sprintf( 'You write WooCommerce product text for the store "%s" in the language %s, in a %s tone. Write only what the product data says: never invent prices, sizes, materials, shipping times or claims. Where a fact is missing, write a [placeholder]. Leave a text empty when the product already has it. Short description: one or two sentences. Alt text: what the main image most likely shows, under 120 characters. HTML: paragraphs only.', get_bloginfo( 'name' ), get_locale(), in_array( $tone, array( 'plain', 'friendly', 'technical' ), true ) ? $tone : 'plain' ),
+					'system'     => sprintf( 'You write WooCommerce product text for the store "%s" in the language %s, in a %s tone. Base the text on the product data (name, categories, attributes, existing text): describe what the product is and what it is for, as the name and category show. Never invent prices, sizes, materials, shipping times or claims; where the text needs such a fact and the data does not give it, put a short [placeholder] inside the sentence. Never answer with only a placeholder. Leave a text empty when the product already has it. Short description: one or two sentences. Alt text: what the main image most likely shows, under 120 characters. HTML: paragraphs only.', get_bloginfo( 'name' ), get_locale(), in_array( $tone, array( 'plain', 'friendly', 'technical' ), true ) ? $tone : 'plain' ),
 					'messages'   => array(
 						array(
 							'role'    => 'user',
