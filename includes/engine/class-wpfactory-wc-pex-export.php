@@ -4,13 +4,12 @@
  *
  * Writes every record of a data type with the same columns the import reads (headers are the field names the column
  * matching knows), so an exported file imports back unchanged: products of every type with their variations, image web
- * addresses, category paths, attributes; orders with a row per line; customers; coupons. Column groups that no exported
- * record uses (attribute groups, fees, refunds...) are left out.
+ * addresses, category paths, attributes; categories and tags. Column groups that no exported record uses (attribute
+ * groups) are left out.
  *
  * Exports are built on the server in the background (Action Scheduler, and a slice on each progress check while the
  * screen watches), in batches, so a large store never times out and no table is drawn in the page. Filters per data
- * type: products status, type, category; orders status, date range; customers roles (and password hashes when asked);
- * coupons status. The file is xlsx or csv, named after the store, the data type and the date, and kept a day.
+ * type: products status, type, category. The file is xlsx or csv, named after the store, the data type and the date, and kept a day.
  * AJAX: wpfactory_wc_pex_export_start (pex_kind, format, filters[]), wpfactory_wc_pex_export_status (job);
  * download: admin-post.php?action=wpfactory_wc_pex_export_file&job=... The one-request download
  * admin-post.php?action=wpfactory_wc_pex_export&kind=...&format=xlsx|csv[&passwords=1] stays for small exports.
@@ -304,7 +303,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Export' ) ) :
 			check_admin_referer( self::ACTION );
 			$kind   = isset( $_GET['kind'] ) ? sanitize_key( wp_unslash( $_GET['kind'] ) ) : '';
 			$format = self::format( isset( $_GET['format'] ) ? sanitize_key( wp_unslash( $_GET['format'] ) ) : 'xlsx' );
-			$table  = self::table( $kind, self::args( $kind, $_GET ) ); // Customers: passwords=1 adds the password hashes, for moving to another store.
+			$table  = self::table( $kind, self::args( $kind, $_GET ) );
 			if ( ! $table ) {
 				wp_die( esc_html__( 'This kind of export is not available.', 'woo-product-excel-importer' ) );
 			}
