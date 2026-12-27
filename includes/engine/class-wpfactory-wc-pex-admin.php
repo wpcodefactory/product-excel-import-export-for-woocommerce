@@ -88,7 +88,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Admin' ) ) :
 				'exportproducts'   => 'export/products',
 				'importcategories' => 'import/terms',
 				'deletecategories' => 'import/terms',
-				'deleteproduct'    => 'delete',
+				'deleteproduct'    => 'import/products',
 				'settings'         => 'settings',
 				'instructions'     => 'start',
 			);

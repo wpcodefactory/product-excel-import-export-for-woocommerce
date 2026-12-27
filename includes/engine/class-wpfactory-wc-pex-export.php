@@ -568,7 +568,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Export' ) ) :
 		}
 
 		/**
-		 * AJAX: the current user's exports of the last day, newest first.
+		 * AJAX: the current user's exports of the last day, and scheduled exports kept on the server, newest first.
 		 */
 		public static function ajax_list() {
 			global $wpdb;
@@ -580,7 +580,8 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Export' ) ) :
 			$names = $wpdb->get_col( $wpdb->prepare( "SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like( self::PREFIX ) . '%' ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
 			foreach ( $names as $name ) {
 				$job = self::get( substr( $name, strlen( self::PREFIX ) ) );
-				if ( $job && (int) $job['user'] === get_current_user_id() && empty( $job['schedule'] ) ) {
+				$mine = $job && ( (int) $job['user'] === get_current_user_id() || ( ! empty( $job['schedule'] ) && current_user_can( 'manage_options' ) ) );
+				if ( $mine && ( empty( $job['schedule'] ) || self::kept( $job ) ) ) {
 					$out[] = self::view( $job ) + array( 'started' => (int) $job['started'] );
 				}
 			}
@@ -613,22 +614,46 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Export' ) ) :
 		}
 
 		/**
-		 * Daily clean-up: export files and jobs after a day.
+		 * Whether a finished export is kept on the server for a week (Pro: scheduled exports set to stay here).
+		 *
+		 * @param array $job Export job.
+		 * @return bool
+		 */
+		private static function kept( $job ) {
+			/**
+			 * Whether an export is kept for 7 days and listed on the export screen.
+			 *
+			 * @param bool  $kept Kept.
+			 * @param array $job  Export job.
+			 */
+			return (bool) apply_filters( 'wpfactory_wc_pex_export_kept', false, $job );
+		}
+
+		/**
+		 * Daily clean-up: export files and jobs after a day (kept exports after 7 days).
 		 */
 		public static function clean() {
 			global $wpdb;
 			$names = $wpdb->get_col( $wpdb->prepare( "SELECT option_name FROM {$wpdb->options} WHERE option_name LIKE %s", $wpdb->esc_like( self::PREFIX ) . '%' ) ); // phpcs:ignore WordPress.DB.DirectDatabaseQuery
+			$keep  = array();
 			foreach ( $names as $name ) {
 				$job = self::get( substr( $name, strlen( self::PREFIX ) ) );
-				if ( $job && (int) $job['updated'] < time() - DAY_IN_SECONDS ) {
-					foreach ( array( 'ids', 'rows', 'xlsx', 'csv' ) as $what ) {
+				if ( ! $job ) {
+					continue;
+				}
+				$age = self::kept( $job ) ? 7 * DAY_IN_SECONDS : DAY_IN_SECONDS;
+				if ( (int) $job['updated'] < time() - $age ) {
+					foreach ( array( 'ids', 'rows', 'xlsx', 'csv', 'xml' ) as $what ) {
 						wp_delete_file( self::path( $job['id'], $what ) );
 					}
 					delete_option( $name );
+				} elseif ( DAY_IN_SECONDS < $age ) {
+					$keep[ $job['id'] ] = true;
 				}
 			}
 			foreach ( (array) glob( WPFactory_WC_PEX_Uploads::dir() . '/export-*.*' ) as $f ) {
-				if ( is_file( $f ) && filemtime( $f ) < time() - DAY_IN_SECONDS ) {
+				$id = preg_replace( '/^export-|\.[a-z]+$/', '', basename( (string) $f ) );
+				if ( is_file( $f ) && ! isset( $keep[ $id ] ) && filemtime( $f ) < time() - DAY_IN_SECONDS ) {
 					wp_delete_file( $f );
 				}
 			}

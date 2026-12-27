@@ -121,7 +121,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_History' ) ) :
 			// The cells of the failed rows, while the sheet is still there, so they can be fixed and imported again.
 			$header = array();
 			$sheet  = '';
-			foreach ( array( 'xlsx', 'xls', 'ods', 'csv' ) as $ext ) {
+			foreach ( array_keys( WPFactory_WC_PEX_Uploads::types() ) as $ext ) {
 				$p = WPFactory_WC_PEX_Uploads::dir() . '/' . sanitize_key( $job['kind'] ) . '-' . $job['token'] . '.' . $ext;
 				if ( file_exists( $p ) ) {
 					$sheet = $p;

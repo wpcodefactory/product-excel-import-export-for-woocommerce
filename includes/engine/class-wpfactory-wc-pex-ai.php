@@ -251,7 +251,8 @@ if ( ! class_exists( 'WPFactory_WC_PEX_AI' ) ) :
 			}
 			$h = strtolower( (string) $header );
 			foreach ( self::personal_words() as $w ) {
-				if ( false !== strpos( $h, $w ) ) {
+				// Short words only as whole words: "ip" is personal, "shipping" and "description" are not.
+				if ( strlen( $w ) <= 3 ? preg_match( '/(^|[^a-z])' . preg_quote( $w, '/' ) . '($|[^a-z])/', $h ) : false !== strpos( $h, $w ) ) {
 					return true;
 				}
 			}

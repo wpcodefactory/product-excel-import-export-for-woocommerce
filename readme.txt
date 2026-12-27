@@ -21,7 +21,7 @@ Add new products, update prices and stock, or move a catalog between stores with
 * **Choose per import**: add new products only, update existing ones only, or both. Find existing products by SKU, ID or name.
 * **Check first**: every row is checked before the import. You see how many products will be added, updated or skipped, and the rows with problems, written back into the sheet so you can fix them.
 * **Runs in the background**: big files keep going after you close the tab.
-* **Export products**: every product (variable products without their variations), with the same columns the import reads, as .xlsx or .csv. Filter by category, type, status or stock.
+* **Export products**: every product (variable products without their variations), with the same columns the import reads, as .xlsx or .csv. Filter by product type or status.
 * **Import categories and tags** with their parents, slugs and descriptions.
 * **Import history**: the result of each row, failed rows to download, and a reference for support.
 * **Shop managers** can use it too (a setting turns that off).

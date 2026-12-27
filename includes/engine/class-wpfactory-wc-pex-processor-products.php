@@ -558,9 +558,10 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 				case 'shipping_class':
 					$id = 0;
 					if ( null !== $value ) {
-						$t  = get_term_by( 'slug', sanitize_title( $value ), 'product_shipping_class' );
-						$t  = $t ? $t : get_term_by( 'name', $value, 'product_shipping_class' );
-						$id = $t ? $t->term_id : 0;
+						$id = $this->shipping_class_id( $value );
+						if ( ! $id ) {
+							return; // Not in the store: the product keeps its class (reported by the check).
+						}
 					}
 					$p->set_shipping_class_id( $id );
 					return;
@@ -690,11 +691,15 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 					if ( ctype_digit( $ref ) && ! $this->known_image( $ref ) ) {
 						/* translators: %s: attachment id */
 						$out['errors'][] = sprintf( __( 'Image %s is not in your media library.', 'woo-product-excel-importer' ), $ref );
-					} elseif ( ! ctype_digit( $ref ) && '' === esc_url_raw( $ref, array( 'http', 'https' ) ) ) {
+					} elseif ( ! ctype_digit( $ref ) && ! self::web_address( $ref ) && ! $this->known_image( $ref ) ) {
 						/* translators: %s: cell value */
 						$out['errors'][] = sprintf( __( '%s is not the web address of an image.', 'woo-product-excel-importer' ), $ref );
 					}
 				}
+			}
+			if ( isset( $values['shipping_class'] ) && '' !== (string) $values['shipping_class'] && ! $this->shipping_class_id( $values['shipping_class'] ) ) {
+				/* translators: %s: shipping class */
+				$out['warnings'][] = sprintf( __( 'There is no shipping class %s in your store; the product keeps its shipping class.', 'woo-product-excel-importer' ), $values['shipping_class'] );
 			}
 			$fields = $this->fields();
 			foreach ( array( 'upsell_ids', 'cross_sell_ids', 'grouped_products' ) as $field ) {
@@ -1241,6 +1246,28 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 		}
 
 		/**
+		 * Whether a cell is a web address (http or https); a bare file name is not one.
+		 *
+		 * @param string $ref Cell.
+		 * @return bool
+		 */
+		private static function web_address( $ref ) {
+			return (bool) preg_match( '#^https?://#i', trim( (string) $ref ) ) && '' !== esc_url_raw( trim( (string) $ref ), array( 'http', 'https' ) );
+		}
+
+		/**
+		 * Shipping class id by slug or name; 0 when the store has no such class.
+		 *
+		 * @param string $value Cell.
+		 * @return int
+		 */
+		private function shipping_class_id( $value ) {
+			$t = get_term_by( 'slug', sanitize_title( $value ), 'product_shipping_class' );
+			$t = $t ? $t : get_term_by( 'name', $value, 'product_shipping_class' );
+			return $t ? (int) $t->term_id : 0;
+		}
+
+		/**
 		 * Attachment id of an image reference that is already in the media library: an attachment id, the web address
 		 * of a file in this site's uploads, or a web address an earlier import downloaded. 0 when it is not.
 		 *
@@ -1282,7 +1309,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor_Products' ) ) :
 				/* translators: %s: attachment id */
 				return new WP_Error( 'pex_image', sprintf( __( 'Image %s is not in your media library.', 'woo-product-excel-importer' ), $ref ) );
 			}
-			$url = esc_url_raw( $ref, array( 'http', 'https' ) );
+			$url = self::web_address( $ref ) ? esc_url_raw( $ref, array( 'http', 'https' ) ) : '';
 			if ( '' === $url ) {
 				/* translators: %s: cell value */
 				return new WP_Error( 'pex_image', sprintf( __( '%s is not the web address of an image.', 'woo-product-excel-importer' ), $ref ) );

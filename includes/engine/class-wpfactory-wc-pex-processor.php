@@ -782,9 +782,9 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor' ) ) :
 					// As in the editor: kept as written for users who may post any HTML, cleaned for everyone else.
 					return current_user_can( 'unfiltered_html' ) ? $s : wp_kses_post( $s );
 				case 'title':
-					return current_user_can( 'unfiltered_html' ) ? trim( (string) preg_replace( '/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/', '', wp_check_invalid_utf8( $s ) ) ) : sanitize_text_field( $s );
+					return current_user_can( 'unfiltered_html' ) ? trim( (string) preg_replace( '/[\x00-\x08\x0B\x0C\x0E-\x1F\x7F]/', '', wp_check_invalid_utf8( $s ) ) ) : str_replace( 'pexpct7f3', '%', sanitize_text_field( str_replace( '%', 'pexpct7f3', $s ) ) );
 				case 'int':
-					$n = str_replace( array( ' ', ',' ), array( '', '.' ), $s );
+					$n = preg_match( '/^-?\d{1,3}(,\d{3})+$/', trim( $s ) ) ? str_replace( ',', '', trim( $s ) ) : str_replace( array( ' ', ',' ), array( '', '.' ), $s ); // "1,234": thousands.
 					if ( ! is_numeric( $n ) || floor( (float) $n ) != (float) $n ) { // phpcs:ignore Universal.Operators.StrictComparisons.LooseNotEqual
 						return new WP_Error( 'pex_int', __( 'needs a whole number', 'woo-product-excel-importer' ) );
 					}
@@ -806,6 +806,7 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor' ) ) :
 					}
 					return $b;
 				case 'date':
+					$s = self::day_first( $s );
 					$t = is_numeric( $s ) && (float) $s > 20000 && (float) $s < 80000 ? (int) round( ( (float) $s - 25569 ) * 86400 ) : strtotime( $s ); // Excel serial date or text.
 					if ( false === $t || null === $t ) {
 						return new WP_Error( 'pex_date', __( 'needs a date', 'woo-product-excel-importer' ) );
@@ -850,7 +851,8 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor' ) ) :
 					}
 					return $u;
 				default:
-					return sanitize_text_field( $s );
+					// Percent signs kept: sanitize_text_field() drops "%ca" in SEO variables such as %%category%%.
+					return str_replace( 'pexpct7f3', '%', sanitize_text_field( str_replace( '%', 'pexpct7f3', $s ) ) );
 			}
 		}
 
@@ -901,9 +903,39 @@ if ( ! class_exists( 'WPFactory_WC_PEX_Processor' ) ) :
 			if ( false !== $last_comma && false !== $last_dot ) {
 				$s = $last_comma > $last_dot ? str_replace( array( '.', ',' ), array( '', '.' ), $s ) : str_replace( ',', '', $s );
 			} elseif ( false !== $last_comma ) {
-				$s = ( 3 === strlen( $s ) - $last_comma - 1 && substr_count( $s, ',' ) > 1 ) ? str_replace( ',', '', $s ) : str_replace( ',', '.', $s );
+				// "1,234,567" is thousands; "1,234" too when the store writes decimals with a dot (a cell shown as #,##0).
+				$thousands = 3 === strlen( $s ) - $last_comma - 1 && ( substr_count( $s, ',' ) > 1 || ( preg_match( '/^-?\d{1,3},\d{3}$/', $s ) && ',' !== self::decimal_separator() ) );
+				$s         = $thousands ? str_replace( ',', '', $s ) : str_replace( ',', '.', $s );
 			}
 			return is_numeric( $s ) ? (float) $s : null;
+		}
+
+		/**
+		 * "25/12/2026" as "2026-12-25": a day/month/year date written with slashes, dots or dashes is read day first when
+		 * the day is above 12 or the site's date format starts with the day; other text is kept as it is.
+		 *
+		 * @param string $s Cell.
+		 * @return string
+		 */
+		private static function day_first( $s ) {
+			if ( ! preg_match( '#^\s*(\d{1,2})[/.\-](\d{1,2})[/.\-](\d{4})(.*)$#', $s, $m ) ) {
+				return $s;
+			}
+			$a = (int) $m[1];
+			$b = (int) $m[2];
+			if ( $b > 12 || ( $a <= 12 && ! preg_match( '/^[djlDN]/', (string) get_option( 'date_format' ) ) ) ) {
+				return $s; // Month first, as strtotime() reads slashes.
+			}
+			return checkdate( $b, $a, (int) $m[3] ) ? sprintf( '%04d-%02d-%02d', $m[3], $b, $a ) . rtrim( $m[4] ) : $s;
+		}
+
+		/**
+		 * The store's decimal separator.
+		 *
+		 * @return string
+		 */
+		private static function decimal_separator() {
+			return function_exists( 'wc_get_price_decimal_separator' ) ? (string) wc_get_price_decimal_separator() : '.';
 		}
 
 		/**

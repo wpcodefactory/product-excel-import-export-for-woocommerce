@@ -536,6 +536,7 @@
 				}
 				state.upload = r.data;
 				state.map = {};
+				state.template = '';
 				state.report = null;
 				state.mode = 'upsert';
 				state.key = '';
@@ -717,7 +718,7 @@
 			} );
 			side.appendChild( card( __( 'Import settings', 'woo-product-excel-importer' ), body, el( 'span', { class: 'pex-muted pex-small', text: 'overwrite' === state.mode ? __( 'Overwrite: an empty cell clears that field.', 'woo-product-excel-importer' ) : __( 'Only the columns in your file change. Empty cells change nothing.', 'woo-product-excel-importer' ) } ) ) );
 		}
-		post( 'wpfactory_wc_pex_match', { pex_kind: state.kind, pex_file: state.upload.token } ).then( function ( r ) {
+		post( 'wpfactory_wc_pex_match', { pex_kind: state.kind, pex_file: state.upload.token, pex_template: state.template || '' } ).then( function ( r ) {
 			if ( ! r.success ) {
 				msg.appendChild( notice( r.data && r.data.message ? r.data.message : __( 'The file could not be read.', 'woo-product-excel-importer' ) ) );
 				return;
