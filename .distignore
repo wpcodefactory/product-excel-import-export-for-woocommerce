@@ -77,3 +77,12 @@ composer.lock
 /vendor/wpfactory/wpfactory-cross-selling/.*
 /vendor/markbaker/matrix/buildPhar.php
 
+
+# Library tooling files (also left out of the zip by .gitattributes).
+.editorconfig
+.php-cs-fixer.dist.php
+.tool-versions
+phpdoc.dist.xml
+phpunit.xml.dist
+psalm.xml
+infection.json.dist
