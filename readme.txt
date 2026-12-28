@@ -4,7 +4,7 @@ Tags: product import, product export, excel, csv, woocommerce import
 Requires at least: 5.9
 Tested up to: 7.2
 Requires PHP: 8.1
-Stable tag: 13.0.0
+Stable tag: 13.0.2
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -75,6 +75,20 @@ The "Recommendations" page lists other WPFactory plugins from wpfactory.com. No 
 5. Exporting products.
 
 == Changelog ==
+
+= 13.0.2 - 29/12/2026 =
+* Fix - Field names show on the column matching screen.
+* Fix - The file is checked again after AI matches values.
+* Fix - AI product text made only of placeholders is no longer saved.
+* Fix - A saved matching applies its columns when you pick it.
+* Fix - Numbers such as 1,234 are read as one thousand two hundred thirty-four when your store uses a dot for decimals.
+* Fix - Dates such as 25/12/2026 are read day first.
+* Fix - SEO variables such as %%category%% are kept.
+* Fix - An unknown shipping class no longer clears the product's class; the check warns about it.
+* Fix - An image cell with only a file name is reported in the check.
+* Fix - Columns such as Description or Shipping get sample values for AI matching.
+* Fix - Failed rows of an XML import download with their cells.
+* Fix - Old links to the Delete products tab open the import screen.
 
 = 13.0.0 - 22/12/2026 =
 * New - New screens: a start screen, an import in four steps (file, columns, check, import), export, categories, history and settings. Works on phones.
